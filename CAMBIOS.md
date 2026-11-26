@@ -5,6 +5,17 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Jueves 26 de noviembre
+
+Qualita pasa a cierre con Aye y quedan cargadas las llamadas de Franco con Delfina y con Las Lúas.
+
+- **Qualita, pelota en Aye.** No sigue con servicio; Aye habilita hoy el informe y el cierre del proceso. En el inicio de la torre figura así.
+- **Delfina, Las Lúas, Sofía Guevara, Gabriel y Camila al día en los ingresos.** Lo de Franco del 25/11 (Mercato como base del MVP a USD 3.000; programa grupal de 12 semanas a EUR 590 con inscripción el 11/1), la llamada de 45 minutos de Sofía, la reunión de Gabriel que coordina Aye y el drop de Camila adelantado al 4 al 6/12.
+
+**Para mirar antes de subir:** quedan sin commitear los cambios de tu sesión en la devolución de Camila y la de Sofía Guevara (`devoluciones/`); este commit no los toca.
+
+---
+
 ## Miércoles 18 de noviembre
 
 Seba llega al bootcamp con menos inscriptos de los que quería y la pelota vuelve a Facu.
