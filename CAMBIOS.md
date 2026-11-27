@@ -5,6 +5,16 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Viernes 27 de noviembre
+
+Seba pide pasar el cohort a enero y Gabriel se baja de Founders.
+
+- **Seba en la torre.** Seis llamadas y cero cierres después del bootcamp; propone pauta y arrancar el cohort en enero. Pelota en Facu, 1:1 hoy 11:30.
+- **Gabriel, salida.** Su nota de ingreso suma el mensaje del 26/11 en su canal y la respuesta de cierre que Aye le pasó a Facu para aprobar.
+- **Rosario.** La 1:1 pasó a hoy 12:30.
+
+**Para mirar antes de subir:** que en el inicio de la torre Seba aparezca con la plata del 30/11 marcada «en revisión».
+
 ## Jueves 26 de noviembre
 
 Qualita pasa a cierre con Aye y quedan cargadas las llamadas de Franco con Delfina y con Las Lúas.
