@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Tus pruebas, tu precio y tu servicio, leídos</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 30/11</div>
+<h1>Tus pruebas, tu precio y tu servicio, leídos</h1>
+<p class="bajada">Marce: leí todo lo que mandaste en «Tu historia de origen». Tenés tres pruebas con reunión, un precio que cierra contra el mercado y tu servicio escrito en pasos. Acá va lo que está muy bien, cómo cerrar las pruebas, cómo ordenar el servicio y cómo arrancar el contenido esta misma semana.</p>
+<div class="lista"><div><div class="et">Tus pruebas</div><div class="tx">Tres obras con reunión pedida.</div></div><div><div class="et">Tu precio</div><div class="tx">Por metro cuadrado, bien parado contra el mercado.</div></div><div><div class="et">Lo que sigue</div><div class="tx">Adelantar las reuniones y grabar tu primer video esta semana.</div></div></div>
+<section><div class="n">01</div><h2>Lo que está muy bien</h2>
+<div class="paso"><div class="k">Tu precio</div><div><b>Cobrar por metro cuadrado</b><span>Es la unidad con la que piensa una constructora: crece con la obra y se compara directo con lo que el desarrollador gana por metro. Y cierra con tus propias referencias, el proyecto de propiedad horizontal y el valor de tu hora.</span></div></div>
+<div class="paso"><div class="k">Tu argumento</div><div><b>Lo que se puede vender de más</b><span>Lo que pusiste para medir en la obra de Costa es tu mejor frase de venta: con tu curaduría el desarrollador baja costos y además vende mejor cada metro. Tu honorario se paga solo.</span></div></div>
+<div class="paso"><div class="k">Tu servicio</div><div><b>Ya es un proceso</b><span>Documentación, diagnóstico y entrega de mejoras, con dos servicios opcionales arriba. Eso ya se explica en una reunión y se escribe en una propuesta.</span></div></div>
+<div class="paso"><div class="k">Tu brief</div><div><b>Sabés lo que querés ver</b><span>Referencias claras, una estética cálida y natural, y una lista precisa de lo que queda afuera: frases hechas, voz de IA y vocabulario banal.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>Tus tres pruebas</h2>
+<p>La tabla de la carta te quedó corrida una columna, así que la reacomodamos acá con lo que escribiste.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Obra</th><th>Reunión</th><th>Fee y garantía</th><th>Qué se mide</th><th>Dónde está</th></tr></thead><tbody><tr><td>Costa</td><td>Semana del 15/12</td><td>Por m²: auditoría de costos y curaduría de diseño</td><td>Los costos y lo que se puede vender de más por m²</td><td>Proyecto</td></tr><tr><td>Aconif</td><td>Semana del 15/12</td><td>Falta el número</td><td>Los costos y el prestigio de la curaduría</td><td>Movimiento de suelo</td></tr><tr><td>Silvina Jorge</td><td>Semana del 15/12</td><td>Se presenta en la reunión</td><td>Los costos y el diseño</td><td>Proyecto</td></tr></tbody></table></div>
+<div class="paso"><div class="k">El precio</div><div><b>El mismo para las tres</b><span>Usá la misma unidad por metro cuadrado en las tres obras, con un piso para las obras chicas y a medida para las muy grandes, como escribiste vos. Al ser pruebas, podés darles un precio de lanzamiento, nunca en cero.</span></div></div>
+<div class="paso"><div class="k">La garantía</div><div><b>Escrita en la propuesta</b><span>Si el resultado no los deja conformes, seguís un mes más sin costo. Ponela por escrito: le saca el riesgo al cliente y te deja cobrar desde el primer día.</span></div></div>
+<div class="paso"><div class="k">Las reuniones</div><div><b>Adelantalas a la primera semana de diciembre</b><span>Con las reuniones el 15/12, las pruebas arrancan en plenas fiestas y enero. Pedí las tres para la semana del 7/12: media hora en la obra o en un café, con tu página abierta. Aconif está en movimiento de suelo, que es el mejor momento para especificar a tiempo.</span></div></div>
+<div class="paso"><div class="k">La medición</div><div><b>Con un número antes y otro después</b><span>Antes de arrancar, anotá el presupuesto de materiales y el plazo de cada obra. Al entregar, cuánto bajó y qué mejoró. Ese antes y después es tu caso y tu contenido de los meses que vienen.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>Tu precio contra el mercado</h2>
+<p>La investigación está muy bien hecha. Muestra algo importante: el interiorista cobra por ambiente o por sesión, y vos trabajás el edificio entero y los costos de toda la obra. Por eso tu precio va por metro cuadrado y está por arriba, y es lo que tiene que decir tu propuesta.</p>
+<div class="paso"><div class="k">Tu referencia</div><div><b>Ya la tenés</b><span>La especificación de Fincas de San Vicente y lo que pusiste para un edificio de propiedad horizontal te dan el piso. Con eso a la vista, tu precio por metro cuadrado queda coherente en cualquier obra.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>Cómo entregás tu servicio</h2>
+<p>Lo escribiste muy claro. Lo ordenamos en lo que hacés y lo que recibe el cliente, que es como se lee en una propuesta.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Paso</th><th>Qué hacés</th><th>Qué recibe el cliente</th></tr></thead><tbody><tr><td>1 · Documentación</td><td>Pedís el proyecto, el cómputo, el presupuesto, la planificación de obra y el flujo de fondos</td><td>La lista de lo que tiene que mandarte</td></tr><tr><td>2 · Diagnóstico</td><td>Detectás los puntos críticos de materiales: precios, productos y tiempos</td><td>Un informe con lo que encontraste</td></tr><tr><td>3 · Mejoras</td><td>Proponés productos y proveedores, y mejoras en contratación, compulsa de precios y gestión</td><td>El Excel de productos y proveedores, y los renders de los espacios</td></tr><tr><td>Opcional · Compras</td><td>Gestionás las compras</td><td>Se cotiza aparte</td></tr><tr><td>Opcional · Obra</td><td>Supervisás y capacitás en la obra</td><td>Se cotiza aparte, por mes</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Lo que falta</div><div><b>Un plazo por paso</b><span>Es lo primero que pregunta un cliente: cuántas semanas lleva el diagnóstico y cuándo recibe las mejoras. Ponele tiempo a cada paso y anotá quién hace los renders, porque sale de tu honorario.</span></div></div>
+<div class="paso"><div class="k">Los opcionales</div><div><b>Tu escalón de arriba</b><span>La gestión de compras y la supervisión en obra son un ingreso que dura lo que dura la obra. Ofrecelos al cerrar el diagnóstico, cuando el cliente ya vio lo que encontraste.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>Tu primer contenido</h2>
+<div class="paso"><div class="k">Quién te filma y edita</div><div><b>Giuliana, empezando esta semana</b><span>Su propuesta cubre las dos cosas: filmación dos sábados por mes, edición y criterio de comunicación, y además conoce Ricardo Ospital por dentro. Es la que conviene para arrancar. Pedile que fije una cantidad mínima de piezas por mes y los plazos de entrega, y arrancá con un mes de prueba. El primer sábado, el video de tu historia.</span></div></div>
+<div class="paso"><div class="k">La fotógrafa</div><div><b>Solo el registro</b><span>Su propuesta suma branding y estrategia de comunicación, que es lo que ya trabajamos con vos en Founders, y para relanzar el rebranding no hace falta. Si te gusta su mirada, contratale solo el registro de fotos de tu trabajo y de las obras.</span></div></div>
+<div class="paso"><div class="k">Aldana</div><div><b>Una prueba para comparar</b><span>Si querés comparar la edición, mandale el mismo material que a Giuliana en una prueba paga y te quedás con la que mejor siga tu brief.</span></div></div>
+<div class="paso"><div class="k">Tu brief</div><div><b>Sumale duración y formato</b><span>Está muy bien. Agregale cuánto dura cada pieza (reels de 30 a 60 segundos e historias) y definí qué manda: música con pulso y cortes tranquilos funciona muy bien junto. Juana ya lo tiene para darte su mirada.</span></div></div>
+</section>
+<section><div class="n">06</div><h2>Lo que sigue</h2>
+<div class="paso"><div class="k">Esta semana</div><div><b>Tres cosas</b><span>Pedir las tres reuniones para la semana del 7/12, con el precio por metro cuadrado y la garantía. Cerrar con Giuliana la cantidad de piezas por mes y agendar el primer sábado de grabación, con el video de tu historia.</span></div></div>
+<div class="paso"><div class="k">Semana del 7/12</div><div><b>Pruebas y primera pieza</b><span>Las reuniones de las pruebas y tu primer video editado, listo para publicar.</span></div></div>
+<div class="paso"><div class="k">Desde el primer día</div><div><b>Documentar cada prueba</b><span>Fotos, números de antes y notas de cada obra. Es tu próximo caso y tu contenido de enero.</span></div></div>
+</section>
+<footer><span>Cáscara Founders</span><span>Marcela Ospital · Devolución de Facu · 30/11/2026</span></footer>
+</div></body></html>
