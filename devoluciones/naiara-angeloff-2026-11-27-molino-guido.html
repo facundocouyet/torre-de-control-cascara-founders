@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Molino Guido, en dos capas</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 27/11</div>
+<h1>Molino Guido: la propuesta, en dos capas</h1>
+<p class="bajada">Nai: leí la propuesta 2027 entera. El diagnóstico y la estrategia están muy bien; lo que falta es ordenar el alcance y ponerle el precio que vale. Acá va lo que está bien, el onboarding para hacer antes de mandarla, las dos capas del servicio, el precio y cómo queda la propuesta más corta.</p>
+<div class="lista"><div><div class="et">Antes</div><div class="tx">El onboarding con Mariana: con sus respuestas, la propuesta se escribe sola.</div></div><div><div class="et">El servicio</div><div class="tx">Dos capas: la estrategia y la comunicación.</div></div><div><div class="et">El precio</div><div class="tx">El de un departamento de marketing, con descuento por pago adelantado.</div></div></div>
+<section><div class="n">01</div><h2>Lo que está muy bien</h2>
+<div class="paso"><div class="k">El diagnóstico</div><div><b>Lo útil rinde, el recap no</b><span>Los números de @molinoguido y de Fainá &amp; Co ordenan todo lo demás: de ahí salen los pilares, las series y el cambio de peso hacia el contenido de aporte. Es la parte más fuerte de la propuesta.</span></div></div>
+<div class="paso"><div class="k">Los objetivos</div><div><b>Cada uno con su indicador</b><span>Y las metas se fijan en enero con la línea base. Prometés lo que controlás y lo medís con datos que podés mostrar.</span></div></div>
+<div class="paso"><div class="k">Los aliados</div><div><b>Cada uno en lo suyo</b><span>La tabla con Cuatro Manos, Grupo Mo, Sofi y el equipo audiovisual es justamente la claridad de alcance que buscás: dejala tal cual.</span></div></div>
+<div class="paso"><div class="k">Lo que aprendiste</div><div><b>La inversión del cliente, aparte</b><span>La pauta es inversión del cliente, la gestión va en el fee, a los influencers los contrata la marca y la cobertura de eventos se cotiza aparte.</span></div></div>
+<div class="paso"><div class="k">El año</div><div><b>Con el Día del Fainá como eje</b><span>El calendario de abril a septiembre alrededor del 27/8 le da al cliente una razón para firmar un año entero.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>Antes de mandarla: el onboarding</h2>
+<p>Las preguntas para Mariana no van en la propuesta: van en un onboarding que ella completa antes, en Notion, y en una reunión corta para repasarlo. Con esas respuestas sabés hasta dónde quiere que llegues, y la propuesta vuelve con las respuestas adentro. Esta es la estructura que usamos en Cáscara con las marcas, adaptada a tu servicio. Copiala en tu Notion con el nombre de Hunger.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Bloque</th><th>Qué pide</th></tr></thead><tbody><tr><td>Ficha</td><td>Nombre, WhatsApp y mail de cada persona del equipo, quién toma la última decisión y las cuentas y sitios de la marca</td></tr><tr><td>Recopilación inicial</td><td>Links al brandbook, al material audiovisual (fotos, videos, clases grabadas) y a los números que tengan: ventas de la tienda, pizzerías clientes, presupuestos de Fainá &amp; Co, asistentes al Día del Fainá</td></tr><tr><td>Objetivos 2027</td><td>El objetivo comercial número uno (tienda online, pizzerías, supermercados o eventos) y el producto o la línea que quieren hacer crecer</td></tr><tr><td>Calendario</td><td>Lanzamientos, kits y packaging previstos, y las fechas de Fainá Lab, Fainá Tour, la Masterclass Polselli, las ferias y las masterclasses en la oficina</td></tr><tr><td>Marca y voz</td><td>Qué quieren que se sienta cuando alguien conoce la marca, qué rol tienen Fabrizio y Fabián en el contenido y qué no harían nunca</td></tr><tr><td>Presupuesto</td><td>Lo previsto para pauta, influencers y producción de eventos</td></tr><tr><td>Cómo trabajamos</td><td>Quién es el contacto para cada tema, cómo se aprueba y las reglas: feedback claro y a tiempo, respeto por los plazos, cambios de alcance que se conversan antes</td></tr></tbody></table></div>
+<div class="paso"><div class="k">El cierre del onboarding</div><div><b>Una reunión de media hora</b><span>Con el onboarding completo, repasás las respuestas con Mariana y le contás que la propuesta llega en unos días. Ya no es una propuesta para leer: es la respuesta a lo que ella te dijo.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>El servicio, en dos capas</h2>
+<p>Hoy todo entra en un mismo fee, y por eso cuesta ver qué es tuyo y qué no. Separado en dos capas, Mariana entiende qué compra y vos ordenás el trabajo.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Capa</th><th>Qué incluye</th></tr></thead><tbody><tr><td>La estrategia</td><td>La auditoría y la línea base de enero, la estrategia anual y la de cada trimestre con su informe, la dirección estratégica y creativa de las cuatro cuentas, la reunión mensual, el concepto de los eventos y del Día del Fainá, la coordinación con los aliados y la estrategia y el brief de influencers</td></tr><tr><td>La comunicación</td><td>La producción y la edición, las 3 piezas de feed por semana y las historias 5 días por semana, el community management de @molinoguido y @faina_co, la gestión de la pauta, y el canal de YouTube de Molino Guido con las masterclasses completas y sus cortes para redes</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Lo que queda afuera</div><div><b>Como ya lo tenés</b><span>La inversión en pauta, el pago a influencers, la producción física de los eventos, la cobertura de eventos y las sesiones de fotos, con tus dos opciones de cotización.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>El precio</h2>
+<div class="paso"><div class="k">Lo que vale</div><div><b>Un departamento de marketing completo</b><span>Cuatro frentes, la estrategia de todo el año, la producción, la edición, el community management, los eventos y YouTube. En Cáscara, este alcance lo vendemos bastante más arriba de lo que tenés hoy en la propuesta.</span></div></div>
+<div class="paso"><div class="k">Cómo arrancar</div><div><b>Ganando confianza, con precio de lista</b><span>La estrategia se cobra aparte, al arrancar, y la comunicación por mes, con descuento por pago adelantado. Es un precio de entrada que sigue cuidando tu margen y te deja espacio para subir en la renovación. Los números te los paso por el canal.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>La propuesta, más corta</h2>
+<p>De 22 páginas a unas 12. El cliente decide con pocas páginas claras:</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Orden</th><th>Qué va</th></tr></thead><tbody><tr><td>1</td><td>En corto: lo que cambia en 2027</td></tr><tr><td>2</td><td>Dónde estamos y lo que dicen los números, juntos</td></tr><tr><td>3</td><td>Los objetivos y cómo se miden</td></tr><tr><td>4</td><td>Las dos capas del servicio y cómo se reparte con los aliados</td></tr><tr><td>5</td><td>Pilares y series, en una sola página</td></tr><tr><td>6</td><td>Eventos y el Día del Fainá</td></tr><tr><td>7</td><td>El calendario 2027</td></tr><tr><td>8</td><td>Pauta e influencers</td></tr><tr><td>9</td><td>La inversión y lo que queda afuera</td></tr><tr><td>10</td><td>Cómo trabajamos</td></tr></tbody></table></div>
+</section>
+<section><div class="n">06</div><h2>Lo que sigue</h2>
+<div class="paso"><div class="k">Esta semana</div><div><b>El onboarding a Mariana</b><span>En Notion, para que lo complete en tres días.</span></div></div>
+<div class="paso"><div class="k">Después</div><div><b>La reunión y la propuesta</b><span>Media hora para repasar sus respuestas y, en unos días, la propuesta corta con las dos capas y el precio.</span></div></div>
+<div class="paso"><div class="k">Al firmar</div><div><b>El contrato anual</b><span>Con el alcance de cada capa y lo que queda afuera, tal como está en la propuesta.</span></div></div>
+</section>
+<footer><span>Cáscara Founders</span><span>Naiara Angeloff · Hunger Media · Devolución de Facu · 27/11/2026</span></footer>
+</div></body></html>

@@ -113,31 +113,11 @@
         "Por qué te eligen a vos y no a otra marca"
       ],
       "cid": 1
-    },
-    {
-      "titulo": "La lista, antes de la preventa",
-      "consigna": "Completalo el 3/12, el día antes de abrir la preventa.",
-      "campo": "lineas",
-      "lineas": [
-        "¿El flujo de VERANO está activo y lo probaste desde otra cuenta?",
-        "Cuántas personas hay en la lista",
-        "Qué prenda pidieron más",
-        "Qué video trajo más VERANO"
-      ],
-      "cid": 2
     }
   ],
   "tareas": [
     {
-      "titulo": "Dejar andando el flujo de VERANO y probarlo desde otra cuenta",
-      "semana": 1
-    },
-    {
-      "titulo": "Sacar una foto por prenda y por color, sobre fondo limpio",
-      "semana": 1
-    },
-    {
-      "titulo": "Publicar la búsqueda del creativo en Connect Wall",
+      "titulo": "Dejar andando VERANO en ManyChat (lo armamos con vos)",
       "semana": 1
     },
     {
@@ -146,24 +126,16 @@
       "frecuencia": "diaria"
     },
     {
-      "titulo": "Subir la vidriera: las prendas sin precio, con la fecha de la preventa",
+      "titulo": "Subir la vidriera sin precio y mandarle el link a la lista",
       "semana": 2
     },
     {
-      "titulo": "Mandar el aviso de la preventa a la lista por WhatsApp",
+      "titulo": "Abrir la preventa para la lista el 4 y 5/12",
       "semana": 2
     },
     {
-      "titulo": "Abrir la preventa de 48 horas y anotar qué se reserva primero",
+      "titulo": "Abrir el lanzamiento para todos el 6/12",
       "semana": 2
-    },
-    {
-      "titulo": "Abrir el lanzamiento para todos, con «Regalale un plan» hasta Navidad",
-      "semana": 2
-    },
-    {
-      "titulo": "Subir la lectura: cuántos en la lista, cuántas reservas y qué prenda salió primero",
-      "semana": 3
     }
   ]
 }

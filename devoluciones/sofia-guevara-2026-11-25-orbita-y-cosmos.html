@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Órbita y Cosmos, leídos</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 25/11</div>
+<h1>Órbita y Cosmos, leídos</h1>
+<p class="bajada">Sofi: leí el esqueleto de Órbita y Cosmos, con Altar como ejemplo. La base está: tenés un método propio y un entregable que nadie más tiene. Acá va lo que está muy bien, el recorte a seis semanas, por qué ordenar la marca mueve los números, cómo se cuenta y lo que cerramos en la próxima llamada.</p>
+<div class="lista"><div><div class="et">El producto</div><div class="tx">Órbita, seis semanas de acompañamiento grupal.</div></div><div><div class="et">El entregable</div><div class="tx">El Cosmos de cada marca: su documento de dirección creativa.</div></div><div><div class="et">Lo que sigue</div><div class="tx">Una llamada para cerrar el esqueleto y la fecha de lanzamiento.</div></div></div>
+<section><div class="n">01</div><h2>Lo que está muy bien</h2>
+<div class="paso"><div class="k">Tu método</div><div><b>Cosmos es tu mecanismo único</b><span>Ordenar una marca por planetas (identidad, comunicación, diseño, cultura, operación, expansión) es tuyo. Hace que el programa no se compare con ningún curso de branding, y le da a cada semana un nombre y un porqué.</span></div></div>
+<div class="paso"><div class="k">El entregable</div><div><b>Se sale con algo concreto</b><span>Cada marca termina con su Cosmos: nombre, manifiesto, tono, moodboard, sistema de colecciones, su estrategia de contenido, costos y la visión a uno, tres y diez años. Es lo que vale el programa, y se ve antes de comprarlo.</span></div></div>
+<div class="paso"><div class="k">Altar</div><div><b>Tu vidriera</b><span>El Cosmos de Altar es el mejor ejemplo para vender Órbita: muestra el método aplicado a una marca real, la tuya. Es el caso en vivo que hablamos el 17/11.</span></div></div>
+<div class="paso"><div class="k">El tono</div><div><b>Ya tiene voz</b><span>Sutileza, oficio y espiritualidad sin solemnidad. Es la misma voz con la que se cuenta la mentoría.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>El recorte: seis semanas</h2>
+<p>Cosmos tiene más de quince secciones. En seis semanas entran todas las que construyen la marca, agrupadas de a dos. Cada semana tiene una llamada en vivo, una microvictoria y una entrega que habilita la siguiente.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Semana</th><th>Planetas</th><th>Con qué sale</th></tr></thead><tbody><tr><td>1</td><td>Sol · Identidad</td><td>El nombre, el pitch de una línea y el manifiesto</td></tr><tr><td>2</td><td>Tierra y Mercurio · Cultura y comunicación</td><td>Los valores, el cliente ideal y el tono: qué sí y qué no</td></tr><tr><td>3</td><td>Luna y Venus · Emoción y diseño</td><td>El moodboard con sentido, el color, la tipografía y la fotografía</td></tr><tr><td>4</td><td>Neptuno · Idea</td><td>El concepto de la primera colección o del primer lanzamiento</td></tr><tr><td>5</td><td>Marte · Acción</td><td>Tu estrategia creativa y de contenido: los pilares, los formatos y el primer mes de piezas en un calendario</td></tr><tr><td>6</td><td>Saturno y Júpiter · Estructura y expansión</td><td>Los costos, el cronograma, la visión a uno, tres y diez años, y la presentación del Cosmos completo</td></tr></tbody></table></div>
+<div class="paso"><div class="k">La semana 5</div><div><b>Donde la marca se vuelve contenido</b><span>Todo lo que se ordenó en las primeras cuatro semanas se baja a una estrategia creativa propia: qué cuenta la marca, con qué pilares, en qué formatos y cada cuánto, y el primer mes de piezas cargado en un calendario. Es la semana en la que el Cosmos sale del documento y llega a Instagram, y cada marca termina el programa sabiendo qué publicar y por qué.</span></div></div>
+<div class="paso"><div class="k">Lo que queda afuera</div><div><b>Para Altar o para el uno a uno</b><span>Film, Oráculo, Kiosko, Urano y Plutón son piezas de Altar o de un trabajo más profundo. Quedan para tu consultoría uno a uno, que es el escalón de arriba. Así el primer lanzamiento sale liviano y nadie se abruma.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>Por qué ordenar la marca mueve los números</h2>
+<p>Este es el argumento de Órbita y lo que cada marca tiene que sentir cuando termina: el orden se ve en la facturación.</p>
+<div class="paso"><div class="k">Precio</div><div><b>Se cobra más</b><span>Una marca con identidad propia sale de la comparación por precio. Quien entiende qué la hace distinta paga por eso, y el ticket promedio sube.</span></div></div>
+<div class="paso"><div class="k">Venta</div><div><b>Se vende más fácil</b><span>Cuando la marca dice lo mismo en el perfil, en la web y en cada pieza, la gente entiende qué compra y decide más rápido. Las consultas llegan más calificadas y cierran más.</span></div></div>
+<div class="paso"><div class="k">Contenido</div><div><b>Cada pieza suma</b><span>Con pilares, tono y formatos definidos, el contenido se produce más rápido, se puede delegar y cada publicación construye la misma marca. Deja de depender de la inspiración del día.</span></div></div>
+<div class="paso"><div class="k">Margen</div><div><b>Se gasta mejor</b><span>Con costos y cronograma por colección, se sabe cuánto cuesta y cuánto deja cada pieza antes de producirla. La plata va a lo que vende y se ahorran los shootings, diseños y rebrandings que después se rehacen.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>Cómo se cuenta</h2>
+<div class="paso"><div class="k">Qué es</div><div><b>Acompañamiento, no clases</b><span>Órbita se presenta como un acompañamiento: armás tu marca con Sofi, semana a semana. Nada de profesora y alumnas. Es lo que genera confianza y lo que la diferencia de un curso.</span></div></div>
+<div class="paso"><div class="k">A quién le hablás</div><div><b>Al cliente de tu uno a uno</b><span>La comunicación apunta al cliente más aspiracional, el que compraría tu consultoría. Eso atrae solo a quien entra por Órbita, y filtra a quien no es.</span></div></div>
+<div class="paso"><div class="k">Con qué</div><div><b>El Cosmos de Altar</b><span>Mostrá el proceso: cómo se arma cada planeta de Altar. Cada pieza enseña una parte del método y cierra con la invitación a la lista de Órbita.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>Cómo arranca cada persona</h2>
+<div class="paso"><div class="k">Antes de empezar</div><div><b>Una llamada corta uno a uno</b><span>Veinte o treinta minutos para conocer la marca y ordenar expectativas. Después, el onboarding grupal.</span></div></div>
+<div class="paso"><div class="k">El primer grupo</div><div><b>Cupos de fundadoras</b><span>Pocos lugares, con precio de fundadora y arranque en enero. El precio te lo paso por el canal.</span></div></div>
+</section>
+<section><div class="n">06</div><h2>Lo que sigue</h2>
+<div class="paso"><div class="k">Esta semana</div><div><b>Una llamada con Facu</b><span>Para cerrar el esqueleto de las seis semanas y la fecha de lanzamiento. Aye te escribe para coordinarla.</span></div></div>
+<div class="paso"><div class="k">Después</div><div><b>El lanzamiento de enero</b><span>La lista de espera, el contenido con el Cosmos de Altar y la venta de los cupos de fundadoras.</span></div></div>
+</section>
+<footer><span>Cáscara Founders</span><span>Sofía Guevara · Órbita · Devolución de Facu · 25/11/2026</span></footer>
+</div></body></html>
