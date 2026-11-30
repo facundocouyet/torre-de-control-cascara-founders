@@ -5,6 +5,16 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Lunes 30 de noviembre
+
+Rosario con fecha ancla, Seba esperando datos para la estrategia y tres ingresos nuevos de la V2 anotados.
+
+- **Rosario.** Primer workshop presencial el 15/2/2027 y acompañamiento hasta esa fecha (1:1 del 27/11).
+- **Seba.** La pelota pasa a él: tiene que mandar la info de llamadas e inscriptos para armar la estrategia post bootcamp.
+- **Ingresos.** Se suman Agustín Zeppa, Belén Curotto y Emanuel Bazán; notas nuevas de Camila, A2 (Garita a marzo), Gabriel (pide refund), Santiago y Marcela.
+
+**Para mirar antes de subir:** que la carpeta tiene cambios tuyos sin commitear en devoluciones (Camila, Naiara, Qualita, Sofía Guevara) que no entran en este commit.
+
 ## Viernes 27 de noviembre
 
 Seba pide pasar el cohort a enero y Gabriel se baja de Founders.
