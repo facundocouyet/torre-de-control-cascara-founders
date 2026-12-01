@@ -5,6 +5,18 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Martes 1 de diciembre
+
+Las dos 1:1 de ayer a la torre y la pelota de Seba vuelve a vos.
+
+- **Sofía Guevara.** Órbita en 6 semanas, USD 1.000 de lista y 700 en preventa; diciembre para Altar, venta en la segunda quincena de febrero y arranque el 1/3.
+- **Mecha.** Su lanzamiento pasa a la primera semana de febrero (10/2 tentativo); te toca roadmap y tarifario para el 2/12.
+- **Sol y Seba.** Sol con la devolución de la campaña y 1:1 mañana; Seba con la pelota en vos (llamada de hoy sin confirmar).
+
+**Para mirar antes de subir:** nada raro; solo notas y seguimiento.
+
+---
+
 ## Lunes 30 de noviembre
 
 Rosario con fecha ancla, Seba esperando datos para la estrategia y tres ingresos nuevos de la V2 anotados.
