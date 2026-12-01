@@ -1,0 +1,126 @@
+{
+  "modulo": "proceso-entrega-repetible",
+  "slug": "marcela-ospital",
+  "founder": "Marcela Ospital",
+  "por_que_propia": "Escrita para Marcela antes de sus tres pruebas (Costa, Aconif y Silvina Jorge, semana del 7/12): el recorrido de entrega de su servicio con el sistema que Cáscara usa en Founders (Teo), sin campos para completar salvo el link de su primer espacio de obra.",
+  "titulo": "Tus pruebas, entregadas de punta a punta",
+  "bajada": "El recorrido de cada obra, de la reunión de arranque al informe final, con las plantillas para que cada prueba se entregue igual.",
+  "cuando": "Antes de la primera reunión de tus pruebas, la semana del 7/12.",
+  "lista_cuando": "Las tres pruebas arrancadas con su reunión, su formulario y su espacio de obra, y la primera con el diagnóstico entregado.",
+  "pasos": [
+    "Pedí las tres reuniones para la semana del 7/12.",
+    "Duplicá el espacio de obra para tu primera prueba.",
+    "Hacé la reunión de arranque con el formulario de documentación.",
+    "Entregá el diagnóstico en la semana 3 y las mejoras en la semana 4.",
+    "Cerrá cada prueba con el informe del antes y el después."
+  ],
+  "bajada_envio": {
+    "founder": "Marce",
+    "porque": "La semana del 7/12 arrancan tus tres pruebas. Lo que hacés en cada obra ya lo tenés claro. Esta carta te deja cómo lo vive el cliente, de la primera reunión al informe final, con el mismo sistema que usamos en Cáscara con cada founder.",
+    "objetivo": "Que cada prueba se entregue igual, con fechas, plantillas y un cierre que se convierte en tu caso.",
+    "mindset": "Lo que se entrega siempre igual se puede cobrar mejor, delegar y mostrar. Se arma una vez y sirve para todas las obras."
+  },
+  "secciones": [
+    {
+      "nuestro": true,
+      "titulo": "Por qué entregar siempre igual",
+      "texto": [
+        "Cuando cada obra se entrega distinto, todo depende de que estés encima, y el cliente no sabe qué esperar ni cuándo. Con un recorrido fijo pasan tres cosas: el cliente ve las fechas desde el primer día y confía, vos sabés cuánto te lleva cada obra y con eso ajustás tu precio, y más adelante lo podés delegar.",
+        "Es lo mismo que hacemos con vos en Founders: una reunión de arranque, un formulario, un espacio donde ves dónde estás, etapas con fecha y un cierre con informe. Acá está adaptado a una obra."
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "El recorrido de cada obra",
+      "texto": [
+        "Cinco etapas, en cinco semanas. Los plazos son los de una obra mediana: si una etapa te lleva más, ajustás la fecha en el espacio de la obra y se lo avisás al cliente en la reunión de arranque."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Del día 1 a la semana 5</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th>Etapa</th><th>Cuándo</th><th>Qué hacés</th><th>Qué recibe el cliente</th><th>Cómo cierra</th></tr></thead><tbody><tr><td>1 · Arranque</td><td class=\"gris\">Día 1</td><td class=\"gris\">Reunión de media hora en la obra o en un café, con tu página abierta. Le mostrás el recorrido con las fechas.</td><td class=\"gris\">El formulario de documentación y el link a su espacio de obra</td><td class=\"gris\">Cuando sube todo lo que le pediste. Tu plazo corre desde ese día.</td></tr><tr><td>2 · Documentación</td><td class=\"gris\">Semana 1</td><td class=\"gris\">Revisás proyecto, cómputo, presupuesto, plan de obra y flujo de fondos.</td><td class=\"gris\">Un solo mensaje con lo que falta, si falta algo</td><td class=\"gris\">Con la documentación completa</td></tr><tr><td>3 · Diagnóstico</td><td class=\"gris\">Semanas 2 y 3</td><td class=\"gris\">Detectás los puntos críticos de materiales: precios, productos y tiempos.</td><td class=\"gris\">El informe de diagnóstico, presentado en media hora</td><td class=\"gris\">Con el ok del cliente para pasar a las mejoras</td></tr><tr><td>4 · Mejoras</td><td class=\"gris\">Semana 4</td><td class=\"gris\">Proponés productos, proveedores y mejoras de contratación y compulsa.</td><td class=\"gris\">El Excel de mejoras y los renders de los espacios</td><td class=\"gris\">Con el ok del cliente</td></tr><tr><td>5 · Cierre</td><td class=\"gris\">Semana 5</td><td class=\"gris\">Medís el antes y el después de la obra.</td><td class=\"gris\">El informe de cierre</td><td class=\"gris\">Con el testimonio y la oferta de los opcionales</td></tr></tbody></table></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El arranque: la reunión y el formulario",
+      "texto": [
+        "La reunión es en persona y dura media hora. Al salir, el cliente tiene el formulario y sabe qué tiene que mandarte y para cuándo. El plazo de tu servicio empieza a correr cuando sube todo, y eso se lo decís en la reunión."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">La reunión, minuto a minuto</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th>Minuto</th><th>Qué pasa</th></tr></thead><tbody><tr><td>0 a 5</td><td class=\"gris\">Te presentás y contás por qué existe el servicio: elegir antes, con precios y plazos sobre la mesa.</td></tr><tr><td>5 a 15</td><td class=\"gris\">Mostrás el recorrido de cinco etapas con las fechas de su obra.</td></tr><tr><td>15 a 22</td><td class=\"gris\">Recorrés el formulario y acuerdan para cuándo sube la documentación.</td></tr><tr><td>22 a 27</td><td class=\"gris\">Cómo se comunican: el grupo de WhatsApp y la reunión cada quince días.</td></tr><tr><td>27 a 30</td><td class=\"gris\">Fecha de la próxima reunión, que es la del diagnóstico.</td></tr></tbody></table></div></div><div class=\"fx\"><p class=\"fx-et\">Lo que pide el formulario</p><div class=\"fx-lista\"><div><span><b>La obra:</b> nombre, dirección, metros cuadrados y etapa en la que está.</span></div><div><span><b>Quién decide:</b> nombre, rol y teléfono de la persona que aprueba.</span></div><div><span><b>El proyecto:</b> planos y memoria.</span></div><div><span><b>El cómputo de materiales</b> y el presupuesto vigente.</span></div><div><span><b>El plan de obra</b>, con las fechas de colocación de cada terminación.</span></div><div><span><b>El flujo de fondos</b>, o cuándo se compra cada rubro.</span></div><div><span><b>Las imágenes de referencia</b> que tenga el cliente: Pinterest, renders, fotos.</span></div></div><p class=\"fx-pie\">Armalo en Google Forms o en Notion, con un campo para subir archivos.</p></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El espacio de cada obra",
+      "texto": [
+        "Una página por obra en tu Notion, que el cliente puede ver con un link. Es donde está todo, y lo que hace que no te pregunten por WhatsApp en qué anda su obra. Te dejamos la plantilla armada para duplicar."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Lo que tiene cada espacio</p><div class=\"fx-lista\"><div><span><b>El estado:</b> en qué etapa está la obra y la fecha de cada una.</span></div><div><span><b>Los documentos del cliente:</b> todo lo que subió en el formulario.</span></div><div><span><b>El antes:</b> el presupuesto de materiales y los plazos de colocación del día 1.</span></div><div><span><b>Los entregables:</b> el diagnóstico, el Excel de mejoras y los renders.</span></div><div><span><b>Las reuniones:</b> una línea por reunión con lo que se decidió.</span></div></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El seguimiento",
+      "texto": [
+        "Dos canales y una regla. Así el cliente sabe dónde escribirte y vos no perdés nada de lo que se decide."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Cómo te comunicás con cada obra</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th></th><th>Cómo</th></tr></thead><tbody><tr><td>El grupo</td><td class=\"gris\">Un WhatsApp por obra: «Obra (nombre) · Marcela Ospital», con vos y quien decide.</td></tr><tr><td>La reunión</td><td class=\"gris\">Media hora cada quince días, con fecha fija desde el arranque.</td></tr><tr><td>Los tiempos</td><td class=\"gris\">Respondés dentro de las 24 horas hábiles.</td></tr><tr><td>El registro</td><td class=\"gris\">Lo que se decide por WhatsApp se anota en el espacio de la obra, el mismo día.</td></tr></tbody></table></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El informe de diagnóstico",
+      "texto": [
+        "El mismo esqueleto en todas las obras. Lo presentás en media hora: el cliente se queda con el documento y con la fecha de las mejoras."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Las cuatro partes</p><div class=\"fx-lista\"><div><span><b>1 · En tres líneas:</b> lo más importante que encontraste.</span></div><div><span><b>2 · Los puntos críticos:</b> una tabla con material, qué pasa, cuánto impacta en costo o en plazo, y qué proponés.</span></div><div><span><b>3 · Lo que conviene decidir ya:</b> lo que no puede esperar a la etapa de mejoras.</span></div><div><span><b>4 · Lo que sigue:</b> la fecha de entrega de las mejoras.</span></div></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El Excel de mejoras",
+      "texto": [
+        "Una fila por producto. La columna de diferencia es la que vende: es el número que va a aparecer en tu informe de cierre."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Las columnas</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th>Columna</th><th>Qué va</th></tr></thead><tbody><tr><td>Rubro</td><td class=\"gris\">Pisos, revestimientos, griferías, iluminación, herrajes</td></tr><tr><td>Producto actual</td><td class=\"gris\">Lo que está en el presupuesto</td></tr><tr><td>Producto propuesto</td><td class=\"gris\">Lo que recomendás, con marca y modelo</td></tr><tr><td>Proveedor</td><td class=\"gris\">Con contacto</td></tr><tr><td>Precio actual y propuesto</td><td class=\"gris\">Por unidad y total</td></tr><tr><td>Diferencia</td><td class=\"gris\">El ahorro o lo que suma, en pesos o dólares</td></tr><tr><td>Plazo de entrega</td><td class=\"gris\">Contra la fecha de colocación del plan de obra</td></tr><tr><td>Render</td><td class=\"gris\">El link a la imagen del espacio con el producto</td></tr></tbody></table></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El cierre y tu caso",
+      "texto": [
+        "La última reunión es la más importante para tu negocio: ahí sale el número que prueba tu servicio, el testimonio y la venta de los opcionales."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Lo que tiene el informe de cierre</p><div class=\"fx-lista\"><div><span><b>El antes y el después:</b> el presupuesto de materiales del día 1 contra el final, cuánto bajó y qué mejoró en calidad o en plazo.</span></div><div><span><b>El testimonio:</b> tres preguntas, en video corto o por escrito. Qué tenían antes, qué cambió y a quién se lo recomendarían.</span></div><div><span><b>Los opcionales:</b> en la misma reunión ofrecés la gestión de compras y la supervisión en obra, que se cotizan aparte y duran lo que dura la obra.</span></div><div><span><b>Tu caso:</b> con el permiso del cliente, el antes y el después va a tu contenido. Es la prueba más fuerte que vas a tener.</span></div></div></div>"
+    },
+    {
+      "cid": 0,
+      "titulo": "El espacio de tu primera obra",
+      "consigna": "Cuando arranques la primera prueba, pegá acá el link de su espacio en Notion, así lo vemos con vos.",
+      "campo": "texto",
+      "alto": 2,
+      "placeholder": "Link al espacio de la obra"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que sigue",
+      "texto": [
+        "Con las tres pruebas cerradas y sus números, fijamos tu precio definitivo y armamos tus primeros casos para el contenido."
+      ]
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Pedir las tres reuniones de las pruebas para la semana del 7/12",
+      "semana": 1
+    },
+    {
+      "titulo": "Duplicar el espacio de obra para la primera prueba",
+      "semana": 1
+    },
+    {
+      "titulo": "Hacer la primera reunión de arranque con el formulario",
+      "semana": 2
+    },
+    {
+      "titulo": "Entregar el primer diagnóstico",
+      "semana": 4
+    },
+    {
+      "titulo": "Cerrar la primera prueba con el informe del antes y el después",
+      "semana": 6
+    }
+  ]
+}
