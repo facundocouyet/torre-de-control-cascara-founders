@@ -1,7 +1,7 @@
 {
   "regla": "El ritmo es una alerta de seguimiento, no un juicio sobre el resultado. Al día: hubo contacto en los últimos 14 días y hay un próximo paso (una reunión con fecha o una carta que está completando). Sin próximo paso: hay noticias, pero no hay reunión agendada ni carta abierta. Sin noticias: pasaron más de 14 días sin saber nada. Los que están en sign off van aparte, en cierre.",
   "dias_sin_noticias": 14,
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "campos": "pilar: en qué pilar de la columna está parado (Oferta, Contenido, Demanda, Venta, Entrega o Cierre). pelota: quién tiene que mover ahora (Facu, Franco, Teo, Aye, Fede, Juana o cliente). plata: si lanza o abre una ventana de venta, la fecha y qué pasa. Los actualiza el pulso cada mañana.",
   "clientes": {
     "sofia-galvis": {
@@ -77,23 +77,23 @@
       "pelota": "Aye"
     },
     "sebastian": {
-      "ultimo": "2026-11-27",
-      "que": "27/11 (1:1 y #cf-sebastian): Facu le pidió toda la info de las llamadas, los inscriptos y los que estuvieron en el bootcamp para armar la estrategia el lunes 30/11. Seba propone pauta y arrancar el cohort en enero.",
-      "proximo": "2026-11-30",
-      "paso": "Seba: pasar la info de llamadas e inscriptos; Facu arma la estrategia post bootcamp y se define diciembre o enero.",
+      "ultimo": "2026-11-30",
+      "que": "30/11: Seba mandó en #cf-sebastian el cruce de leads (días 1 a 3 del bootcamp y eventos presenciales) y pidió llamada el 1/12 a la mañana: el cohort arranca la semana que viene y no tiene a nadie asegurado. Facu propuso las 9; Seba pidió confirmación a las 21:25 y quedó sin respuesta.",
+      "proximo": "2026-12-01",
+      "paso": "Facu: confirmar la llamada y armar con Seba el outreach de esta semana.",
       "carta": "Calendario de lanzamiento activa; después el workshop y la venta B2C.",
       "pilar": "Venta",
-      "pelota": "cliente",
+      "pelota": "Facu",
       "plata": {
         "fecha": "2026-11-30",
         "que": "Cierre de plazas del cohort fundador de «Gira la Cámara» (en revisión: Seba propone pasarlo a enero)."
       }
     },
     "sol-boutmy": {
-      "ultimo": "2026-11-14",
-      "que": "13/11: 1:1 con Facu y Fede (Fathom 202891516): campaña de contenido de las fundadoras para vender 1 o 2 contratos de ticket alto que paguen editor y liberen a Viole para clientes. 13–14/11: Facu les devolvió la propuesta (presentar solo el servicio de 90 días) y les dejó en la app la carta de la campaña con accionables y ejemplo en Notion.",
-      "proximo": "2026-11-22",
-      "paso": "Sol y Fede: escribir la campaña antes del 22/11 para grabar a fines de noviembre.",
+      "ultimo": "2026-11-30",
+      "que": "30/11: Facu les dejó en la app la devolución «Su campaña, leída» (commit 68c6f96): diciembre para dejar el perfil impecable, ManyChat y el vivero grabado; en enero la campaña sube de intensidad y la venta llega en febrero.",
+      "proximo": "2026-12-02",
+      "paso": "1:1 con Facu mié 2/12 15:00 sobre la devolución.",
       "carta": "Tu marca, tu mejor cliente (activa).",
       "pilar": "Oferta",
       "pelota": "cliente"
