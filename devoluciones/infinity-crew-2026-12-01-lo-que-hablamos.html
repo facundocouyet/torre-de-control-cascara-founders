@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Lo que hablamos y lo que sigue</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 1/12</div>
+<h1>Lo que hablamos y lo que sigue</h1>
+<p class="bajada">Fábio, Elouise: acá queda escrito lo de la Clarity Call. Dónde están hoy, el camino hasta febrero, lo que tienen que pensar de la oferta antes de la llamada y cómo documentar mientras tanto.</p>
+<div class="lista"><div><div class="et">Esta semana</div><div class="tx">La auditoría en la app y las propuestas por Slack.</div></div><div><div class="et">Lunes o martes</div><div class="tx">La llamada de oferta.</div></div><div><div class="et">Febrero</div><div class="tx">El relanzamiento de Infinity Crew.</div></div></div>
+<section><div class="n">01</div><h2>Dónde están hoy</h2>
+<div class="paso"><div class="k">Lo que venden</div><div><b>Registro</b><span>Foto y video de viajes, partidos y eventos para clientes fijos, el principal un equipo de fútbol que acompañan de junio a diciembre. La publicación y la estrategia quedan del lado del cliente.</span></div></div>
+<div class="paso"><div class="k">Cómo entra el trabajo</div><div><b>Según lo que llega</b><span>Cuando una propuesta sirve económicamente y la pueden resolver, dicen que sí. Eso obliga a armar un servicio distinto para cada cliente, hace difícil sumar gente al equipo y deja pocos casos documentados para mostrar.</span></div></div>
+<div class="paso"><div class="k">Lo que tienen a favor</div><div><b>Criterio, oficio y acceso</b><span>Son un estudio creativo con mirada de storytelling, viajan con sus clientes y ya producen mucho material. Lo que falta es ordenar la oferta para que ese criterio se venda como estrategia.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>El camino hasta febrero</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Cuándo</th><th>Qué hacemos</th><th>Qué sale</th></tr></thead><tbody><tr><td>Esta semana</td><td>La auditoría en la app y las propuestas por Slack</td><td>La foto de lo que venden hoy</td></tr><tr><td>Lunes 7 o martes 8/12</td><td>La llamada de oferta</td><td>La oferta nueva, con precio y condiciones</td></tr><tr><td>Hasta las fiestas</td><td>El cliente ideal, los ángulos y el calendario de contenido</td><td>Saber a quién le venden y cómo le hablan</td></tr><tr><td>Enero</td><td>Producir el contenido y ordenar las bases: equipo, edición y procesos</td><td>El contenido listo antes de salir</td></tr><tr><td>Febrero</td><td>El relanzamiento de sus servicios</td><td>Las primeras ventas de la oferta nueva</td></tr></tbody></table></div>
+</section>
+<section><div class="n">03</div><h2>La oferta, antes de la llamada</h2>
+<p>La dirección que hablamos: un estudio creativo que vende primero la estrategia de contenido y después la ejecución, con su equipo. Así el cliente paga por su criterio, y el registro pasa a ser una parte de un trabajo más grande.</p>
+<div class="paso"><div class="k">El ciclo</div><div><b>Tres meses</b><span>Estrategia de contenido para tres meses y la producción de ese contenido. Al final del ciclo, un informe con lo que funcionó, los puntos de mejora y una propuesta nueva para los tres meses siguientes.</span></div></div>
+<div class="paso"><div class="k">Las condiciones</div><div><b>Por adelantado</b><span>El pago completo por adelantado con un descuento, o en dos cuotas. Siempre antes de entregar, así el cliente llega comprometido con el proceso.</span></div></div>
+<div class="paso"><div class="k">Sus clientes de hoy</div><div><b>Los primeros a los que se la ofrecen</b><span>A los que usan el contenido para vender, ofrézcanles la oferta nueva a un precio de prueba. Les sirve para documentar el primer caso con resultados.</span></div></div>
+<p>Para llegar a la llamada con la oferta pensada, respondan estas preguntas por Slack o en una nota. Con frases cortas alcanza.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Pregunta</th><th>Para qué sirve</th></tr></thead><tbody><tr><td>Si hoy empezaran de cero, ¿qué servicio les gustaría vender?</td><td>Ver la oferta que les entusiasma</td></tr><tr><td>¿Cuáles de sus clientes usan el contenido para vender? Nombren hasta tres</td><td>Encontrar a quién le sirve más lo que hacen</td></tr><tr><td>¿Qué resultado podría mostrar un cliente al terminar tres meses con ustedes?</td><td>Escribir la promesa de la oferta</td></tr><tr><td>¿Cuánto les cuesta producir un mes de un cliente, entre horas, viajes y edición?</td><td>Poner un precio que les deje margen</td></tr><tr><td>¿Qué parte del trabajo disfrutan y cuál delegarían mañana?</td><td>Armar los roles del equipo</td></tr><tr><td>¿Qué propuestas perdieron en el último año y qué les dijeron?</td><td>Conocer las objeciones antes de vender</td></tr></tbody></table></div>
+</section>
+<section><div class="n">04</div><h2>Documentar mientras tanto</h2>
+<p>Hasta que tengamos la estrategia de contenido, el objetivo es mantener las redes activas y juntar material para el relanzamiento. Una pieza por semana alcanza.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Formato</th><th>Cómo se hace</th><th>Dónde va</th></tr></thead><tbody><tr><td>La charla entre ustedes</td><td>10 a 15 minutos sentados en un lugar lindo, con dos cámaras o un celular y un micrófono. Un tema por charla: un cliente, un viaje, una decisión</td><td>Completa en YouTube y en cortes para reels</td></tr><tr><td>Detrás de escena</td><td>En cada viaje o rodaje: la llegada, el armado, el momento clave y el cierre. Con la cámara y además con el celular en vertical</td><td>Reels e historias</td></tr><tr><td>El caso</td><td>Qué fuimos a hacer, qué se complicó, cómo lo resolvimos y qué quedó</td><td>Carrusel o reel</td></tr></tbody></table></div>
+<div class="paso"><div class="k">La misma historia, varios ángulos</div><div><b>Un viaje da para mucho</b><span>El viaje en sí, el oficio (cómo filman y deciden), el cliente (qué necesitaba y qué se llevó) y ustedes dos como dupla. Cada ángulo es una pieza distinta.</span></div></div>
+<div class="paso"><div class="k">El orden</div><div><b>Una carpeta por viaje o cliente</b><span>Con la fecha y el material crudo adentro. En enero, cuando armemos el calendario, todo esto ya está a mano.</span></div></div>
+<div class="paso"><div class="k">La edición</div><div><b>Se delega</b><span>Para elegir editor, primero el criterio estético; la técnica se entrena. Armen un brief corto con tres referencias de cómo quieren que se vea, y pruébenlo con una pieza paga.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>Lo que sigue</h2>
+<div class="paso"><div class="k">Esta semana</div><div><b>Tres cosas</b><span>La auditoría completa en la app. Las propuestas, un par de entregables y las respuestas de la oferta por Slack. Una charla grabada y una pieza subida.</span></div></div>
+<div class="paso"><div class="k">Lunes 7 o martes 8/12</div><div><b>La llamada de oferta</b><span>Agéndenla desde la app. Llegan con todo esto y salen con la oferta armada.</span></div></div>
+</section>
+<footer><span>Cáscara Founders</span><span>Infinity Crew · Devolución de Facu · 1/12/2026</span></footer>
+</div></body></html>

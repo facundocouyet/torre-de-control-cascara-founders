@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Tu serie para Garita, con su mecanismo y su medición</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 2/12</div>
+<h1>Tu serie para Garita, con su mecanismo y su medición</h1>
+<p class="bajada">Mili, Cande: leí el guion de «Punto de partida». La historia está muy bien y es para Garita. Acá van los ajustes chicos para que cada capítulo pida algo, la propuesta para los dueños con su mecanismo y cómo medirla, y el SOP del laboratorio para usarla de caso. Filman jueves y viernes, así que esto es para mostrar antes.</p>
+<div class="lista"><div><div class="et">El guion</div><div class="tx">Tres ajustes chicos, sin tocar la historia.</div></div><div><div class="et">Para los dueños</div><div class="tx">«Probá algo distinto»: un sorteo y un pedido por capítulo.</div></div><div><div class="et">Para A2</div><div class="tx">Su primer caso de laboratorio, con hipótesis y números.</div></div></div>
+<section><div class="n">01</div><h2>Lo que funciona del guion</h2>
+<div class="paso"><div class="k">El arco</div><div><b>Tres capítulos que se entienden solos</b><span>La búsqueda, el intento y el encuentro. Cande busca algo nuevo y termina disfrutando lo que ya tenía. Se puede ver cada capítulo por separado y los tres juntos cierran.</span></div></div>
+<div class="paso"><div class="k">Garita</div><div><b>El lugar donde se encuentran</b><span>La marca aparece donde tiene que estar, sin cortar la historia. Y la serie recorre los tres locales: Nueva Córdoba, Costa Warcalde y Zona Sur.</span></div></div>
+<div class="paso"><div class="k">El barista</div><div><b>La fidelidad contada en escena</b><span>Que los reconozca y les pregunte por lo de siempre es lo que Garita quiere que sienta su cliente.</span></div></div>
+<div class="paso"><div class="k">El tema</div><div><b>«Probar algo distinto» contra «lo de siempre»</b><span>Le calza perfecto a una cafetería, y el final se resuelve con un café: Cande pide lo mismo que Pedro. Ese tema es la campaña entera.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>Tres ajustes al guion</h2>
+<p>Hoy el café nunca tiene nombre y ningún capítulo le pide algo a quien lo mira. Con estos tres cambios la historia queda igual y la serie empieza a trabajar para el local.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Dónde</th><th>Cómo está</th><th>Cómo queda</th></tr></thead><tbody><tr><td>Capítulo 1, escena 1</td><td>«¿Qué me recomendás?» y pide sin que se sepa qué</td><td>El barista le recomienda uno de los dos cafés nuevos por su nombre, con un primer plano del vaso</td></tr><tr><td>Capítulo 1, cierre</td><td>«Mañana empezamos a probar cosas nuevas»</td><td>Placa final: «¿Y vos qué vas a probar? Comentá PROBAR»</td></tr><tr><td>Capítulo 2, escena 1</td><td>«Hoy voy a probar algo distinto»</td><td>Pide el café nuevo por su nombre. La lista de actividades se ve en pantalla</td></tr><tr><td>Capítulo 3, escenas 3 y 4</td><td>«Lo de siempre» de Pedro, sin nombre</td><td>Un café reconocible de Garita. Después de «Mmm… me gusta, che», placa: «Lo de siempre, con tu persona de siempre»</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Pádel, pilates y running</div><div><b>Una colaboración posible</b><span>Si esos espacios están cerca de los locales, se pueden sumar al sorteo o a un beneficio cruzado. Suma alcance sin costo para Garita.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>La propuesta para los dueños: «Probá algo distinto»</h2>
+<p>Una serie como esta trae gente nueva a la cuenta y genera cercanía. Para que eso se mida, al final de cada capítulo hay algo gratis a cambio de que la persona haga algo: dejar sus datos o ir al local.</p>
+<div class="paso"><div class="k">El centro</div><div><b>El sorteo de un café por día durante un año</b><span>Para participar, comentan o mandan por mensaje la palabra PROBAR. ManyChat les manda un formulario corto: nombre, WhatsApp, a qué local van y qué piden siempre. Garita se queda con una base de clientes con datos de consumo, y el costo real es el insumo de un café por día.</span></div></div>
+<p>Garita no quiere ser la cafetería de los descuentos, así que lo que se da a cambio son experiencias y producto: probar, sumar puntos, llevarse algo de la serie.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Capítulo</th><th>Lo que se le pide al que mira</th><th>Lo que se mide</th></tr></thead><tbody><tr><td>1 · La búsqueda</td><td>Comentá PROBAR y participá por el año de café</td><td>Registros al sorteo</td></tr><tr><td>2 · El intento</td><td>Decí «algo distinto» en caja y probá gratis una muestra del café nuevo</td><td>Canjes y ventas del café nuevo, por local</td></tr><tr><td>3 · El encuentro</td><td>Vení con tu persona de siempre, decí «lo de siempre» y suman puntos dobles en Garita Club, o se llevan el vaso brandeado de la serie</td><td>Canjes de a dos y clientes nuevos en Garita Club</td></tr></tbody></table></div>
+<div class="paso"><div class="k">El calendario</div><div><b>Los tres capítulos en una semana</b><span>Un adelanto antes y los tres capítulos en siete días. El sorteo cierra 48 horas después del último y antes de Navidad, así el ganador se anuncia en las fiestas.</span></div></div>
+<div class="paso"><div class="k">Lo que hace el local</div><div><b>Dos cosas</b><span>Que el personal sepa las palabras y cómo cargar cada canje, y que se anote por local cuántos hubo cada día.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>Cómo se mide</h2>
+<p>Antes de estrenar, anoten cuánto se vendió del café destacado en las dos semanas anteriores. Ese es el punto de partida.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Número</th><th>De dónde sale</th><th>Para qué sirve</th></tr></thead><tbody><tr><td>Vistas y retención de cada capítulo</td><td>Las estadísticas de Instagram</td><td>Saber si la historia engancha</td></tr><tr><td>Registros al sorteo</td><td>El formulario de ManyChat</td><td>La base de clientes que gana Garita</td></tr><tr><td>Canjes en caja</td><td>El registro del local, por palabra y por local</td><td>Cuánta gente fue al local por la serie</td></tr><tr><td>Ventas del café destacado</td><td>Antes contra durante la campaña</td><td>El impacto en ventas</td></tr><tr><td>Clientes nuevos en Garita Club</td><td>La app</td><td>Cuántos se quedan</td></tr></tbody></table></div>
+<div class="paso"><div class="k">El informe</div><div><b>Al cerrar la campaña</b><span>Con estos cinco números le muestran a Garita qué movió la serie. Es la base para pedir presupuesto en la próxima, empezando por el evento de marzo.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>Lo que sigue con Garita</h2>
+<p>Para proponer después de esta campaña, con los números en la mano:</p>
+<div class="paso"><div class="k">El producto que pide la comunidad</div><div><b>Con la base del sorteo</b><span>En el formulario o en una historia, pregunten qué café o qué producto les gustaría que tenga Garita. El más pedido se lanza como «el café de la comunidad» y se mide cuánto vende. Es la forma más clara de mostrar que la base sirve para vender.</span></div></div>
+<div class="paso"><div class="k">Una membresía paga</div><div><b>Un club de los que vienen siempre</b><span>Algunos cafés por mes con beneficios para socios. Convierte al cliente fiel en un ingreso fijo.</span></div></div>
+<div class="paso"><div class="k">Una app propia</div><div><b>En lugar del proveedor de Garita Club</b><span>Con los datos de consumo de cada cliente, a escala chica. Es un servicio que A2 le puede vender.</span></div></div>
+<div class="paso"><div class="k">El evento de marzo</div><div><b>Con la base que deja esta campaña</b><span>Los registrados del sorteo son los primeros invitados.</span></div></div>
+</section>
+<section><div class="n">06</div><h2>Para A2: el SOP del laboratorio</h2>
+<p>Este es el proceso que van a repetir con cada cliente: hipótesis, pieza, mecanismo, medición e informe. Con Garita lo hacen por primera vez y queda como su caso.</p>
+<div class="paso"><div class="k">Paso 1 · La hipótesis</div><div><b>Escrita antes de estrenar, en una ficha</b><span>Una frase y tres números. La frase: «Una microficción con el ángulo &quot;probá algo distinto&quot; lleva gente al local a probar el café nuevo». Los números que esperan: registros al sorteo, canjes en caja y suba de ventas del café destacado. Si después dan más o menos, igual sirve: eso es lo que se aprende.</span></div></div>
+<div class="tw"><table class="tabla"><thead><tr><th>Campo de la ficha</th><th>Ejemplo con Garita</th></tr></thead><tbody><tr><td>Cliente y objetivo de negocio</td><td>Garita · que más clientes prueben los cafés nuevos y vuelvan</td></tr><tr><td>Pieza</td><td>Miniserie de 3 capítulos, «Punto de partida»</td></tr><tr><td>Mecanismo</td><td>Sorteo con PROBAR + una palabra en caja por capítulo</td></tr><tr><td>Lo que esperamos</td><td>Registros, canjes y suba de ventas, con un número para cada uno</td></tr><tr><td>Cómo lo medimos</td><td>ManyChat, la planilla de canjes del local y las ventas de antes</td></tr><tr><td>Fecha de cierre</td><td>48 horas después del último capítulo</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Paso 2 · El punto de partida</div><div><b>Antes de estrenar</b><span>Pídanle a Garita las ventas del café destacado de las dos semanas anteriores, por local, y cuántos usuarios tiene Garita Club. Anoten los seguidores de la cuenta ese día. Sin ese «antes», el «después» no se puede mostrar.</span></div></div>
+<div class="paso"><div class="k">Paso 3 · ManyChat</div><div><b>La palabra PROBAR</b><span>Una automatización por comentario y por mensaje directo con la palabra PROBAR. Responde con un mensaje corto y el link al formulario: nombre, WhatsApp, local al que va, qué pide siempre y qué le gustaría que tenga Garita. Las respuestas caen en una planilla. Pruébenlo ustedes dos antes del estreno.</span></div></div>
+<div class="paso"><div class="k">Paso 4 · El local</div><div><b>Una planilla de canjes</b><span>Una hoja por local con fecha, palabra dicha y cantidad. El encargado la completa al cierre del día. Antes del estreno, una reunión de diez minutos con el personal para explicar las palabras y qué se da en cada caso.</span></div></div>
+<div class="paso"><div class="k">Paso 5 · El detrás de escena</div><div><b>Jueves y viernes, con el celular en vertical</b><span>Lista de tomas: la lectura del guion, el coaching con los actores, el armado de cada locación, una toma de cada escena desde atrás de cámara, ustedes dirigiendo y el cierre del rodaje. Cada noche, cinco minutos de audio contando qué salió y qué se complicó: es el material para el caso.</span></div></div>
+<div class="paso"><div class="k">Paso 6 · La lectura de cada día</div><div><b>Mientras corre la campaña</b><span>Todos los días, a la misma hora, anoten en una sola planilla las vistas de cada capítulo, los registros y los canjes por local. Si un capítulo no engancha, se ajusta la historia o la placa del siguiente.</span></div></div>
+<div class="paso"><div class="k">Paso 7 · El informe para Garita</div><div><b>Una semana después del cierre</b><span>Una página: la hipótesis, los cinco números contra el punto de partida, qué funcionó, qué cambiarían y la propuesta siguiente (el evento de marzo o la membresía). Se presenta en una reunión, con la base de clientes como regalo.</span></div></div>
+<div class="paso"><div class="k">Paso 8 · El caso para A2</div><div><b>Lo que publican ustedes</b><span>Un carrusel de siete placas: el desafío de Garita, la idea, el rodaje, el mecanismo, los números, lo que aprendieron y «esto es lo que hacemos en A2». Y un reel con el detrás de escena. Pídanle a Garita permiso para mostrar los números antes de publicar.</span></div></div>
+<section><div class="n">07</div><h2>Lo que sigue</h2>
+<div class="paso"><div class="k">Hoy o mañana</div><div><b>Mostrar la propuesta a los dueños</b><span>Los tres ajustes del guion, el sorteo y las palabras en caja. Que elijan el café nuevo, la muestra y el vaso de la serie, y que les pasen las ventas de las dos semanas anteriores.</span></div></div>
+<div class="paso"><div class="k">Jueves y viernes</div><div><b>El rodaje</b><span>Con los ajustes y el detrás de escena.</span></div></div>
+<div class="paso"><div class="k">Antes de estrenar</div><div><b>Dejar todo armado</b><span>La ficha de la hipótesis, ManyChat probado, la planilla de canjes en cada local y el personal avisado.</span></div></div>
+</section>
+<footer><span>Cáscara Founders</span><span>A2 · Devolución de Facu · 2/12/2026</span></footer>
+</div></body></html>
