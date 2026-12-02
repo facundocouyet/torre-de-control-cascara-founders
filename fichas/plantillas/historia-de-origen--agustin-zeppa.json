@@ -1,0 +1,131 @@
+{
+  "modulo": "historia-de-origen",
+  "slug": "agustin-zeppa",
+  "founder": "Agustín Zeppa (facturitas)",
+  "por_que_propia": "Escrita para Agustín después de su 1:1 del 1/12 (Fathom 208371329): Facu le prometió el SOP para grabar su historia en formato largo para YouTube, como primer contenido de su marca personal de CEO, mientras se arma la estrategia. Incluye lo que tiene que mandar por Slack para la sesión de oferta.",
+  "titulo": "Tu historia de founder, en una charla",
+  "bajada": "El primer contenido de tu marca personal: una charla larga para YouTube contando cómo nació facturitas, y lo que nos mandás para armar la estrategia.",
+  "cuando": "Esta semana y la que viene, mientras armamos la estrategia de contenido.",
+  "lista_cuando": "La charla grabada y subida a YouTube, los primeros cortes listos, y el informe de clientes y embudo mandado por Slack.",
+  "pasos": [
+    "Mandá por Slack el informe de clientes, embudo y pauta.",
+    "Escribí tus cinco momentos y elegí quién te pregunta.",
+    "Grabá la charla, aprovechando los días en la costa.",
+    "Subila a YouTube y pegá el link acá.",
+    "Agendá la sesión de oferta para el jueves que viene."
+  ],
+  "bajada_envio": {
+    "founder": "Agus",
+    "porque": "Facturitas tiene diez mil usuarios y una comunicación muy de producto. Para que un usuario te deje su clave fiscal tiene que confiar, y para confiar necesita saber quiénes están atrás. Tu marca personal como CEO es la primera respuesta, y se construye contando lo que ya están haciendo.",
+    "objetivo": "Tu historia grabada y publicada en YouTube, con sus cortes, mientras armamos la estrategia de facturitas con lo que nos mandes.",
+    "mindset": "La marca personal se acumula: cada pieza suma confianza y autoridad para facturitas, para levantar capital o para lo que venga. Contalo como se lo contarías a un amigo."
+  },
+  "secciones": [
+    {
+      "nuestro": true,
+      "titulo": "Por qué tu historia primero",
+      "texto": [
+        "Mientras armamos la estrategia de facturitas, lo que más práctica te da es tu marca personal. Vos no sos la cara que vende el producto: sos el CEO que cuenta cómo se construye una startup. Eso genera la confianza que hoy le falta al paso de la clave fiscal.",
+        "Empieza por un formato largo porque es el más fácil de sostener: una charla da para un mes de piezas cortas."
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "El formato",
+      "texto": [
+        "Una charla, como si se lo contaras a alguien de confianza."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Cómo se arma</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th></th><th>Cómo</th></tr></thead><tbody><tr><td>El formato</td><td class=\"gris\">Una charla larga en horizontal, de 20 a 40 minutos, para YouTube</td></tr><tr><td>Quién pregunta</td><td class=\"gris\">Uno de tus socios o un amigo de confianza. Vos respondés: así sale natural, como el formato entrevista que ya les funciona</td></tr><tr><td>Dónde</td><td class=\"gris\">Donde trabajan: la oficina o la mesa donde arrancó facturitas. Sentados, con luz de ventana de costado</td></tr><tr><td>El equipo</td><td class=\"gris\">Dos celulares o dos cámaras (uno de frente y uno de costado) y un micrófono corbatero para cada uno</td></tr><tr><td>El guion</td><td class=\"gris\">Ninguno. Una lista de preguntas y tus cinco momentos anotados</td></tr></tbody></table></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Los cinco momentos",
+      "texto": [
+        "La charla tiene que pasar por estos cinco. El error más común es contar toda la cronología: elegí los momentos que explican tus decisiones."
+      ],
+      "figura": "<ol class=\"pasos\"><li><strong>Punto de partida:</strong> qué hacías antes.</li><li><strong>Quiebre:</strong> qué pasó que te hizo arrancar.</li><li><strong>Descubrimiento:</strong> qué entendiste en el camino.</li><li><strong>Hoy:</strong> qué es facturitas y para quién.</li><li><strong>Hacia dónde:</strong> lo que vienen a construir.</li></ol>"
+    },
+    {
+      "cid": 0,
+      "titulo": "Tus cinco momentos",
+      "consigna": "Uno por renglón, en una o dos frases. Es tu ayuda memoria para la charla.",
+      "campo": "lineas",
+      "lineas": [
+        "Punto de partida",
+        "Quiebre",
+        "Descubrimiento",
+        "Hoy",
+        "Hacia dónde"
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "Las preguntas",
+      "texto": [
+        "Pasáselas a quien te pregunta. No hace falta seguirlas en orden: son para que la charla no se corte."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Para quien te pregunta</p><div class=\"fx-lista\"><div><span><b>De dónde venís:</b> qué estudiaste, dónde trabajabas y qué hacías antes de facturitas.</span></div><div><span><b>El quiebre:</b> cuándo decidieron renunciar los tres y qué les dio el empujón.</span></div><div><span><b>La idea:</b> por qué facturar por WhatsApp, y qué problema viste de cerca.</span></div><div><span><b>El primer usuario:</b> quién fue y cómo llegó.</span></div><div><span><b>Lo que salió bien:</b> el video del Mundial, o el día que pidieron la clave fiscal automática y los registros se multiplicaron.</span></div><div><span><b>Lo que costó:</b> la decisión más difícil de estos dos años.</span></div><div><span><b>Lo que aprendiste:</b> como ingeniero metido en marketing.</span></div><div><span><b>Hacia dónde van:</b> la herramienta para que cualquier negocio chico cobre, facture y se gestione.</span></div><div><span><b>Al que arranca:</b> qué le dirías a alguien que hoy tiene una idea y un trabajo fijo.</span></div></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El día de la grabación",
+      "texto": [],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Antes y durante</p><div class=\"fx-lista\"><div><span>Hacé una prueba de dos minutos y escuchala con auriculares antes de arrancar.</span></div><div><span>Grabá todo de corrido. Si te trabás, seguí: se corta en la edición.</span></div><div><span>Mirá a quien te pregunta, a la cámara no.</span></div><div><span>Al final, grabá dos minutos extra respondiendo «¿qué es facturitas en una frase?».</span></div><div><span>Con el celular en vertical, grabá también unas tomas de ustedes trabajando: sirven para los cortes.</span></div></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que sale de una charla",
+      "texto": [
+        "Va en tus cuentas personales: arrancá un canal de YouTube y usá tu Instagram. La edición, delegala: buscá un editor con el tarifario de Cáscara como referencia, y quedate con el criterio de qué cortes salen."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Una charla, un mes de piezas</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th>Pieza</th><th>Dónde va</th><th>Cuándo</th></tr></thead><tbody><tr><td>La charla completa</td><td class=\"gris\">YouTube, en tu canal personal</td><td class=\"gris\">La semana que la grabás</td></tr><tr><td>Tres a cinco cortes verticales de 30 a 60 segundos</td><td class=\"gris\">Tu Instagram personal, uno por semana</td><td class=\"gris\">Desde la semana siguiente</td></tr><tr><td>Un carrusel con los cinco momentos</td><td class=\"gris\">Tu Instagram personal</td><td class=\"gris\">Junto con el primer corte</td></tr><tr><td>Historias con el link a YouTube</td><td class=\"gris\">Tu cuenta personal, y facturitas lo comparte</td><td class=\"gris\">El día que sale</td></tr></tbody></table></div></div>"
+    },
+    {
+      "cid": 1,
+      "titulo": "Tu charla",
+      "consigna": "Pegá el link de YouTube cuando esté subida, y el de los cortes cuando salgan.",
+      "campo": "lineas",
+      "lineas": [
+        "Link a la charla en YouTube",
+        "Links a los cortes"
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que nos mandás por Slack",
+      "texto": [
+        "En paralelo, el informe que hablamos. No hace falta un formulario: mandalo como lo tengas, en un documento o en un artifact. Con eso armamos la sesión de oferta y después la estrategia de contenido."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Lo que tiene que tener</p><div class=\"fx-lista\"><div><span><b>Tus clientes:</b> los tres segmentos que más pagan (comercios chicos y servicios profesionales), qué hacen, cuánto facturan, por qué los eligen y casos con nombre.</span></div><div><span><b>El embudo:</b> los pasos de la web y de WhatsApp con el número de personas en cada uno, y dónde se caen (la clave fiscal).</span></div><div><span><b>Las pantallas:</b> lo que ve el usuario desde que llega hasta que factura, web y WhatsApp. Puede ir en un artifact.</span></div><div><span><b>La pauta:</b> cuánto invierten, en qué contenidos, qué costo por registro tienen y qué dicen los UTM de cada pieza.</span></div><div><span><b>Lo que te dicen:</b> las preguntas y objeciones que más se repiten en WhatsApp y en soporte.</span></div></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que sigue",
+      "texto": [
+        "Con el informe, la sesión de oferta el jueves que viene, y después nos juntamos a bajar la estrategia de marketing y contenido de facturitas: qué hace cada cuenta, los ángulos por cliente ideal y la primera campaña. En enero, a producir."
+      ]
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Mandar por Slack el informe de clientes, embudo y pauta",
+      "semana": 1
+    },
+    {
+      "titulo": "Escribir tus cinco momentos y elegir quién te pregunta",
+      "semana": 1
+    },
+    {
+      "titulo": "Grabar la charla de tu historia",
+      "semana": 2
+    },
+    {
+      "titulo": "Subir la charla a YouTube y sacar los primeros cortes",
+      "semana": 2
+    },
+    {
+      "titulo": "Agendar la sesión de oferta",
+      "semana": 2
+    }
+  ]
+}
