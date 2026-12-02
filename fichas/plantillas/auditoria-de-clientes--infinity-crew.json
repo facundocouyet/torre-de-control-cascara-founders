@@ -1,0 +1,76 @@
+{
+ "modulo": "auditoria-de-clientes",
+ "slug": "infinity-crew",
+ "founder": "Fábio y Elouise (Infinity Crew)",
+ "bajada": "Lo que quedó de la Clarity Call: sus clientes de hoy, quién trabaja con ustedes y lo que quieren vender. Con eso van a la llamada de oferta con la lectura hecha.",
+ "cuando": "Esta semana, antes de la llamada de oferta del lunes o martes.",
+ "lista_cuando": "Están sus clientes con lo que les venden, a qué valor y cómo lo producen, quién trabaja con ustedes y lo que quieren vender, y mandaron por Slack las propuestas comerciales y algunos entregables.",
+ "pasos": [
+  "Completen una fila por cliente, los de ahora y los de los últimos meses, empezando por el equipo de fútbol.",
+  "Sumen quién trabaja con ustedes, también los editores que estuvieron probando.",
+  "Escriban lo que quieren vender, olvidándose por un momento de los clientes de hoy.",
+  "Manden por Slack las propuestas que enviaron y un par de entregables, y agenden la llamada de oferta para el lunes o martes."
+ ],
+ "bajada_envio": {
+  "founder": "Fábio y Elouise",
+  "porque": "En la Clarity Call quedó claro que hoy venden registro (foto y video de viajes y partidos) y que toman las propuestas según lo que entra. Para armar la oferta nueva primero hay que ver qué venden hoy, a quién, a qué valor y cómo lo producen.",
+  "objetivo": "Esta carta completa y las propuestas por Slack. Con eso sacamos las conclusiones para la llamada de oferta, donde se arma la oferta nueva.",
+  "mindset": "Cuéntenlo como funciona hoy, con números aunque sean aproximados. La app es para ordenarlos: lo que no entre acá, mándenlo por Slack como lo tengan."
+ },
+ "bloques_inicio": [
+  {
+   "nuestro": true,
+   "titulo": "Lo que quedó de la Clarity Call",
+   "texto": [
+    "Hoy venden registro a clientes fijos, el principal un equipo de fútbol que siguen de junio a diciembre. Lo que quieren vender es contenido que haga crecer las cuentas de sus clientes y que se convierta en ventas.",
+    "La dirección es vender primero la estrategia de contenido y después la ejecución con equipo, en ciclos de tres meses, con un informe al final de cada ciclo y el pago por adelantado o en dos cuotas.",
+    "El camino: esta auditoría, la llamada de oferta, el cliente ideal con sus ángulos y la estrategia de marketing y contenido. Antes de las fiestas, las bases ordenadas; enero, producción; febrero, el relanzamiento.",
+    "Mientras tanto, documenten: charlas entre ustedes en un lugar lindo, la experiencia con cada cliente, lo que se complicó y cómo lo resolvieron. Suban algo cada semana para mantener las redes activas.",
+    "La edición se delega. Para elegir editor, primero el criterio estético; la técnica se entrena."
+   ]
+  }
+ ],
+ "ajustes": {
+  "0": {
+   "texto": [
+    "Lo que contaron en los Founder Insights y en la Clarity Call ya lo tenemos. Lo que falta son sus clientes, su equipo y lo que quieren vender, escritos.",
+    "Se completa con lo que ya saben, tal como está hoy. Las conclusiones las sacamos nosotros."
+   ]
+  },
+  "1": {
+   "titulo": "Sus clientes",
+   "consigna": "Una fila por cliente, los de ahora y los de los últimos meses. El nombre no hace falta si prefieren no ponerlo. Si de alguno no tienen un dato, déjenlo en blanco.",
+   "columnas": [
+    "Cliente",
+    "Qué le venden (entregables)",
+    "A qué valor y cada cuánto",
+    "Cómo lo producen: quién filma, quién edita",
+    "Qué resultado tuvo para el cliente",
+    "Cómo está la relación hoy"
+   ],
+   "filas": 10
+  },
+  "2": {
+   "titulo": "Quién trabaja con ustedes",
+   "consigna": "Una fila por persona: qué hace y cuánto le pagan. Sumen los editores que estuvieron probando y cómo les fue.",
+   "columnas": [
+    "Persona o rol",
+    "Qué hace",
+    "Cuánto le pagan"
+   ],
+   "filas": 5
+  },
+  "3": {
+   "titulo": "Lo que quieren vender",
+   "consigna": "Olvídense por un momento de los clientes de hoy: qué les gustaría vender, a qué tipo de cliente, qué resultado tendría que tener ese cliente con su contenido, y qué clientes o trabajos no quieren tomar más.",
+   "campo": "texto",
+   "alto": 8,
+   "placeholder": "..."
+  },
+  "4": {
+   "texto": [
+    "Lo cruzamos con lo que hablamos en la Clarity Call y con las propuestas que manden por Slack. Con eso van a la llamada de oferta a armar la oferta nueva, y de ahí sale el cliente ideal para la estrategia de contenido."
+   ]
+  }
+ }
+}

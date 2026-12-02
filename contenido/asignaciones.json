@@ -12,7 +12,7 @@
     "pausada": "pausada",
     "completada": "completada"
   },
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "clientes": {
     "aaron-aiello": {
       "activa": "funnel-de-servicio",
@@ -244,6 +244,12 @@
       "activa": "icp-mecanismo--daniel-urdaneta",
       "por_que": "1:1 con Facu del 6/11 (Fathom 200535161): Facu quedó en asignarle tareas en la app para armar la hipótesis de cliente ideal y oferta antes de Franco. Orden propuesto por el agente: cliente ideal primero, oferta después. 7/11, Facu: sin cartas genéricas; lo que pedían ya se lo dimos en las devoluciones o se escribe para él cuando toque. Se sacaron: one-sheeter-oferta.",
       "inicio": "2026-11-09"
+    },
+    "infinity-crew": {
+      "activa": "auditoria-de-clientes",
+      "siguiente": "icp-mecanismo",
+      "por_que": "Clarity Call del 1/12 (Fathom 208295910): hoy venden registro (foto y video) a clientes fijos, el principal un equipo de fútbol; quieren vender contenido con resultados. Facu quedó en cargarles la auditoría (clientes, entregables, valores, relación, propuestas) y que manden complementos por Slack; llamada de oferta lunes o martes 7-8/12. Dirección: estrategia de contenido primero y ejecución con equipo, ciclos de 3 meses. Bases antes de las fiestas, enero producción, febrero relanzamiento.",
+      "inicio": "2026-11-30"
     }
   },
   "sin_carta": {

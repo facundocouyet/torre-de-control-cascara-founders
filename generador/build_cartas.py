@@ -254,6 +254,18 @@ TPL = '''<template id="tpl-bajada">
 </template>'''
 
 
+def _nombres(founder):
+    """Primer nombre de cada founder: «Fábio y Elouise (Infinity Crew)» -> («Fábio y Elouise», True)."""
+    base = re.split(r"\s*\(", founder or "")[0].strip()
+    partes = [x for x in re.split(r"\s*(?:,|\by\b)\s*", base) if x.strip()]
+    if not partes:
+        return "", False
+    nombres = [x.split()[0] for x in partes]
+    if len(nombres) == 1:
+        return nombres[0], False
+    return ", ".join(nombres[:-1]) + " y " + nombres[-1], True
+
+
 def _plural(n):
     if n == 1: return "La carta está hecha cuando esto existe."
     if n == 2: return "La carta está hecha cuando estas dos cosas existen."
@@ -336,13 +348,15 @@ def construir(m, categoria, pl=None, bajada=None):
 
     # ---- la bajada, cuando viene escrita desde el generador
     if bajada and (bajada.get("porque") or bajada.get("objetivo") or bajada.get("mindset")):
-        quien = (bajada.get("founder") or "").split(" ")[0]
+        quien, varios = _nombres(bajada.get("founder"))
         out.append('<div class="bajada-bloque">')
         out.append('  <div class="tt">%s</div>'
                    % esc("Por qué esta carta, " + quien if quien else "Por qué esta carta"))
-        out.append('  <div class="sub">Esto lo escribimos para vos, sobre lo que venimos viendo en tu caso.</div>')
+        out.append('  <div class="sub">%s</div>' % (
+            "Esto lo escribimos para ustedes, sobre lo que venimos viendo en su caso." if varios
+            else "Esto lo escribimos para vos, sobre lo que venimos viendo en tu caso."))
         out.append('  <div class="bajada-grilla">')
-        for k, tx in (("Por qué te toca ahora", bajada.get("porque")),
+        for k, tx in (("Por qué les toca ahora" if varios else "Por qué te toca ahora", bajada.get("porque")),
                       ("El objetivo concreto", bajada.get("objetivo")),
                       ("Con qué cabeza encararla", bajada.get("mindset"))):
             if not tx: continue
