@@ -5,6 +5,15 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Miércoles 2 de diciembre
+
+Se cargaron las cuatro 1:1 de ayer y la reunión de Founders.
+
+- **Ingresos al día.** Infinity Crew, Las Lúas, A2 y Agustín Zeppa con lo que salió de sus 1:1; Gabriel sin refund; Rosario, Marcela, Galeano, Lara y Mecha con lo del 1/12; entra Iván Scavuzzo como ingreso sin ficha.
+- **Seba.** Su próximo paso pasa a la 1:1 de hoy 11:30.
+
+**Para mirar antes de subir:** que Iván Scavuzzo aparezca en ingresos sin romper nada en la app.
+
 ## Martes 1 de diciembre
 
 Las dos 1:1 de ayer a la torre y la pelota de Seba vuelve a vos.
