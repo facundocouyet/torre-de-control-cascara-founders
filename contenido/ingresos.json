@@ -1,6 +1,6 @@
 {
   "regla": "Clientes de Founders que ya entraron y todavía no tienen ficha: la ficha se escribe después de la Clarity Call. El slug es el de la app (clientes.slug) y el del canal cf-; las cartas escritas para ellos usan este slug. Cuando se escribe la ficha, el cliente sale de esta lista.",
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "clientes": [
     {
       "slug": "rosario-sola",
@@ -242,7 +242,7 @@
       "correo": null,
       "clarity": null,
       "canal": "cf-ivan-scavuzzo",
-      "nota": "Ingreso nuevo: canal #cf-ivan-scavuzzo con bienvenida de Archer el 2/12 9:04. START, correo y programa (falta confirmar)."
+      "nota": "Ingreso nuevo: canal #cf-ivan-scavuzzo con bienvenida de Archer el 2/12. 2/12: onboarding con Teo (Fathom 208706438): agencia atlion.io con equipo propio (40 a 50 creativos por día) y mentoría para agencias; objetivo USD 20.000 de cash collected por mes con orgánico (YouTube largo, reels) y Follow Me Ads, una sola cuenta de marca personal. Completa Founder Insights hasta el 5 al 7/12 y después agenda la Clarity con Facu. START y correo (falta confirmar)."
     }
   ]
 }

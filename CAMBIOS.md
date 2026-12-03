@@ -5,6 +5,16 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Jueves 3 de diciembre
+
+Seba pasa el cohort a enero y Sol se ve hoy.
+
+- **Seba.** La 1:1 del 2/12 dejó 10 llamadas y 0 cierres; el cohort arranca la primera semana de enero y la pelota es tuya hasta el lunes 7/12.
+- **Sol.** La 1:1 pasó a hoy 16:30.
+- **Iván Scavuzzo.** Onboarding con Teo cargado en ingresos; falta la Clarity.
+
+**Para mirar antes de subir:** el seguimiento de Seba en la torre.
+
 ## Miércoles 2 de diciembre
 
 Se cargaron las cuatro 1:1 de ayer y la reunión de Founders.

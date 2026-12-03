@@ -1,7 +1,7 @@
 {
   "regla": "El ritmo es una alerta de seguimiento, no un juicio sobre el resultado. Al día: hubo contacto en los últimos 14 días y hay un próximo paso (una reunión con fecha o una carta que está completando). Sin próximo paso: hay noticias, pero no hay reunión agendada ni carta abierta. Sin noticias: pasaron más de 14 días sin saber nada. Los que están en sign off van aparte, en cierre.",
   "dias_sin_noticias": 14,
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "campos": "pilar: en qué pilar de la columna está parado (Oferta, Contenido, Demanda, Venta, Entrega o Cierre). pelota: quién tiene que mover ahora (Facu, Franco, Teo, Aye, Fede, Juana o cliente). plata: si lanza o abre una ventana de venta, la fecha y qué pasa. Los actualiza el pulso cada mañana.",
   "clientes": {
     "sofia-galvis": {
@@ -77,23 +77,23 @@
       "pelota": "Aye"
     },
     "sebastian": {
-      "ultimo": "2026-12-01",
-      "que": "1/12: la llamada de las 9 no se hizo; Seba pidió a las 16 y Facu la pasó al 2/12 (DM). Calendario: «Seba - Facu» mié 2/12 11:30. El cohort arranca la semana que viene sin inscriptos asegurados.",
-      "proximo": "2026-12-02",
-      "paso": "Facu: 1:1 hoy 11:30 para el outreach del cohort y decidir diciembre o enero.",
+      "ultimo": "2026-12-02",
+      "que": "2/12 (Fathom 208765979): 10 llamadas de venta y 0 cierres después del bootcamp. El cohort pasa a la primera semana de enero (6 al 8/1); si cierra 1 a 3 en los follow-ups, se cobran y arrancan en enero. Seba sostiene que el problema es el lead sin presupuesto, no la llamada, y cuestiona lo que recibió; Facu le extiende el acompañamiento sin costo hasta enero o febrero.",
+      "proximo": "2026-12-07",
+      "paso": "Facu: analizar sus llamadas y su base, bajar el manejo de objeciones y el roadmap de relanzamiento de enero, y verlo el lun 7/12.",
       "carta": "Calendario de lanzamiento activa; después el workshop y la venta B2C.",
       "pilar": "Venta",
       "pelota": "Facu",
       "plata": {
-        "fecha": "2026-11-30",
-        "que": "Cierre de plazas del cohort fundador de «Gira la Cámara» (en revisión: Seba propone pasarlo a enero)."
+        "fecha": "2027-01-06",
+        "que": "Arranque del cohort de Gira la Cámara (tentativo 6 al 8/1)."
       }
     },
     "sol-boutmy": {
-      "ultimo": "2026-11-30",
-      "que": "30/11: Facu les dejó en la app la devolución «Su campaña, leída» (commit 68c6f96): diciembre para dejar el perfil impecable, ManyChat y el vivero grabado; en enero la campaña sube de intensidad y la venta llega en febrero.",
-      "proximo": "2026-12-02",
-      "paso": "1:1 con Facu mié 2/12 15:00 sobre la devolución.",
+      "ultimo": "2026-12-02",
+      "que": "2/12: Facu no llegó a la 1:1 de las 15 (reunión presencial demorada) y la pasó a hoy 3/12 16:30 («Be motion - Founders»).",
+      "proximo": "2026-12-03",
+      "paso": "1:1 con Facu hoy 16:30 sobre la devolución «Su campaña, leída».",
       "carta": "Tu marca, tu mejor cliente (activa).",
       "pilar": "Oferta",
       "pelota": "cliente"
