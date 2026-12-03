@@ -1,0 +1,97 @@
+{
+  "modulo": "webinar-de-venta",
+  "slug": "osmo",
+  "founder": "Ivana y Karina (Osmo Estudio)",
+  "por_que_propia": "Escrita para Osmo el 2/12, después de la devolución del recorrido y la charla: lo que faltaba para el 10/12 era el guion de la charla, las invitaciones listas para las 14 empresas y el contenido de estos días.",
+  "titulo": "La charla del 10/12, de la invitación a la Discovery",
+  "bajada": "El guion de la charla minuto a minuto, las invitaciones listas para mandar y el contenido que la empuja hasta el jueves.",
+  "cuando": "Esta semana, hasta la charla del jueves 10/12.",
+  "lista_cuando": "La charla hecha, el mail del día siguiente enviado y las primeras Discovery agendadas.",
+  "pasos": [
+    "Armen el formulario de inscripción y peguen el link acá.",
+    "Manden la invitación personal a las 14 empresas y a la base.",
+    "Publiquen el contenido de la semana y las historias diarias.",
+    "Ensayen la charla una vez con el guion.",
+    "El 11/12, el mail a todos los inscriptos con el link para agendar."
+  ],
+  "bajada_envio": {
+    "founder": "Ivi y Kari",
+    "porque": "La charla del 10/12 es la puerta de entrada para las empresas que eligieron. La devolución les dejó el plan día por día; acá está lo que faltaba para hacerla: el guion, las invitaciones y el contenido que la empuja.",
+    "objetivo": "La charla hecha el jueves, con las 14 empresas invitadas una por una, y las primeras Discovery agendadas al día siguiente.",
+    "mindset": "No importa si vienen 3 o 30: lo que se prueba es la mecánica, y cada pregunta que les hagan es contenido para enero."
+  },
+  "secciones": [
+    {
+      "nuestro": true,
+      "titulo": "El guion, minuto a minuto",
+      "texto": [
+        "Una hora: cuarenta minutos de charla y veinte de preguntas. Se cuenta con sus palabras, con el caso de las conservas como hilo. Ensáyenla una vez entre las dos."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Cómo hacer de tu Comex una estrategia de negocio</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th>Minuto</th><th>Bloque</th><th>Qué dicen</th></tr></thead><tbody><tr><td>0 a 5</td><td class=\"gris\">Apertura</td><td class=\"gris\">Quiénes son en un minuto (sus años en operadores logísticos grandes, ahora para pymes) y qué se van a llevar: «Hoy les vamos a mostrar cómo el comercio exterior puede ser parte de su estrategia de negocio».</td></tr><tr><td>5 a 12</td><td class=\"gris\">El ABC, en repaso</td><td class=\"gris\">Qué hace falta para importar o exportar bien: inscripción, organismos que intervienen (SENASA, ANMAT) y documentación. Corto: es para nivelar.</td></tr><tr><td>12 a 22</td><td class=\"gris\">Lo que se pierde</td><td class=\"gris\">El caso de las conservas en tres tiempos: qué pasó (embarcadas sin rotular y sin registro), qué costó (almacenaje, riesgo de destruirlas, la relación con el proveedor) y qué se hace distinto antes de comprar.</td></tr><tr><td>22 a 32</td><td class=\"gris\">El negocio que se abre</td><td class=\"gris\">La apertura de importaciones, traer un producto que acá no existe, diversificar mercados exportando. Primero la oportunidad, después lo que pierde el que lo hace mal.</td></tr><tr><td>32 a 38</td><td class=\"gris\">Cómo trabajan ustedes</td><td class=\"gris\">Las tres vías en una frase cada una y el diagnóstico como primer paso: revisar cómo opera hoy la empresa.</td></tr><tr><td>38 a 40</td><td class=\"gris\">El cierre</td><td class=\"gris\">«Si quieren que miremos su operación, agenden 30 minutos con nosotras esta semana.» Link en el chat y en el mail del día siguiente.</td></tr><tr><td>40 a 60</td><td class=\"gris\">Preguntas</td><td class=\"gris\">Anoten cada pregunta: son las objeciones y los temas del contenido de enero.</td></tr></tbody></table></div></div>"
+    },
+    {
+      "cid": 0,
+      "titulo": "La inscripción",
+      "consigna": "El título final y el link del formulario de una pantalla: nombre, empresa, rubro, si importa o exporta, y qué quiere resolver.",
+      "campo": "lineas",
+      "lineas": [
+        "Título de la charla",
+        "Link del formulario",
+        "Hora del jueves 10/12"
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "Las invitaciones",
+      "texto": [
+        "A las 14 empresas, un mensaje personal nombrando el dolor que ustedes mismas escribieron. Es lo que hace que lo abran."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Los mensajes, listos para completar</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th>Canal</th><th>El mensaje</th></tr></thead><tbody><tr><td>LinkedIn o mail, a cada una de las 14 empresas</td><td class=\"gris\">Hola [nombre], soy [Ivana / Karina] de Osmo Estudio Aduanero. Vi que [empresa] [lo que hacen: importa insumos, exporta producto terminado]. Muchas empresas como la suya [su dolor, con las palabras que pusieron en la carta]. El jueves 10/12 damos una charla online de una hora: «Cómo hacer de tu Comex una estrategia de negocio». Te dejo el link para anotarte: [link]. ¿Te sumás?</td></tr><tr><td>La base del pipeline y sus contactos</td><td class=\"gris\">Hola [nombre], ¿cómo estás? El jueves 10/12 a las [hora] damos una charla online gratuita sobre cómo usar el comercio exterior para crecer, con un caso real de mercadería trabada en SENASA. Si te interesa, anotate acá: [link].</td></tr><tr><td>El recordatorio, el 9/12</td><td class=\"gris\">Hola [nombre], mañana a las [hora] es la charla. Este es el link: [link]. Si tenés una duda puntual de tu operación, traela: la respondemos al final.</td></tr><tr><td>El mail del 11/12, a todos los inscriptos</td><td class=\"gris\">Gracias por anotarte. Te dejamos la grabación y el resumen. Si querés que miremos tu operación, agendá 30 minutos con nosotras esta semana: [link de Calendly].</td></tr></tbody></table></div></div><div class=\"fx\"><p class=\"fx-et\">Así queda el dolor de cada empresa</p><div class=\"fx-lista\"><div><span><b>Acrilab:</b> «…tienen muchos costos fijos repartidos en pocos embarques y plata inmovilizada mucho tiempo».</span></div><div><span><b>Alto Jahuel:</b> «…desde Mendoza pagan fletes altos para salir al Atlántico y pierden tiempo en el paso a Chile».</span></div><div><span><b>Bio Salud:</b> «…el core es vender y distribuir, y la gestión regulatoria de comex les come el tiempo».</span></div></div><p class=\"fx-pie\">Salen de lo que escribieron en la carta de prospección.</p></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El contenido, hasta la charla y después",
+      "texto": [
+        "Sigan con el contenido: es lo que hace que la charla se llene y que después les escriban. Esto es lo de estos días, con lo que hablamos en las llamadas."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Las piezas de estas semanas</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th>Pieza</th><th>Quién</th><th>Cuándo</th></tr></thead><tbody><tr><td>El caso de las conservas en 60 segundos: qué pasó, qué costó, qué se hace antes</td><td class=\"gris\">Ivi, video selfie</td><td class=\"gris\">Semana del 1/12</td></tr><tr><td>«¿Tu importación 2027 pasa por SENASA o ANMAT?», la continuación del video de «qué proyectás para el 2027» que funcionó</td><td class=\"gris\">Kari, video selfie</td><td class=\"gris\">Semana del 1/12</td></tr><tr><td>La oportunidad: qué negocio se abre hoy para quien domina el comex</td><td class=\"gris\">Ivi</td><td class=\"gris\">Semana del 7/12</td></tr><tr><td>La invitación a la charla, en un post de LinkedIn de cada una</td><td class=\"gris\">Las dos</td><td class=\"gris\">Del 4 al 9/12</td></tr><tr><td>Historias todos los días: la cuenta regresiva, una pregunta de la semana y el link</td><td class=\"gris\">Las dos</td><td class=\"gris\">Del 3 al 10/12</td></tr><tr><td>Cortes de la charla, uno por semana</td><td class=\"gris\">Las dos</td><td class=\"gris\">Desde el 14/12 hasta el lanzamiento</td></tr></tbody></table></div></div><div class=\"fx\"><p class=\"fx-et\">Cómo hablar</p><div class=\"fx-lista\"><div><span><b>Directo y con datos reales:</b> el problema, lo que cuesta y cómo se resuelve, sin nombrar a nadie.</span></div><div><span><b>Dos ángulos:</b> lo que le duele al negocio y al dueño, y la oportunidad que se abre.</span></div><div><span><b>Instagram</b> para la historia y la cercanía; <b>LinkedIn</b> para lo profesional.</span></div><div><span><b>Un video por semana como piso</b>, también después de la charla.</span></div><div><span><b>Cada pieza termina en la charla</b> hasta el 10/12, y después en agendar 30 minutos.</span></div></div></div>"
+    },
+    {
+      "cid": 1,
+      "titulo": "Lo que publicaron",
+      "consigna": "Los links de los videos y los posts de estas semanas.",
+      "campo": "texto",
+      "alto": 3,
+      "placeholder": "Un link por renglón"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que sigue",
+      "texto": [
+        "Con las preguntas de la charla y las primeras Discovery, armamos el contenido de enero y el lanzamiento grande de fin de enero o principios de febrero. Antes del 10/12, la sesión de oferta para cerrar los valores."
+      ]
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Armar el formulario de inscripción de la charla",
+      "semana": 1
+    },
+    {
+      "titulo": "Mandar la invitación personal a las 14 empresas",
+      "semana": 1
+    },
+    {
+      "titulo": "Publicar el video del caso de las conservas",
+      "semana": 1
+    },
+    {
+      "titulo": "Ensayar la charla con el guion",
+      "semana": 2
+    },
+    {
+      "titulo": "Mandar el mail del día siguiente con el link para agendar",
+      "semana": 2
+    }
+  ]
+}
