@@ -1,17 +1,17 @@
 {
   "regla": "El ritmo es una alerta de seguimiento, no un juicio sobre el resultado. Al día: hubo contacto en los últimos 14 días y hay un próximo paso (una reunión con fecha o una carta que está completando). Sin próximo paso: hay noticias, pero no hay reunión agendada ni carta abierta. Sin noticias: pasaron más de 14 días sin saber nada. Los que están en sign off van aparte, en cierre.",
   "dias_sin_noticias": 14,
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "campos": "pilar: en qué pilar de la columna está parado (Oferta, Contenido, Demanda, Venta, Entrega o Cierre). pelota: quién tiene que mover ahora (Facu, Franco, Teo, Aye, Fede, Juana o cliente). plata: si lanza o abre una ventana de venta, la fecha y qué pasa. Los actualiza el pulso cada mañana.",
   "clientes": {
     "sofia-galvis": {
-      "ultimo": "2026-11-07",
-      "que": "7/11: Facu le reseteó el proceso (commit 5216169): devolución «Tu programa y tus 90 días» con lo decidido el 5/11, ajustes a la oferta y el roadmap hasta el lanzamiento de febrero, y una sola carta para este tramo con lo que le falta al programa para cerrarlo con Franco. PM: Facu habló con Lola, que le pasa 2 o 3 perfiles para entrevistar.",
-      "proximo": null,
-      "paso": "Sofía: completar la carta del programa, agendar con Franco y grabar el video de su historia. Lola: pasarle los perfiles de PM.",
+      "ultimo": "2026-12-03",
+      "que": "3/12: Aye en #c-level: Sofía cambió su viaje y pagó por un mastermind de tres días (4 al 6/12) que terminó siendo un meetup de un día. Facu habla con ella hoy 11:30 y el sábado se le presenta la estrategia de su programa; Aye propone compensación (una noche de hospedaje, revisar lo que pagó, contenido exclusivo con B-roll y edición de Cáscara).",
+      "proximo": "2026-12-04",
+      "paso": "Facu: llamada de hoy 11:30 con la compensación definida; sábado, estrategia de su programa.",
       "carta": "Oferta, con el feedback de Facu.",
       "pilar": "Oferta",
-      "pelota": "cliente"
+      "pelota": "Facu"
     },
     "bianca-antonini": {
       "ultimo": "2026-11-09",
@@ -90,13 +90,13 @@
       }
     },
     "sol-boutmy": {
-      "ultimo": "2026-12-02",
-      "que": "2/12: Facu no llegó a la 1:1 de las 15 (reunión presencial demorada) y la pasó a hoy 3/12 16:30 («Be motion - Founders»).",
-      "proximo": "2026-12-03",
-      "paso": "1:1 con Facu hoy 16:30 sobre la devolución «Su campaña, leída».",
+      "ultimo": "2026-12-03",
+      "que": "3/12, 1:1 con Facu (Fathom 209444542): cerraron su primera clienta para los 90 días a USD 2.000 (lista 3.400), arranque en enero. Reglas: pago por adelantado (dos cuotas solo ante objeción) y onboarding recién con el primer pago. Video largo de historia y oferta el vie 11/12, campaña de enero en tres fases. Federica mandó las notas de la llamada de venta (Granola).",
+      "proximo": "2026-12-04",
+      "paso": "Sol y Federica: pedirle hoy la seña a la clienta para congelar enero y grabar el video el 11/12. Facu: SOP de onboarding con formulario, ejemplo de moodboard, SOP de ManyChat, bio y destacadas y guion de objeciones; feedback del pitch.",
       "carta": "Tu marca, tu mejor cliente (activa).",
-      "pilar": "Oferta",
-      "pelota": "cliente"
+      "pilar": "Venta",
+      "pelota": "Facu"
     },
     "lola-berutti": {
       "ultimo": "2026-11-16",

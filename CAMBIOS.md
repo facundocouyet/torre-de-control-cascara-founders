@@ -5,6 +5,16 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Viernes 4 de diciembre
+
+BeMotion cerró su primera clienta y Sofía Galvis pasa a tu mano por el cambio del mastermind.
+
+- **Sol (BeMotion).** La 1:1 de ayer dejó la primera clienta de los 90 días a USD 2.000 con arranque en enero; pilar Venta y la pelota es tuya por los SOP que quedaste en mandar.
+- **Sofía Galvis.** Seguimiento con la situación del mastermind que pasó a meetup y tu llamada de hoy 11:30.
+- **Ingresos.** Entran Lazo (Julia y Sebastián, onboarding con Teo el 3/12) y Max Rayo (canal abierto hoy); Agustín Zeppa con su informe y su canal.
+
+**Para mirar antes de subir:** que Lazo y Max Rayo no rompan nada en la app (el slug de Lazo es provisorio).
+
 ## Jueves 3 de diciembre
 
 Seba pasa el cohort a enero y Sol se ve hoy.

@@ -1,6 +1,6 @@
 {
   "regla": "Clientes de Founders que ya entraron y todavía no tienen ficha: la ficha se escribe después de la Clarity Call. El slug es el de la app (clientes.slug) y el del canal cf-; las cartas escritas para ellos usan este slug. Cuando se escribe la ficha, el cliente sale de esta lista.",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "clientes": [
     {
       "slug": "rosario-sola",
@@ -214,8 +214,8 @@
       "start": "2026-11-23",
       "correo": "agustin@facturitas.ai",
       "clarity": null,
-      "canal": null,
-      "nota": "Founders V2 (facturitas.ai). Onboarding con Teo el 24/11 (Fathom 206345765); completó los Founder Insights (Aye, 28/11). Reservó 1:1 con Facu mar 1/12 13:30. 1/12, Clarity con Facu (Fathom 208371329): SaaS de facturación para comercios y profesionales, 10.000 usuarios registrados, 90% del tráfico por Instagram, 100% dependiente de pauta e influencers. Objetivo: estrategia de contenido orgánico. Agustín manda el análisis de datos de clientes, embudo y pauta; lo revisa Franco y después se arma la estrategia."
+      "canal": "cf-agustin-zeppa",
+      "nota": "Founders V2 (facturitas.ai). Onboarding con Teo el 24/11 (Fathom 206345765); completó los Founder Insights (Aye, 28/11). Reservó 1:1 con Facu mar 1/12 13:30. 1/12, Clarity con Facu (Fathom 208371329): SaaS de facturación para comercios y profesionales, 10.000 usuarios registrados, 90% del tráfico por Instagram, 100% dependiente de pauta e influencers. Objetivo: estrategia de contenido orgánico. Agustín manda el análisis de datos de clientes, embudo y pauta; lo revisa Franco y después se arma la estrategia. 3/12: mandó el informe de pauta, clientes y embudo (artifact en #cf-agustin-zeppa), agendó con Franco y arma el video de su historia; Facu: «espectacular»."
     },
     {
       "slug": "belen-curotto",
@@ -243,6 +243,24 @@
       "clarity": null,
       "canal": "cf-ivan-scavuzzo",
       "nota": "Ingreso nuevo: canal #cf-ivan-scavuzzo con bienvenida de Archer el 2/12. 2/12: onboarding con Teo (Fathom 208706438): agencia atlion.io con equipo propio (40 a 50 creativos por día) y mentoría para agencias; objetivo USD 20.000 de cash collected por mes con orgánico (YouTube largo, reels) y Follow Me Ads, una sola cuenta de marca personal. Completa Founder Insights hasta el 5 al 7/12 y después agenda la Clarity con Facu. START y correo (falta confirmar)."
+    },
+    {
+      "slug": "julia-dina-di-lello",
+      "nombre": "Julia Dina di Lello y Sebastián Duhalde (Lazo)",
+      "start": null,
+      "correo": "jdinadilello@gmail.com",
+      "clarity": null,
+      "canal": null,
+      "nota": "Ingreso nuevo. 3/12: onboarding con Teo (Fathom 209198547): Lazo, estudio creativo desde Italia (antes Barcelona), social media y pauta, 8 cuentas fijas, producción tercerizada; cuello: oferta sin estandarizar y presupuestos a medida. Completan el onboarding en la app hasta el 8/12 y después reservan la Clarity con Facu, que activa la carta de oferta. Slug de la app, canal y START (falta confirmar)."
+    },
+    {
+      "slug": "max-rayo",
+      "nombre": "Max Rayo",
+      "start": null,
+      "correo": null,
+      "clarity": null,
+      "canal": "cf-max-rayo",
+      "nota": "Ingreso nuevo: canal #cf-max-rayo con bienvenida de Archer el 4/12. Producto, START, correo y onboarding (falta confirmar)."
     }
   ]
 }
