@@ -1,6 +1,6 @@
 {
   "regla": "Clientes de Founders que ya entraron y todavía no tienen ficha: la ficha se escribe después de la Clarity Call. El slug es el de la app (clientes.slug) y el del canal cf-; las cartas escritas para ellos usan este slug. Cuando se escribe la ficha, el cliente sale de esta lista.",
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-07",
   "clientes": [
     {
       "slug": "rosario-sola",
@@ -160,7 +160,7 @@
       "correo": "contacto.santiagoastros@gmail.com",
       "clarity": "2026-11-05",
       "canal": "cf-santiago-guevara",
-      "nota": "Onboarding con Aye el 24/10 (Fathom 196008246): 8 a 9 mil seguidores y clientes de alto nivel; quiere capitalizar su autoridad con un ecosistema de infoproductos porque su cuello es el tiempo. Ruta: Founder Insights en Notion, presentarse en Slack y agendar la Clarity con Facu desde la app. Falta la Clarity y la ficha. 2/11: completó los Founder Insights; Aye le pide agendar la Clarity con Facu desde la app (3/11) y después la llamada pendiente con Teo. 4/11: reservó la Clarity con Facu para el jue 5/11 16:00 ART con santiago180105@gmail.com. 5/11 Clarity con Facu (Fathom 200292182): dirección creativa de YouTube 1 a 1 (USD 5.000 a 7.000 por mes) con techo de 3 clientes; quiere ser empresario de YouTube con una escuela en español. Dos niveles: curso de USD 1.500 a 2.000 para conseguir clientes de YouTube y uno técnico con su herramienta de IA. Marca personal en estilo documental. Primera carta: Pasaporte Digital (en revisión). Franco la semana que viene, con la documentación de su herramienta; Facu propone a Fede para el contenido. 29/11: agendó con Franco para el martes 1/12.",
+      "nota": "Onboarding con Aye el 24/10 (Fathom 196008246): 8 a 9 mil seguidores y clientes de alto nivel; quiere capitalizar su autoridad con un ecosistema de infoproductos porque su cuello es el tiempo. Ruta: Founder Insights en Notion, presentarse en Slack y agendar la Clarity con Facu desde la app. Falta la Clarity y la ficha. 2/11: completó los Founder Insights; Aye le pide agendar la Clarity con Facu desde la app (3/11) y después la llamada pendiente con Teo. 4/11: reservó la Clarity con Facu para el jue 5/11 16:00 ART con santiago180105@gmail.com. 5/11 Clarity con Facu (Fathom 200292182): dirección creativa de YouTube 1 a 1 (USD 5.000 a 7.000 por mes) con techo de 3 clientes; quiere ser empresario de YouTube con una escuela en español. Dos niveles: curso de USD 1.500 a 2.000 para conseguir clientes de YouTube y uno técnico con su herramienta de IA. Marca personal en estilo documental. Primera carta: Pasaporte Digital (en revisión). Franco la semana que viene, con la documentación de su herramienta; Facu propone a Fede para el contenido. 29/11: agendó con Franco para el martes 1/12. 4/12, Franco (Fathom 209901123): vendió las asesorías 1:1 que lanzó después de Fede, 6 a USD 609 (subió de 417); módulos preliminares en Skool; abre su canal propio de YouTube. Cuello: la asesoría 1:1 le consume energía en vivo y no escala; derivar la demanda al formato educativo. 7/12: Facu le dice en su canal que hoy le da feedback de todo.",
       "correo_alt": "santiago180105@gmail.com"
     },
     {
@@ -242,7 +242,7 @@
       "correo": null,
       "clarity": null,
       "canal": "cf-ivan-scavuzzo",
-      "nota": "Ingreso nuevo: canal #cf-ivan-scavuzzo con bienvenida de Archer el 2/12. 2/12: onboarding con Teo (Fathom 208706438): agencia atlion.io con equipo propio (40 a 50 creativos por día) y mentoría para agencias; objetivo USD 20.000 de cash collected por mes con orgánico (YouTube largo, reels) y Follow Me Ads, una sola cuenta de marca personal. Completa Founder Insights hasta el 5 al 7/12 y después agenda la Clarity con Facu. START y correo (falta confirmar)."
+      "nota": "Ingreso nuevo: canal #cf-ivan-scavuzzo con bienvenida de Archer el 2/12. 2/12: onboarding con Teo (Fathom 208706438): agencia atlion.io con equipo propio (40 a 50 creativos por día) y mentoría para agencias; objetivo USD 20.000 de cash collected por mes con orgánico (YouTube largo, reels) y Follow Me Ads, una sola cuenta de marca personal. Completa Founder Insights hasta el 5 al 7/12 y después agenda la Clarity con Facu. START y correo (falta confirmar). 5/12: completó el formulario de onboarding y pidió acceso al Notion y a las grupales de QA; 7/12 Facu lo pasa con Aye para los accesos. Falta agendar la Clarity."
     },
     {
       "slug": "julia-dina-di-lello",
@@ -255,12 +255,12 @@
     },
     {
       "slug": "max-rayo",
-      "nombre": "Max Rayo",
+      "nombre": "Max Rayo (Mirax Hobbies)",
       "start": null,
-      "correo": null,
+      "correo": "max@mirax.cl",
       "clarity": null,
       "canal": "cf-max-rayo",
-      "nota": "Ingreso nuevo: canal #cf-max-rayo con bienvenida de Archer el 4/12. Producto, START, correo y onboarding (falta confirmar)."
+      "nota": "Ingreso nuevo: canal #cf-max-rayo con bienvenida de Archer el 4/12. Producto, START, correo y onboarding (falta confirmar). 4/12: onboarding con Teo (Fathom 209640621, «Teo x Maxi - Founders Onboarding», con Max y Matías de mirax.cl): Mirax Hobbies, empresa familiar chilena de juguetes y pasatiempos con 40 años, dos tiendas y una tercera a fines de abril, local de 1.200 m² con torneos y eventos; equipo de marketing formal desde hace un año; objetivo vender igual o más que el año pasado absorbiendo ese equipo y crecer el e-commerce. Founders o Founders Group y START (falta confirmar)."
     }
   ]
 }

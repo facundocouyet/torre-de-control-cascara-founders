@@ -5,6 +5,16 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Lunes 7 de diciembre
+
+Barrido del finde: Max Rayo es Mirax Hobbies, Santiago vendió sus asesorías y Seba mandó su plan de cierre sin ventas todavía.
+
+- **Max Rayo queda identificado.** Es Mirax Hobbies (Chile, juguetes y pasatiempos, tres tiendas); hizo el onboarding con Teo el 4/12. Se ve en los ingresos con correo y nota.
+- **Santiago Guevara con Franco (4/12).** Vendió 6 asesorías a USD 609 y el cuello pasa a ser que el 1:1 no escala.
+- **Seba al 4/12.** Mandó su documento de cierre del cohort; todavía sin ningún cierre.
+
+**Para mirar antes de subir:** la nota de Max Rayo en ingresos.
+
 ## Viernes 4 de diciembre
 
 BeMotion cerró su primera clienta y Sofía Galvis pasa a tu mano por el cambio del mastermind.

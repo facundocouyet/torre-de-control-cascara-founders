@@ -1,7 +1,7 @@
 {
   "regla": "El ritmo es una alerta de seguimiento, no un juicio sobre el resultado. Al día: hubo contacto en los últimos 14 días y hay un próximo paso (una reunión con fecha o una carta que está completando). Sin próximo paso: hay noticias, pero no hay reunión agendada ni carta abierta. Sin noticias: pasaron más de 14 días sin saber nada. Los que están en sign off van aparte, en cierre.",
   "dias_sin_noticias": 14,
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-07",
   "campos": "pilar: en qué pilar de la columna está parado (Oferta, Contenido, Demanda, Venta, Entrega o Cierre). pelota: quién tiene que mover ahora (Facu, Franco, Teo, Aye, Fede, Juana o cliente). plata: si lanza o abre una ventana de venta, la fecha y qué pasa. Los actualiza el pulso cada mañana.",
   "clientes": {
     "sofia-galvis": {
@@ -77,8 +77,8 @@
       "pelota": "Aye"
     },
     "sebastian": {
-      "ultimo": "2026-12-02",
-      "que": "2/12 (Fathom 208765979): 10 llamadas de venta y 0 cierres después del bootcamp. El cohort pasa a la primera semana de enero (6 al 8/1); si cierra 1 a 3 en los follow-ups, se cobran y arrancan en enero. Seba sostiene que el problema es el lead sin presupuesto, no la llamada, y cuestiona lo que recibió; Facu le extiende el acompañamiento sin costo hasta enero o febrero.",
+      "ultimo": "2026-12-04",
+      "que": "4/12: le mandó a Facu por DM su documento «Cohort Gira la Cámara · Estado y estrategia de cierre», todavía sin ningún cierre. 2/12 (Fathom 208765979): 10 llamadas de venta y 0 cierres después del bootcamp. El cohort pasa a la primera semana de enero (6 al 8/1); si cierra 1 a 3 en los follow-ups, se cobran y arrancan en enero. Seba sostiene que el problema es el lead sin presupuesto, no la llamada, y cuestiona lo que recibió; Facu le extiende el acompañamiento sin costo hasta enero o febrero.",
       "proximo": "2026-12-07",
       "paso": "Facu: analizar sus llamadas y su base, bajar el manejo de objeciones y el roadmap de relanzamiento de enero, y verlo el lun 7/12.",
       "carta": "Calendario de lanzamiento activa; después el workshop y la venta B2C.",
