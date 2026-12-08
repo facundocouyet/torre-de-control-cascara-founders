@@ -1,0 +1,355 @@
+{
+  "modulo": "historia-de-origen",
+  "slug": "ivan-scavuzzo",
+  "founder": "Iván Scavuzzo",
+  "por_que_propia": "Escrita para Iván después de su Clarity del 8/12 (Fathom 210826056). Facu le dejó como primer paso las preguntas introspectivas para ordenar su historia personal, grabar el video largo de su historia para YouTube y mandar por Slack la auditoría de Atlion, las transcripciones de venta y las ofertas, antes de la sesión con Franco. Lleva adentro el Pasaporte Digital, sin las preguntas que ya respondió en el formulario de onboarding y en la Clarity (tipo de marca, producto, equipo, plataforma, necesidad de hoy).",
+  "titulo": "Tu historia y tu pasaporte",
+  "bajada": "Ordenar tu historia, grabarla en una charla larga para YouTube y dejar escrita tu narrativa y tu estética en tu pasaporte. Es la base de tu nueva marca personal y de la estrategia de contenido. Y lo que nos mandás para la sesión con Franco.",
+  "cuando": "Esta semana, antes de la sesión con Franco: primero tu historia y tu pasaporte, después la grabación.",
+  "lista_cuando": "Tus respuestas de historia completas, la charla subida a YouTube, la información de Atlion mandada por Slack y tu pasaporte completo y mandado a revisión.",
+  "pasos": [
+    "Respondé las preguntas de tu historia, con calma.",
+    "Completá tu pasaporte: tu narrativa, tu posición y tu estética. Mandalo a revisión.",
+    "Grabá la charla de tu historia con alguien que te pregunte en off.",
+    "Mandá por Slack la auditoría de Atlion, las llamadas de venta y tus ofertas.",
+    "Agendá la sesión con Franco para el lunes o martes que viene.",
+    "Subí la charla a YouTube."
+  ],
+  "bajada_envio": {
+    "founder": "Iván",
+    "porque": "Tu marca personal va a vender tu mentoría, y a una mentoría se le compra a una persona. Hoy tu cuenta muestra al experto en marketing: falta Iván, con su historia, lo que arriesgó y lo que aprendió. Esa es la confianza que hace que te compren.",
+    "objetivo": "Tu historia ordenada y grabada en una charla larga para YouTube, tu pasaporte completo con tu narrativa y tu estética, y toda la información para que Franco te baje la escalera.",
+    "mindset": "La gente se conecta con lo que sentiste, más que con lo que sabés. Contalo como se lo contarías a un amigo en un café."
+  },
+  "secciones": [
+    {
+      "nuestro": true,
+      "titulo": "Por qué tu historia primero",
+      "texto": [
+        "En la Clarity llegamos a que el foco de tu marca personal es vender tu mentoría, con Atlion como la autoridad que demuestra que hacés lo que enseñás. Para eso, la gente tiene que confiar en vos como persona antes que en tu conocimiento técnico.",
+        "El primer nivel de la escalera le va a hablar a quien está arrancando, como estabas vos. Por eso tu historia va primero: es el espejo en el que esa persona se reconoce."
+      ]
+    },
+    {
+      "cid": 0,
+      "titulo": "Tu historia, antes de grabar",
+      "consigna": "Respondé con tus palabras y con detalle: nombres, lugares, lo que sentiste. Son las frases que después vas a usar en la charla.",
+      "campo": "lineas",
+      "lineas": [
+        "Qué soñabas de chico y qué te decían en tu casa",
+        "La primera vez que arriesgaste todo: qué pasó y qué sentiste",
+        "El momento más difícil y cómo saliste",
+        "La lección que más te sirvió y de quién la aprendiste",
+        "Lo que aprendiste de cada negocio que vendiste o cerraste",
+        "Qué te llena de lo que hacés",
+        "Dónde te ves a los 35 o 40 años, con tu familia y tu vida",
+        "Cuánta plata necesitás para vivir tranquilo, y para qué",
+        "A quién querés ayudar y por qué se parece a vos"
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "Tu pasaporte: lo que ya sabemos de vos",
+      "texto": [
+        "El pasaporte es la hoja que completa todo founder: tu narrativa y tu estética escritas en un solo lugar. De acá sale tu estrategia de contenido y cada pieza se mide contra esta hoja.",
+        "Las preguntas de producto, equipo, plataforma y necesidad ya las respondiste en el onboarding y en la Clarity, así que no te las repetimos. Lo que tenemos: tu marca personal vende la mentoría y Atlion es la plataforma y la autoridad. La escalera arranca con una comunidad para freelancers que quieren pasar a agencia, sigue con la consultoría uno a uno para dueños de agencia y cierra con un círculo cerrado por invitación. La operación de Atlion está delegada, la mentoría la llevás vos, vendés por llamadas y tenés más de doce horas por semana para tu marca. La plataforma principal es YouTube, con Instagram para las reducciones.",
+        "Lo que nos dijiste que no funcionó: mucho volumen de trial reels y carruseles con los que no conectabas. Esta hoja es para que el contenido que viene se parezca a vos. Completala antes de grabar: lo que escribas acá, junto con tu historia, es tu ayuda memoria para la charla."
+      ]
+    },
+    {
+      "titulo": "Creencias falsas",
+      "consigna": "Las que tenías vos al arrancar y las que escuchás hoy en freelancers y dueños de agencia. Las de la segunda pregunta, en lista y breves: son material directo para tu contenido.",
+      "campo": "lineas",
+      "lineas": [
+        "¿Cuáles eran las creencias limitantes que te impedían avanzar?",
+        "¿Cuáles son las creencias limitantes que más comúnmente escuchás a tu alrededor o alrededor de tu profesión?",
+        "¿Por qué estas creencias son falsas?",
+        "¿Tu servicio hacia el mundo tiene que ver con ayudar a otro a darse cuenta de que estas creencias son falsas? (sí / no / tal vez, no lo sé aún)"
+      ],
+      "cid": 3,
+      "iconos": [
+        "",
+        "",
+        "",
+        "☑️"
+      ]
+    },
+    {
+      "titulo": "Tres escenas que definan tu sensibilidad",
+      "consigna": "Elegí 3 escenas de tu vida que definan tu sensibilidad o tu manera de mirar. Pueden ser escenas del día a día, un momento del día, una parte de tu casa, cualquier situación o atmósfera que represente tu estilo. Para cada una, describí: cómo aparece en tu estética actual, qué aporta a tu universo visual y qué simboliza de tu identidad.",
+      "campo": "lineas",
+      "lineas": [
+        "Escena 1",
+        "Escena 2",
+        "Escena 3"
+      ],
+      "cid": 4,
+      "iconos": [
+        "🌒",
+        "🌓",
+        "🌕"
+      ]
+    },
+    {
+      "titulo": "Opiniones, creencias y valores",
+      "consigna": "Los valores y las creencias en formato lista. La última es la que más gente saltea y la que más sirve después: describí tu creatividad como si fuera una persona, física e internamente.",
+      "campo": "lineas",
+      "lineas": [
+        "¿Cuáles son los valores más importantes que te representan?",
+        "¿Cuáles son las creencias o la filosofía de vida más fuertes que defendés en tu vida y en tu trabajo?",
+        "¿Qué tema difícil o desconocido te atrae pero aún no te animás a explorar?",
+        "Si tuvieras que describir a tu creatividad como si fuera una persona, ¿qué dirías de ella?"
+      ],
+      "cid": 6,
+      "iconos": [
+        "",
+        "",
+        "🎆",
+        "🎆"
+      ]
+    },
+    {
+      "titulo": "Tu diferencial",
+      "consigna": "La única de este bloque que nos falta.",
+      "campo": "lineas",
+      "lineas": [
+        "¿En qué te gustaría que tu marca personal sea diferente de otras en tu nicho? ¿Qué cosas de tu personalidad ves como diferencial, para apoyarnos en ellas?"
+      ],
+      "cid": 9
+    },
+    {
+      "nuestro": true,
+      "titulo": "Tu narrativa: de tu historia a tu posición",
+      "texto": [
+        "Con tu historia escrita, esta parte la convierte en una posición. Se arma con el mismo marco en todos los casos: lo que sabés, lo que te importa y lo que estás construyendo. Donde se cruzan las tres aparece tu perspectiva propia, que es la lectura de tu rubro que a vos te resulta obvia y a los demás les suena discutible.",
+        "El <b>enemigo</b> es la idea instalada que tu trabajo viene a discutir: una creencia o una costumbre del mercado, nunca una persona ni un competidor. El <b>arco</b> es tu historia contada en cinco tramos, cada uno con un hecho tuyo que lo prueba. Y la <b>posición</b> es todo eso en una frase de doce palabras, que se entiende sin que expliques tu rubro.",
+        "Cuando está escrita, la hoja trabaja de filtro: antes de publicar una pieza o salir con una oferta, se mide contra tu posición y tu enemigo. Lo que no entra se cae antes de salir, y eso es lo que hace que el mensaje se acumule en lugar de cambiar cada semana."
+      ]
+    },
+    {
+      "titulo": "Lo que sé, lo que me importa, lo que estoy construyendo",
+      "consigna": "Llenala de corrido, sin buscar la frase linda. En la primera columna van cosas que sabés hacer con horas encima, en la segunda lo que te importa aunque no te pague, y en la tercera lo que estás construyendo hoy. Cinco filas por columna como mínimo, y todo con hechos: años, clientes, trabajos, proyectos. Los adjetivos se sacan al final.",
+      "ejemplo": {
+        "quien": "Sharon Palacio",
+        "texto": "Al ponerlo en columnas apareció que su recorrido de moda a diseño a tatuaje es un solo viaje, y desde ahí el contenido propio deja de tener que elegir entre tres carreras."
+      },
+      "campo": "tabla",
+      "columnas": [
+        "Lo que sé",
+        "Lo que me importa",
+        "Lo que estoy construyendo"
+      ],
+      "filas": 6,
+      "cid": 22
+    },
+    {
+      "titulo": "Tu arco narrativo, tramo por tramo",
+      "consigna": "Tu historia en cinco tramos, armada desde lo que te obsesiona. Cada tramo lleva un hecho tuyo verificable en la última columna, con fecha o con número. El tramo sin hecho se cae, porque es el que después no vas a poder contar dos veces igual. Sacalo de lo que escribiste en tu historia: el sillón de tu hermana y la agencia que volviste a abrir son buenos candidatos.",
+      "ejemplo": {
+        "quien": "Sebastián Martínez",
+        "texto": "Viene del mundo corporativo y de la venta, se pasó a filmmaker, armó Estudio Gama 21 con Titi y terminó dirigiendo el contenido de Emilio Axis. El tramo con la prueba más fuerte es el del miedo a grabarse en público: un reel orgánico con un millón cuatrocientas mil vistas y mil ochocientos comentarios."
+      },
+      "campo": "tabla",
+      "columnas": [
+        "Tramo",
+        "Qué cuenta",
+        "El hecho tuyo que lo prueba"
+      ],
+      "filas_rotulo": [
+        "De dónde venís",
+        "Qué se rompió",
+        "Qué encontraste",
+        "Qué estás construyendo",
+        "Hacia dónde va"
+      ],
+      "filas": 5,
+      "cid": 23
+    },
+    {
+      "titulo": "Tu posición, en cuatro frases",
+      "consigna": "Cruzá las tres columnas y el arco, y bajalo a cuatro frases que puedas decir de memoria en una conversación. La perspectiva propia va en presente, sobre cómo funcionan las cosas en tu rubro, y sirve si alguien de tu industria la discutiría en una mesa. El enemigo es una idea, nunca una persona: si al leerlo en voz alta no te sube nada, seguí buscando. Estas frases van después al perfil, a la propuesta y a la primera línea de cada pieza.",
+      "ejemplo": {
+        "quien": "Scarlett Montilla",
+        "texto": "Lo que la indigna es que se glorifique el burnout como señal de mérito. Ese enemigo conecta derecho con construir a tu propio ritmo, que es lo que enseña su mentoría."
+      },
+      "campo": "lineas",
+      "lineas": [
+        "Lo que ves en tu rubro que otros no ven",
+        "El enemigo, en una frase",
+        "Lo que te obsesiona, en tres palabras",
+        "Tu posición, en una frase"
+      ],
+      "cid": 24
+    },
+    {
+      "nuestro": true,
+      "titulo": "De acá en adelante es lo visual",
+      "texto": [
+        "Esta parte se completa después de haber contestado todo lo anterior. Tu identidad ya está escrita; ahora se traduce en estética. Si volvés a esta parte sin haber hecho la primera, lo que sale es decoración."
+      ]
+    },
+    {
+      "titulo": "La emoción y la paleta",
+      "consigna": "Elegí una sola emoción —calma, claridad, intensidad, misterio, juego, suavidad, profundidad, expansión u otra— y tres colores. Para elegirlos: ¿quiero transmitir calma, energía, misterio, claridad o cercanía? ¿qué color me conecta más rápido con esa sensación? ¿qué color no usaría jamás porque rompe mi energía? Cada color va con una frase que explique por qué.",
+      "campo": "lineas",
+      "lineas": [
+        "La emoción principal, en una palabra",
+        "Color 1 y por qué",
+        "Color 2 y por qué",
+        "Color 3 y por qué"
+      ],
+      "cid": 12,
+      "iconos": [
+        "",
+        "🎨",
+        "🎨",
+        "🎨"
+      ]
+    },
+    {
+      "titulo": "La luz que representa tu energía",
+      "consigna": "Suave, dura, cálida, fría, contrastada o difusa. Para elegir: ¿cómo se siente tu energía cuando entrás a un espacio? ¿qué tipo de luz te hace sentir más vos? ¿qué atmósfera visual te atrae en videos o fotos? Elegí una sola y sumá tres imágenes de referencia al grupo.",
+      "campo": "lineas",
+      "lineas": [
+        "El tipo de luz",
+        "Por qué esa y no otra"
+      ],
+      "cid": 13,
+      "iconos": [
+        "💡",
+        ""
+      ]
+    },
+    {
+      "titulo": "Tu ritmo visual",
+      "consigna": "Lento y contemplativo, rápido y energético, ordenado y geométrico, o caótico y fluido. Para elegir: ¿cómo hablás, rápido o pausado? ¿cómo te movés cuando creás? ¿qué ritmo tiene el contenido que más consumís? Después marcá cómo se traduce en composición: mucho espacio negativo, composiciones limpias, simetrías, cortes bruscos y diagonales, collage o capas, grillas y geometrías, estilo editorial, formas orgánicas, minimalismo, densidad visual.",
+      "campo": "lineas",
+      "lineas": [
+        "El ritmo, y un ejemplo de contenido ajeno que coincida",
+        "Cómo se traduce en composición",
+        "En una frase simple, tu ritmo visual es…"
+      ],
+      "cid": 14,
+      "iconos": [
+        "",
+        "",
+        "→"
+      ]
+    },
+    {
+      "titulo": "Texturas, formas y tus mundos",
+      "consigna": "Tres texturas —grano, papel, metálico, vaporoso, orgánico, minimalista, áspero, suave u otra— con tres palabras al lado de cada una, y qué textura no querés que esté presente. Después la forma dominante: curvas, rectas, orgánicas, fractales, minimalistas o densas. Y por último tus tres mundos, traducidos a íconos o símbolos que podrían aparecer en tu marca.",
+      "campo": "lineas",
+      "lineas": [
+        "Tres texturas, con tres palabras cada una",
+        "La textura que no querés",
+        "La forma dominante, y por qué",
+        "Tus tres mundos",
+        "Íconos o símbolos que podrían aparecer en tu marca"
+      ],
+      "cid": 15
+    },
+    {
+      "titulo": "Tu línea editorial: los tres temas",
+      "consigna": "Los tres pilares sobre los que se construye todo tu contenido. Tienen que responder: qué sé hacer, cómo lo hago, y quién soy cuando lo hago. Un tema que no responde a ninguna de las tres queda como extra. Para encontrarlos: ¿qué querés que recuerden de vos? ¿qué podés repetir sin cansarte? ¿qué posiciona tu valor? Usá las tres columnas de tu narrativa: los pilares casi siempre ya están ahí.",
+      "campo": "lineas",
+      "lineas": [
+        "Tema 1",
+        "Tema 2",
+        "Tema 3"
+      ],
+      "cid": 18,
+      "iconos": [
+        "🔵",
+        "🟠",
+        "🔴"
+      ]
+    },
+    {
+      "titulo": "Tu arquetipo",
+      "consigna": "Uno solo, más un renglón explicando por qué. El Creador quiere hacer cosas nuevas y comparte procesos e ideas. El Sabio comparte conocimiento con claridad y estructura. El Explorador busca experiencias nuevas, movimiento y descubrimiento. El Cuidador acompaña y contiene, con tono cálido. El Visionario ve el futuro y propone formas nuevas. El Rebelde rompe reglas y dice verdades incómodas. El Guía orienta sin imponer y facilita el crecimiento de otros. El Héroe actúa e inspira desde el ejemplo. Para elegir: ¿qué rol ocupás cuando alguien te encuentra online? ¿qué esperan naturalmente de vos?",
+      "campo": "lineas",
+      "lineas": [
+        "El arquetipo",
+        "Por qué ese"
+      ],
+      "cid": 19,
+      "iconos": [
+        "→",
+        ""
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "El formato",
+      "texto": [
+        "El video que ya tenés, el del sillón de tu hermana, va por buen camino. La diferencia que buscamos es contarlo desde la emoción: lo que soñabas, lo que arriesgaste y lo que sentiste, además de los negocios."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Cómo se arma</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th></th><th>Cómo</th></tr></thead><tbody><tr><td>El formato</td><td class=\"gris\">Una charla larga en horizontal, de 20 minutos o más, para YouTube</td></tr><tr><td>Quién pregunta</td><td class=\"gris\">Alguien de confianza, en off, detrás de cámara: tu novia, un amigo o alguien de tu equipo. Vos respondés</td></tr><tr><td>Dónde</td><td class=\"gris\">Fuera de la oficina: un lugar que disfrutes y que diga algo de vos, como un café o la naturaleza</td></tr><tr><td>El equipo</td><td class=\"gris\">Tu Sony de frente, un celular de costado y un micrófono. Tu equipo te arma la luz para que se vea más cinematográfico</td></tr><tr><td>El guion</td><td class=\"gris\">Ninguno. Las preguntas de abajo y tus respuestas de esta carta como ayuda memoria</td></tr></tbody></table></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Las preguntas",
+      "texto": [
+        "Pasáselas a quien te pregunta en off. No hace falta seguirlas en orden: son para que la charla no se corte."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Para quien te pregunta</p><div class=\"fx-lista\"><div><span><b>De chico:</b> qué soñabas, qué te decían en tu casa, qué te llamaba la atención de los negocios.</span></div><div><span><b>Tu familia:</b> qué aprendiste de tu vieja y de tu viejo sobre la plata y el trabajo.</span></div><div><span><b>La primera vez que arriesgaste:</b> qué sentiste, qué te jugaste, con quién lo hablaste y quién no te entendía.</span></div><div><span><b>El sillón de tu hermana:</b> cómo llegaste ahí, cómo fueron esos días y qué decidiste.</span></div><div><span><b>Los años buenos:</b> cuando vivías de tu marca personal, qué tenías y qué no valoraste en ese momento.</span></div><div><span><b>Lo que vendiste y lo que cerraste:</b> la software factory, el marketplace, la agencia que cerraste y volviste a abrir. Qué te enseñó cada una.</span></div><div><span><b>Lo que te llena:</b> que te frenen por la calle para decirte que un video tuyo les cambió algo.</span></div><div><span><b>Hoy:</b> qué estás construyendo con Atlion y por qué volvés a tu marca personal.</span></div><div><span><b>A quién querés ayudar:</b> y por qué esa persona se parece a vos cuando arrancabas.</span></div></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "El día de la grabación",
+      "texto": [],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Antes y durante</p><div class=\"fx-lista\"><div><span>Antes de grabar, completá las preguntas de esta carta con calma. Salí de ahí inspirado y andá a grabar.</span></div><div><span>Hacé una prueba de dos minutos y escuchala con auriculares.</span></div><div><span>Grabá de corrido. Si te trabás, seguí: se corta en la edición.</span></div><div><span>Mirá a quien te pregunta, a la cámara no.</span></div><div><span>Contá lo que sentiste, además de lo que hiciste: el miedo, la duda, lo que no le decías a nadie.</span></div><div><span>Además, en el celular: con auriculares, caminando, contá en dos o tres minutos algo de tu día. Son formatos más humanos y te sueltan frente a la cámara.</span></div></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que sale de una charla",
+      "texto": [
+        "La edición la hace tu equipo. Lo que cuidamos es el criterio: qué momentos se cortan y cómo arranca cada pieza."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Una charla, un mes de piezas</p><div class=\"fx-scroll\"><table class=\"fx-tabla\"><thead><tr><th>Pieza</th><th>Dónde va</th><th>Cuándo</th></tr></thead><tbody><tr><td>La charla completa</td><td class=\"gris\">Tu canal de YouTube</td><td class=\"gris\">La semana que la grabás</td></tr><tr><td>Dos o tres reducciones verticales</td><td class=\"gris\">Tu Instagram, una por semana</td><td class=\"gris\">Desde la semana siguiente</td></tr><tr><td>Historias con el link a YouTube</td><td class=\"gris\">Tu Instagram</td><td class=\"gris\">El día que sale</td></tr><tr><td>Los más de 180 reels que tenés grabados</td><td class=\"gris\">Se guardan para trial reels y para la semana de lanzamiento, cuando hablemos de producto</td><td class=\"gris\">Después</td></tr></tbody></table></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que nos mandás por Slack",
+      "texto": [
+        "En paralelo, la información para la sesión con Franco. Mandala como la tengas: un documento, un artifact o las transcripciones directo."
+      ],
+      "figura": "<div class=\"fx\"><p class=\"fx-et\">Lo que tiene que tener</p><div class=\"fx-lista\"><div><span><b>Atlion:</b> qué servicios vendés, a qué ticket, qué tipo de clientes y tus mejores casos de éxito con números.</span></div><div><span><b>Tus llamadas de venta:</b> el documento con dolores, miedos y objeciones, ordenados de los que más se repiten a los que menos.</span></div><div><span><b>Tus ofertas:</b> los tres niveles redactados como los pensás hoy, con precio y a quién le hablan.</span></div><div><span><b>Tu cuenta:</b> estadísticas de los últimos 90 días, para decidir con Franco si la reconstruimos o abrimos una nueva.</span></div></div></div>"
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que sigue",
+      "texto": [
+        "Con la información de Atlion, Franco te baja la escalera y el producto del nivel 1. Con tu pasaporte completo armamos la estrategia de contenido para venderlo, y terminamos de aterrizar el producto y el servicio."
+      ]
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Responder las preguntas de tu historia",
+      "semana": 1
+    },
+    {
+      "titulo": "Completar tu pasaporte y mandarlo a revisión",
+      "semana": 1
+    },
+    {
+      "titulo": "Mandar por Slack la auditoría de Atlion, las llamadas de venta y tus ofertas",
+      "semana": 1
+    },
+    {
+      "titulo": "Agendar la sesión con Franco",
+      "semana": 1
+    },
+    {
+      "titulo": "Grabar la charla de tu historia",
+      "semana": 1
+    },
+    {
+      "titulo": "Subir la charla a YouTube y sacar las primeras reducciones",
+      "semana": 2
+    }
+  ],
+  "sin_entregable": true
+}
