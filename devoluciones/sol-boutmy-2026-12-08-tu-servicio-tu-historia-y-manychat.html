@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Tu servicio, tu historia y ManyChat</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 8/12</div>
+<h1>Tu servicio, tu historia y ManyChat</h1>
+<p class="bajada">Sol, Fede: acá está todo lo que hablamos el 3/12, junto y en orden. Primera clienta cerrada con la oferta nueva: ahora toca cobrarle, arrancar el servicio con un onboarding prolijo y contar su historia con un contenido que les abra conversaciones antes de fin de año. Esto actualiza la devolución del 30/11: el tráfico ya lo tienen, así que diciembre suma movimiento.</p>
+<div class="lista"><div><div class="et">Esta semana</div><div class="tx">Cobrar la primera parte y dejar listo el onboarding.</div></div><div><div class="et">Viernes 11/12</div><div class="tx">Graban su historia en formato largo.</div></div><div><div class="et">15 al 19/12</div><div class="tx">La publican con ManyChat abriendo conversaciones.</div></div></div>
+<section><div class="n">01</div><h2>Tu servicio y cómo se vende</h2>
+<div class="paso"><div class="k">El plan B</div><div><b>Afuera de la presentación</b><span>La presentación lleva solo los 90 días. El sprint corto de auditoría y plan de acción aparece únicamente en la llamada, cuando la marca no entra al servicio completo. Si está escrito, la persona se pregunta por qué no elegir lo más barato.</span></div></div>
+<div class="paso"><div class="k">La forma de pago</div><div><b>Se habla en la llamada</b><span>La propuesta dice el precio y lo que incluye. Las cuotas o la seña se ofrecen recién si aparece la objeción del pago: es como comprar un paquete de viaje, que se puede pagar en partes. En la llamada, el objetivo es que la persona deje algo pago, aunque sea una reserva.</span></div></div>
+<div class="paso"><div class="k">La regla</div><div><b>El servicio arranca con el primer pago</b><span>Primero el pago, después el onboarding, dentro de las 48 horas. Así cuidan su tiempo, la clienta entra comprometida y nadie arranca a trabajar por buena onda.</span></div></div>
+<div class="paso"><div class="k">El precio</div><div><b>Se calibra con cada llamada</b><span>Si nadie objeta el precio, está barato. Anoten en cada llamada qué dijeron del precio y qué objeción apareció: con cinco o seis llamadas saben dónde está su número.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>Tu clienta nueva: cobrar esta semana</h2>
+<p>Les escribió que prefiere organizarse y pagar en enero. Si esperan, en enero hay que venderle de nuevo. Retomen hoy o mañana con una propuesta concreta: la primera parte o una seña ahora, y el resto como ya acordaron.</p>
+<div class="paso"><div class="k">El mensaje</div><div><b>Listo para adaptar</b><span>«¡Hola! ¿Cómo estás? Nos quedamos muy contentas con la llamada. Para organizarnos bien con el arranque: tenemos lugares limitados para enero y queremos reservarte el tuyo. Si te parece, avanzamos esta semana con la primera parte del pago. Así hacemos el onboarding la semana que viene, trabajamos tu identidad en diciembre y arrancás enero con todo listo para el contenido. ¿Te paso los datos?»</span></div></div>
+<div class="paso"><div class="k">Si pide tiempo</div><div><b>Una seña para guardar el lugar</b><span>«Te entiendo. ¿Te sirve dejar una seña para reservarte el lugar de enero? Así nos organizamos las dos partes.» Con la seña, agenden el onboarding.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>SOP de onboarding</h2>
+<p>El onboarding tiene un objetivo: que el punto A de la clienta quede escrito en sus palabras, con capturas y números. Pase lo que pase después, saben de dónde partieron y por qué decidieron lo que decidieron.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Paso</th><th>Qué se hace</th><th>Cuándo</th></tr></thead><tbody><tr><td>1 · El pago</td><td>Confirman la primera parte y le mandan el link del onboarding</td><td>El día del pago</td></tr><tr><td>2 · El video</td><td>Un video corto tipo Loom, de las dos, contando el objetivo del proceso, cómo van a trabajar y qué necesitan de ella</td><td>Grabado una vez, sirve para todas</td></tr><tr><td>3 · El formulario</td><td>Lo completa sola, con tiempo, en una página de Notion de BeMotion. Sube capturas de sus métricas y referencias</td><td>Dentro de las 48 horas</td></tr><tr><td>4 · La llamada de onboarding</td><td>30 a 45 minutos para repasar lo que escribió y completar lo que falte. Ella se lleva la tarea de lo pendiente</td><td>Al recibir el formulario</td></tr><tr><td>5 · El arranque</td><td>Le presentan el plan de los 90 días con fechas y la primera entrega</td><td>En la misma llamada o al día siguiente</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Dónde vive</div><div><b>Una página de Notion que duplican</b><span>Arman la página modelo con el formulario y el video, y la duplican para cada clienta con su marca. Más adelante, ese mismo recorrido puede vivir en su web, como un portal de clienta.</span></div></div>
+<p><b>El formulario, por bloques</b></p>
+<div class="tw"><table class="tabla"><thead><tr><th>Bloque</th><th>Preguntas</th></tr></thead><tbody><tr><td>Tu negocio</td><td>¿Qué vendés y a qué precio? ¿Hace cuánto? ¿Cómo te llegan hoy las clientas? ¿Cuánto vendés por mes, aproximado?</td></tr><tr><td>Tu producto</td><td>¿Para quién es? ¿Para qué lo usa? ¿Por qué lo creaste? ¿Qué lo hace distinto de lo que ya existe?</td></tr><tr><td>Tu cliente ideal</td><td>¿Quién te compra hoy? ¿Quién te gustaría que te compre? ¿Qué le duele o qué busca cuando te encuentra? ¿Qué palabras usa?</td></tr><tr><td>Tu marca</td><td>¿Cómo querés que se sienta tu marca? Tres marcas que admirás y por qué. ¿Qué no querés que sea?</td></tr><tr><td>Tu comunicación hoy</td><td>¿Qué publicás y con qué frecuencia? Capturas de las estadísticas de los últimos 90 días y de tus tres mejores publicaciones</td></tr><tr><td>Tus recursos</td><td>¿Quién produce hoy? ¿Cuánto tiempo por semana le podés dedicar? ¿Qué tenés grabado o fotografiado?</td></tr><tr><td>A 90 días</td><td>¿Qué tiene que pasar para que digas que valió la pena? ¿Cómo lo medimos?</td></tr></tbody></table></div>
+</section>
+<section><div class="n">04</div><h2>La identidad y la aprobación</h2>
+<p>Para una marca que arranca de cero, alcanza con una conceptualización: un tablero en Miro con moodboard y narrativa. Lo presentan en la segunda reunión y, con la estética aprobada, pasan a la campaña.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué lleva el tablero</th><th>Para qué</th></tr></thead><tbody><tr><td>El concepto en una frase</td><td>Lo que la marca quiere que la gente sienta</td></tr><tr><td>La narrativa</td><td>La historia de la marca y de su fundadora, contada en cuatro o cinco ideas</td></tr><tr><td>El moodboard</td><td>Fotos de referencia, luz, encuadres, texturas</td></tr><tr><td>Colores y tipografías</td><td>Dos o tres de cada uno, con ejemplos de uso</td></tr><tr><td>El tono</td><td>Cómo habla la marca, con dos o tres frases de ejemplo</td></tr><tr><td>Lo que sí y lo que no</td><td>Referencias de lo que la marca nunca haría</td></tr></tbody></table></div>
+<div class="paso"><div class="k">El orden de aprobación</div><div><b>Tres pasos y queda solo ejecutar</b><span>1) Aprueba la estética y la narrativa. 2) Le presentan la campaña de los tres meses: cliente ideal, ideas creativas, en qué fechas y lugares se produce y el calendario. 3) Aprueba la campaña. Desde ahí, solo queda producir y publicar.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>Documentar este primer servicio</h2>
+<p>Esta primera clienta es su mejor caso para vender los próximos 90 días. Documenten desde el día uno.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué guardan</th><th>Para qué</th></tr></thead><tbody><tr><td>Las llamadas con la clienta, grabadas</td><td>Las frases de ella antes y después son el testimonio</td></tr><tr><td>Sus sensaciones y aprendizajes, en una nota por semana</td><td>Contenido para su cuenta: cómo trabajan y por qué</td></tr><tr><td>El antes y el después de su cuenta</td><td>Capturas de métricas al arrancar, a los 45 días y al cierre</td></tr><tr><td>El detrás de escena de las producciones</td><td>Clips cortos para historias y reels</td></tr></tbody></table></div>
+</section>
+<section><div class="n">06</div><h2>La llamada de venta</h2>
+<p>En la llamada se escucha más de lo que se presenta. El objetivo es que la persona diga con sus palabras qué le pasa y qué pasa si no lo resuelve. Recién ahí el servicio aparece como la solución.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Momento</th><th>Qué preguntan o dicen</th></tr></thead><tbody><tr><td>1 · Situación</td><td>¿Qué vendés? ¿Cómo te llegan hoy las clientas? ¿Qué estás haciendo con tu contenido?</td></tr><tr><td>2 · El problema</td><td>¿Qué es lo que más te frustra de tu comunicación hoy? ¿Qué probaste que no funcionó?</td></tr><tr><td>3 · El impacto</td><td>¿Qué pasa con tu negocio si en seis meses seguís igual?</td></tr><tr><td>4 · El deseo</td><td>Si esto estuviera resuelto, ¿cómo se vería tu marca? ¿Qué cambiaría?</td></tr><tr><td>5 · La propuesta</td><td>«Nosotras hacemos esto, de esta manera, en 90 días, para llegar a esto.» Con los casos</td></tr><tr><td>6 · El precio y el cierre</td><td>El precio, en silencio, y la pregunta: «¿Cómo te sentís con esto?»</td></tr></tbody></table></div>
+<div class="tw"><table class="tabla"><thead><tr><th>Objeción</th><th>Cómo responder</th></tr></thead><tbody><tr><td>«Es caro»</td><td>«¿Qué forma de pago te serviría?» Dos cuotas, o una seña para guardarle el lugar mientras lo piensa</td></tr><tr><td>«Lo tengo que pensar»</td><td>«¿Qué es lo que te falta para decidir?» Y una fecha concreta para volver a hablar</td></tr><tr><td>«¿Lo hicieron con otras marcas?»</td><td>Sus casos, con números. Y su propia marca como prueba de que saben hacerlo</td></tr><tr><td>«Prefiero arrancar más adelante»</td><td>La seña para reservar el lugar, con capacidad limitada para enero</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Para afinarlo</div><div><b>Pásenme el transcript de la llamada</b><span>El de Granola de la llamada con su clienta nueva. Con eso les devuelvo el guion ajustado a cómo venden ustedes.</span></div></div>
+</section>
+<section><div class="n">07</div><h2>Tu historia, en formato largo</h2>
+<p>Su primer video, el de julio de 2024, fue el que más funcionó. Hagan la versión de hoy: una charla entre las dos, en horizontal, contando dónde están, qué hacen y qué se viene. Más intimidad y menos reel. Ese video queda anclado en el perfil y lo suben también a YouTube.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Bloque</th><th>Preguntas para la charla</th></tr></thead><tbody><tr><td>De dónde vienen</td><td>¿Cómo se conocieron? ¿Cómo nació beMOTION? ¿Qué hacían antes?</td></tr><tr><td>El recorrido</td><td>¿Qué cambió desde el primer video? ¿Qué aprendieron trabajando con marcas? ¿Qué dejaron de hacer y por qué?</td></tr><tr><td>Lo que hacen hoy</td><td>¿Qué es la identidad en movimiento? ¿Para quién es su servicio? ¿Qué se lleva una marca en 90 días?</td></tr><tr><td>Lo que las desafía</td><td>¿Qué les cuesta todavía? ¿Qué les gusta de su trabajo?</td></tr><tr><td>Lo que se viene</td><td>¿Qué quieren para 2027? ¿Con qué marcas sueñan trabajar?</td></tr></tbody></table></div>
+<div class="tw"><table class="tabla"><thead><tr><th>Para grabar</th><th>Cómo</th></tr></thead><tbody><tr><td>Duración</td><td>De 20 a 40 minutos de charla, sin cortar</td></tr><tr><td>Cámaras</td><td>Dos celulares en horizontal: uno general y uno más cerrado. Y uno tercero para el detrás de escena</td></tr><tr><td>Audio</td><td>Un micrófono para cada una</td></tr><tr><td>Luz</td><td>De costado, cerca de una ventana o con una luz suave</td></tr><tr><td>Lugar</td><td>Un espacio que sea de ustedes, como el vivero</td></tr><tr><td>Antes del viernes</td><td>Llevá el lugar, la luz y las preguntas a la grupal de Fede y a la de Juana: con dos ajustes, el video cambia mucho</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Las reducciones</div><div><b>Tres o cuatro piezas de una sola grabación</b><span>Un teaser de la preparación, dos reels con los mejores momentos de la charla (una idea por reel, con subtítulos) y un carrusel con las frases. Cada pieza invita a ver el video completo.</span></div></div>
+<div class="paso"><div class="k">Dónde se publica</div><div><b>En colaboración</b><span>El video y las piezas salen en colaboración entre beMOTION y las cuentas personales de las dos, así llegan a las tres audiencias.</span></div></div>
+</section>
+<section><div class="n">08</div><h2>El calendario</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Cuándo</th><th>Qué sale</th></tr></thead><tbody><tr><td>Hasta el jueves 10/12</td><td>Mensaje a la clienta, onboarding listo, ManyChat configurado y probado, preguntas de la charla</td></tr><tr><td>Viernes 11/12</td><td>Graban la historia</td></tr><tr><td>Lunes 14/12</td><td>Edición del video y de las reducciones</td></tr><tr><td>Martes 15/12</td><td>El teaser: la preparación, las dos riéndose, el detrás de escena</td></tr><tr><td>Miércoles 16/12</td><td>El video completo en YouTube y en el perfil, con historias: «subimos nuestro primer video de YouTube»</td></tr><tr><td>Viernes 18 o sábado 19/12</td><td>Un carrusel concreto de la oferta, con la palabra para ManyChat y pocos lugares para el arranque del año</td></tr><tr><td>Hasta fin de año</td><td>Las conversaciones que abre ManyChat, a llamada</td></tr><tr><td>Enero</td><td>La campaña de la devolución del 30/11: el problema, la solución y la venta, hasta febrero</td></tr></tbody></table></div>
+<div class="paso"><div class="k">El objetivo de diciembre</div><div><b>Llamadas agendadas antes de fin de año</b><span>Tienen tráfico al que casi nunca le vendieron nada directo. Con la historia y la oferta clara, el objetivo es tener varias llamadas de venta agendadas antes del 31/12.</span></div></div>
+</section>
+<section><div class="n">09</div><h2>Tu perfil</h2>
+<p>El recorrido de quien llega es siempre el mismo: lee la descripción, mira las destacadas y ve las tres primeras publicaciones. En ese recorrido tiene que quedar claro qué hacen, para quién y cómo contactarlas.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Parte</th><th>Cómo dejarla</th></tr></thead><tbody><tr><td>La descripción</td><td>Qué hacen, para quién y qué hacer ahora. Por ejemplo: «Estrategia y contenido orgánico para marcas con su fundadora al frente · 90 días · Escribinos CUENTA»</td></tr><tr><td>Las destacadas</td><td>Quiénes somos · Los 90 días · Casos · Detrás de escena · Contacto</td></tr><tr><td>Las tres fijadas</td><td>El video de su historia, el carrusel de la oferta y su mejor caso</td></tr><tr><td>Lo que se archiva</td><td>Lo repetido y lo que habla de otra cosa</td></tr></tbody></table></div>
+</section>
+<section><div class="n">10</div><h2>ManyChat, desde cero</h2>
+<p>ManyChat es una herramienta que contesta sola los comentarios y los mensajes de Instagram. Cuando alguien comenta una palabra en una publicación, ManyChat le responde el comentario y le abre una conversación por mensaje directo, en segundos, aunque ustedes estén con una clienta. Esa conversación la siguen ustedes.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Momento</th><th>Qué pasa</th><th>Quién lo hace</th></tr></thead><tbody><tr><td>1 · Comenta</td><td>Escribe CUENTA en el carrusel o responde una historia con la palabra</td><td>La persona</td></tr><tr><td>2 · Respuesta pública</td><td>«¡Te escribimos por mensaje!» debajo del comentario</td><td>ManyChat, al instante</td></tr><tr><td>3 · El mensaje</td><td>Les agradece y le hace tres o cuatro preguntas cortas para entender su caso</td><td>ManyChat, al instante</td></tr><tr><td>4 · La agenda</td><td>Si tiene sentido hablar, le manda el link para agendar una llamada</td><td>ManyChat</td></tr><tr><td>5 · La conversación</td><td>Leen lo que respondió y, si hace falta, le escriben ustedes</td><td>Ustedes, dentro de las 24 horas</td></tr></tbody></table></div>
+<p><b>La configuración, paso a paso</b></p>
+<div class="paso"><div class="k">1</div><div><b>La cuenta de Instagram, profesional</b><span>En Instagram, la cuenta de beMOTION tiene que ser de empresa o creador. En Configuración, en mensajes, activen el permiso para herramientas conectadas.</span></div></div>
+<div class="paso"><div class="k">2</div><div><b>Crear ManyChat con esa cuenta</b><span>Entran a manychat.com, crean la cuenta eligiendo Instagram y la conectan con el usuario de beMOTION. El plan gratis alcanza para empezar.</span></div></div>
+<div class="paso"><div class="k">3</div><div><b>La automatización</b><span>Nueva automatización, desde hoja en blanco. Disparador: «comentario en una publicación», eligiendo la publicación (o «la próxima publicación», si todavía no salió).</span></div></div>
+<div class="paso"><div class="k">4</div><div><b>La palabra</b><span>CUENTA con sus variantes y errores comunes. Para la publicación de la oferta pueden elegir «cualquier comentario»: así no se pierde nadie por cómo escribió la palabra.</span></div></div>
+<div class="paso"><div class="k">5</div><div><b>La respuesta y el mensaje</b><span>La respuesta pública corta y el mensaje directo en su tono, cálido y sin sonar a bot: «¡Hola! Gracias por escribirnos. Te hacemos tres preguntas rápidas para entender tu marca.»</span></div></div>
+<div class="paso"><div class="k">6</div><div><b>El filtro</b><span>Las preguntas, con botones cuando se pueda: ¿Qué marca o negocio tenés? ¿Hace cuánto vendés? ¿Qué te gustaría resolver con tu contenido? ¿Estás pensando invertir en esto en los próximos tres meses? (Sí, ahora / En unos meses / Solo estoy mirando).</span></div></div>
+<div class="paso"><div class="k">7</div><div><b>La agenda</b><span>A quien responde «Sí, ahora», ManyChat le manda el link para agendar. A los demás, un recurso útil y la invitación a seguirlas. Configuren Calendly o la agenda de Google con llamadas de 30 minutos, dos o tres franjas por semana y una pregunta antes de agendar: el @ de la marca.</span></div></div>
+<div class="paso"><div class="k">8</div><div><b>La etiqueta</b><span>Una etiqueta con el nombre de la publicación («historia 16/12», «oferta 18/12»). Así saben qué pieza trajo cada conversación.</span></div></div>
+<div class="paso"><div class="k">9</div><div><b>Las historias</b><span>Un segundo disparador: la respuesta a una historia con la misma palabra.</span></div></div>
+<div class="paso"><div class="k">10</div><div><b>Probar antes de prender</b><span>Comenten desde una cuenta que no sea de beMOTION y chequeen que llegue el mensaje, que funcionen los botones y que quede la etiqueta. Recién ahí la activan.</span></div></div>
+<div class="paso"><div class="k">Cada semana</div><div><b>Lo que miran</b><span>Cuántas personas comentaron, cuántas respondieron las preguntas, cuántas agendaron y de qué publicación vino cada una.</span></div></div>
+</section>
+<section><div class="n">11</div><h2>Lo que sigue</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Quién</th><th>Qué</th><th>Cuándo</th></tr></thead><tbody><tr><td>Ustedes</td><td>Mensaje a la clienta para la primera parte o la seña</td><td>Hoy o mañana</td></tr><tr><td>Ustedes</td><td>Página de onboarding en Notion con el video y el formulario</td><td>Antes del pago</td></tr><tr><td>Ustedes</td><td>Onboarding con la clienta</td><td>Dentro de las 48 horas del pago</td></tr><tr><td>Ustedes</td><td>ManyChat configurado y probado</td><td>Hasta el jueves 10/12</td></tr><tr><td>Ustedes</td><td>Llevar la grabación a las grupales de Fede y de Juana</td><td>Esta semana</td></tr><tr><td>Ustedes</td><td>Grabar la historia</td><td>Viernes 11/12</td></tr><tr><td>Ustedes</td><td>Pasarnos el transcript de la llamada de venta</td><td>Esta semana</td></tr><tr><td>Cáscara</td><td>El guion de venta ajustado, con el transcript</td><td>Al recibirlo</td></tr></tbody></table></div>
+</section>
+<footer><span>Cáscara Founders</span><span>beMOTION · Devolución de Facu · 8/12/2026</span></footer>
+</div></body></html>

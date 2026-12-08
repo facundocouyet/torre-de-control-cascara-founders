@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Su programa nuevo y el lanzamiento de enero</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 8/12</div>
+<h1>Su programa nuevo y el lanzamiento de enero</h1>
+<p class="bajada">Isra, Nat: leí el programa de 4 meses completo, el journey del cliente y la estructura que cerraron con Franco. Es un programa que se puede entregar con método, y eso era lo que venían a buscar. Acá va lo que está muy bien, lo que ajustaría antes de grabar, el equipo, la garantía y el plan del lanzamiento con fechas, de hoy al arranque de la cohorte.</p>
+<div class="lista"><div><div class="et">El programa</div><div class="tx">Cuatro meses, un hito por mes y ventas como pilar troncal.</div></div><div><div class="et">Lo que falta cerrar</div><div class="tx">El método de Isra escrito, los números y los hitos con su mínimo.</div></div><div><div class="et">El lanzamiento</div><div class="tx">Masterclass el 17/12, cuatro semanas de campaña en enero y arranque el 1/2.</div></div></div>
+<section><div class="n">01</div><h2>Lo que está muy bien</h2>
+<div class="paso"><div class="k">La plantilla, completa</div><div><b>Mes a mes, con hito, KPI y qué pasa con quien se traba</b><span>Bajaron cada mes a lecciones, sesiones en vivo, acción semanal, entregable e hito. Así el programa deja de depender de que Isra esté en todo: cualquiera del equipo sabe qué toca cada semana.</span></div></div>
+<div class="paso"><div class="k">El journey emocional</div><div><b>Qué siente el alumno en cada mes</b><span>«No sé cuánto vale mi obra», «me da vergüenza escribir a mi gente», «miedo a parecer pesado». Esa tabla es oro para el contenido del lanzamiento: cada frase es un ángulo que su cliente ya reconoce como propio.</span></div></div>
+<div class="paso"><div class="k">La promesa</div><div><b>Honesta y concreta</b><span>Prometer la obra puesta a la venta con un proceso propio, y no la venta, les cuida la relación con el alumno y los deja vender con tranquilidad. Abajo les propongo sumarle un número.</span></div></div>
+<div class="paso"><div class="k">El seguimiento</div><div><b>Dai, el semáforo y el CRM</b><span>Un contacto 1 a 1 por mes, con el registro de dónde se trabó cada uno, es lo que más sube las renovaciones. Es la pieza que les faltaba con el club de 9 meses.</span></div></div>
+<div class="paso"><div class="k">Las lecciones cortas</div><div><b>Y la decisión de regrabar</b><span>Una idea por lección, de 5 a 12 minutos. Cortar la clase de una hora no alcanza, como bien escribieron: regrabar es lo que hace que el alumno termine las lecciones.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>Lo que ajustaría antes de grabar</h2>
+<p>Son los puntos que marcó Franco el 10/11, más lo que hablamos en la llamada del 12/11. La estructura y el orden quedan como están.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Hoy en el documento</th><th>Cómo lo dejaría</th></tr></thead><tbody><tr><td>El método de Isra</td><td>«A documentar»</td><td>Un párrafo por cada uno de los 9 pasos, con un ejemplo real de The Archive y el mensaje que usa. Es el corazón del mes 3 y el guion de la masterclass, así que va primero</td></tr><tr><td>Los números</td><td>El alumno los lleva en su herramienta y, en otra parte, ustedes los registran</td><td>Las dos cosas: el alumno usa su herramienta todos los días y, al cierre de cada mes, carga de 3 a 5 números. Sin esos números, el hito queda abierto</td></tr><tr><td>El semáforo</td><td>Por asistencia e interacción en Discord</td><td>Por hito cumplido. Asistir sin ofrecer la obra es amarillo</td></tr><tr><td>La venta flash</td><td>Mínimo de contactos «a definir»</td><td>Mínimo 20 contactos escritos</td></tr><tr><td>La lista de espera del mes 2</td><td>«Su primer suscriptor»</td><td>Mínimo 15 personas. Es a quienes les venden en la semana 11</td></tr><tr><td>El mes 2</td><td>Muy cargado</td><td>Escaparate mínimo: perfil optimizado, el catálogo del mes 1 y el link a la lista. La web pasa a la Aceleradora</td></tr><tr><td>El mes 3</td><td>Lecciones del método repartidas</td><td>Todo el método se libera en las semanas 9 y 10. En la 11 y la 12 están vendiendo: ahí solo acompañamiento</td></tr><tr><td>La grabación</td><td>40 lecciones para enero</td><td>Mes 1 y 2 grabados antes del arranque. El mes 3, después de la masterclass, con las preguntas que salgan ahí</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Cómo se cargan los números</div><div><b>Sin que se sienta un formulario más</b><span>Nat lo planteó bien: a nadie le gusta llenar un formulario después de cada video. Tres formas que funcionan: los números se dicen en la revisión en vivo del cierre de mes y Dai los carga; un mensaje de WhatsApp con 3 preguntas el último día del mes; o un portal propio, como el que usamos en Founders. Empiecen con la primera, que no necesita ninguna herramienta nueva.</span></div></div>
+<div class="paso"><div class="k">La promesa, con un número</div><div><b>Que dependa del alumno</b><span>«En 120 días tenés tu identidad clara, tu escaparate armado y tu obra puesta a la venta con un proceso propio, con al menos 15 personas esperándola y 20 conversaciones abiertas.» El número lo controla el alumno, y es la prueba de que el proceso se hizo.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>La escalera</h2>
+<div class="paso"><div class="k">El orden para ponerle precio</div><div><b>Primero el Mastermind</b><span>El Mastermind es el más caro y el más chico. La Aceleradora queda por debajo del programa, porque se la ofrecen a quien todavía va lento. Los valores los cerramos con Franco, por Slack.</span></div></div>
+<div class="tw"><table class="tabla"><thead><tr><th>Cómo terminó el programa</th><th>Qué se le ofrece</th></tr></thead><tbody><tr><td>No llegó a lanzar</td><td>Volver a hacer el nivel 1 con la cohorte siguiente</td></tr><tr><td>Lanzó con poco volumen</td><td>La Aceleradora</td></tr><tr><td>Cumple el criterio: lanzó y publicó con constancia</td><td>El Mastermind</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Cómo se ofrece</div><div><b>En público se muestra, en privado se vende</b><span>En la sesión de cierre cuentan la visión y los casos del grupo. La oferta va 1 a 1, en la semana 16, con los números del alumno en la mano.</span></div></div>
+<div class="paso"><div class="k">Las cohortes</div><div><b>Enero y septiembre fijas</b><span>La de septiembre lanza en noviembre, con Navidad. La de abril, solo cuando Olga y María Sofía estén operativas.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>La garantía</h2>
+<p>Isra lo dijo en la llamada: lo que más le importa es que el alumno llegue. La garantía lo deja por escrito y les da tranquilidad a los dos lados.</p>
+<div class="paso"><div class="k">Para quien hizo el proceso</div><div><b>Lo acompañan hasta que lance</b><span>Si cumplió los hitos de los meses 1 y 2 y no llegó a lanzar, sigue con la cohorte siguiente hasta su lanzamiento, sin costo.</span></div></div>
+<div class="paso"><div class="k">Para quien no lo hizo</div><div><b>Una conversación con los datos</b><span>El semáforo y los números de cada mes muestran qué pasó. Con eso la charla es simple: qué te frenó y cómo te ayudamos. Y cuando la relación no suma para ninguno de los dos, devolver el dinero también es cuidar el club.</span></div></div>
+<div class="paso"><div class="k">Dónde va</div><div><b>En la página de venta y en el contrato</b><span>Una línea en la venta, y la condición completa en el contrato de inscripción.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>El equipo</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Quién</th><th>Su rol en el programa</th></tr></thead><tbody><tr><td>Isra</td><td>El mentor: el método, la masterclass y las sesiones clave. Queda afuera de las llamadas de venta</td></tr><tr><td>Nat</td><td>Une las partes: operación, comercial, seguimiento y contenido. Y es la cara de la venta en este lanzamiento</td></tr><tr><td>Dai</td><td>El seguimiento 1 a 1 de cada mes, el semáforo y el CRM</td></tr><tr><td>Una setter</td><td>Para el lanzamiento de enero: responde los mensajes y agenda las llamadas</td></tr><tr><td>Una closer</td><td>La formamos con Nat en este lanzamiento, para que en septiembre la venta salga de las manos de los dos</td></tr><tr><td>Olga y María Sofía</td><td>Alumnas de apoyo en las revisiones, cuando estén listas</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Por qué Isra no vende</div><div><b>Su lugar es el de mentor</b><span>Cuando el mentor entra a una llamada de venta, la conversación pierde fuerza. Que el alumno llegue a la llamada con Nat, que ya lo vio en el contenido, es lo que le da seguridad.</span></div></div>
+</section>
+<section><div class="n">06</div><h2>El lanzamiento, con fechas</h2>
+<p>La propuesta es arrancar el lunes 1 de febrero. Las fechas las cerramos en la llamada de esta semana.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Cuándo</th><th>Qué se hace</th></tr></thead><tbody><tr><td>Hasta el 13/12</td><td>El método de Isra escrito en 9 pasos. Los ajustes del punto 02 cerrados y enviados a Franco. Registro de la masterclass abierto</td></tr><tr><td>14/12 al 16/12</td><td>Invitación a la masterclass en redes, mail y el club. Historias diarias con la cuenta regresiva</td></tr><tr><td>Jueves 17/12</td><td>Masterclass en vivo de Isra: su historia vendiendo arte sin llamadas, el método paso a paso, un caso real de The Archive y preguntas. Se graba y cada pregunta se anota</td></tr><tr><td>18/12 al 23/12</td><td>Clips de la masterclass y lista de espera de la cohorte abierta. Campaña de Navidad con los miembros actuales, que sirve para probar la venta flash</td></tr><tr><td>24/12 al 3/1</td><td>Grabación de los meses 1 y 2. Contenido guardable para las fiestas</td></tr><tr><td>Semana del 4/1</td><td>El problema: las frases del journey, en la voz de Isra y Nat juntos</td></tr><tr><td>Semana del 11/1</td><td>La solución: el método y los casos, con números</td></tr><tr><td>Semana del 18/1</td><td>Apertura de inscripciones: clase en vivo y llamadas de venta con Nat</td></tr><tr><td>Semana del 25/1</td><td>Cierre de inscripciones y seguimiento a quienes dijeron «lo pienso»</td></tr><tr><td>Lunes 1/2</td><td>Arranque de la cohorte</td></tr></tbody></table></div>
+<div class="paso"><div class="k">El contenido del lanzamiento</div><div><b>Se graba todo junto</b><span>Una o dos jornadas en enero para las cuatro semanas: los videos de problema, solución y casos, las historias y los cortes. Así en la semana de venta están conversando, y no grabando.</span></div></div>
+<div class="paso"><div class="k">Los miembros actuales</div><div><b>Siguen con sus 9 meses</b><span>La masterclass y la campaña de Navidad ya les suman lo de ventas. El paso al Mastermind se les ofrece 1 a 1, cuando terminan.</span></div></div>
+</section>
+<section><div class="n">07</div><h2>Lo que sigue</h2>
+<div class="paso"><div class="k">Esta semana</div><div><b>La llamada del 10 u 11/12</b><span>Cerramos las fechas del lanzamiento, la fecha de la masterclass y el equipo. Vengan con el método de Isra escrito, aunque sea en borrador.</span></div></div>
+<div class="paso"><div class="k">Hasta el 13/12</div><div><b>Los ajustes, a Franco</b><span>El programa con los ajustes del punto 02, para su check final y los valores de la escalera.</span></div></div>
+<div class="paso"><div class="k">Jueves 17/12</div><div><b>La masterclass</b><span>Y de ahí sale el contenido del mes 3 y de la campaña de enero.</span></div></div>
+</section>
+<footer><span>Cáscara Founders</span><span>The Momentum Club · Devolución de Facu · 8/12/2026</span></footer>
+</div></body></html>

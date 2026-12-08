@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Su Nivel 1 y su Nivel 2, para aterrizar el producto</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 2/12</div>
+<h1>Su Nivel 1 y su Nivel 2, para aterrizar el producto</h1>
+<p class="bajada">Luz, Vicky: lo que les prometí en la llamada. La diferencia entre el Nivel 1 y el Nivel 2, el esquema del grupal para que lo aterricen con su método, el cliente ideal de cada nivel, qué hacer con la demanda que ya tienen y el camino hasta el lanzamiento.</p>
+<div class="lista"><div><div class="et">Esta semana</div><div class="tx">El producto aterrizado y la demanda clasificada.</div></div><div><div class="et">La semana que viene</div><div class="tx">Cerramos producto y cliente ideal juntas.</div></div><div><div class="et">Febrero</div><div class="tx">Arranca la primera cohorte.</div></div></div>
+<section><div class="n">01</div><h2>Por qué las 1:1 quedan afuera del Nivel 1</h2>
+<p>Entiendo el miedo a perder la cercanía: su fuerte es destrabar bloqueos, y con Noe y Leti funcionó. La cuenta es esta: tres llamadas individuales para ocho personas son unas 24 horas de llamada por cohorte, a un precio de entrada. Con eso el grupal deja de ser escalable y el Nivel 2 se queda sin diferencia.</p>
+<div class="paso"><div class="k">Lo que vende el Nivel 1</div><div><b>Acompañamiento y comunidad</b><span>Las personas del grupal necesitan animarse a hacer, con alguien que las guíe y con otras que están en lo mismo. La teoría está en todos lados; lo que compran es el proceso acompañado.</span></div></div>
+<div class="paso"><div class="k">Las 1:1 en el grupal</div><div><b>Como bonus y como rescate</b><span>Una 1:1 de arranque como bonus para quienes entren primero, que genera urgencia en la preventa. Y una llamada de rescate que ustedes deciden dar a quien ven trabada. Así nadie se queda atrás y su tiempo sigue cuidado.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>Nivel 1 y Nivel 2: la diferencia</h2>
+<div class="tw"><table class="tabla"><thead><tr><th></th><th>Nivel 1 · El grupal</th><th>Nivel 2 · El 1:1</th></tr></thead><tbody><tr><td>Qué es</td><td>Una capacitación acompañada, en grupo</td><td>Una consultoría a medida</td></tr><tr><td>Para quién</td><td>Quien vive de su práctica y quiere llevar su saber al online, y todavía no sabe por dónde empezar</td><td>Quien ya tiene su método o su producto, o una cuenta que no la representa, y quiere su propuesta y su lanzamiento a medida</td></tr><tr><td>Cómo se entrega</td><td>Clases grabadas cortas, una sesión grupal en vivo por semana, ejercicios con entregable y comunidad</td><td>Sesiones individuales, revisión de cada pieza y un plan propio</td></tr><tr><td>El tiempo de ustedes</td><td>Una hora y media por semana para todo el grupo</td><td>Varias horas por persona</td></tr><tr><td>Cómo se vende</td><td>En lanzamientos, con contenido y un workshop</td><td>En privado, sin publicarlo, a egresadas del grupal o a quien llega con el negocio armado</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Arriba de los dos</div><div><b>Para más adelante</b><span>El sprint de aceleración y el growth partner que hablaron en la sesión de oferta quedan para cuando haya egresadas con resultados. Ahora el foco es lanzar el Nivel 1.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>El esquema del Nivel 1</h2>
+<p>Es la estructura de doce semanas de la sesión de oferta. Ustedes la llenan con su método: lo que enseñan en cada módulo, con sus palabras.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Módulo</th><th>Semanas</th><th>Qué logra la persona</th><th>El entregable</th></tr></thead><tbody><tr><td>Mentalidad</td><td>1 y 2</td><td>Destrabar lo que la frena para mostrarse y vender</td><td>Su carta de compromiso y su mapa de bloqueos</td></tr><tr><td>Su voz</td><td>3 a 6</td><td>Su identidad, sus temas, sus pilares y su cajón de ideas, con el método que validaron con Noe</td><td>Su manifiesto de marca y diez ideas listas</td></tr><tr><td>Su propuesta</td><td>7 y 8</td><td>Qué vende, a quién y a qué precio, en una oferta simple online</td><td>Su propuesta en una hoja</td></tr><tr><td>Su lanzamiento</td><td>9 a 12</td><td>Un calendario de cuatro semanas, las piezas y las primeras conversaciones de venta</td><td>Su lanzamiento hecho y sus primeras ventas o consultas</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Cómo lo aterrizan</div><div><b>Como hizo una clienta nuestra</b><span>Escriban en una lista todo lo que le darían a una persona: conocimientos, ejercicios, procesos, herramientas. Después marquen cada cosa: Nivel 1, Nivel 2 o más adelante. Lo del Nivel 1 se ordena en los cuatro módulos. Si quieren cambiar el orden o un módulo, adelante: tráiganme el porqué.</span></div></div>
+<div class="tw"><table class="tabla"><thead><tr><th>Por cada módulo, escriban</th><th>Ejemplo</th></tr></thead><tbody><tr><td>El objetivo en una frase</td><td>«Que sepa de qué hablar y cómo decirlo con su voz»</td></tr><tr><td>Entre tres y cinco clases cortas, de cinco a doce minutos</td><td>«Tus temas», «Tus pilares», «Tu cajón de ideas»</td></tr><tr><td>El ejercicio y su entregable</td><td>Diez ideas cargadas en su cajón</td></tr><tr><td>La sesión en vivo de la semana</td><td>Revisión de los manifiestos del grupo</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Y además</div><div><b>Lo que cierra el producto</b><span>El nombre, la promesa en una frase, qué incluye y qué queda afuera, los bonus de la preventa y el criterio de entrada.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>El cliente ideal de cada nivel</h2>
+<div class="paso"><div class="k">Nivel 1</div><div><b>La profesional que vive de su práctica</b><span>Trabaja con el cuerpo, el movimiento o las terapias integrativas. Da clases, sesiones o talleres hace años, está creando algo propio (un método, un programa, un taller) y tiene un Instagram chico que mueve sola y sin constancia. Le falta saber qué decir, cómo mostrarse y cómo vender online.</span></div></div>
+<div class="paso"><div class="k">Nivel 2</div><div><b>La que ya tiene el negocio armado</b><span>Ya tiene su método o su producto, o una cuenta grande que dejó de representarla. Quiere su propuesta y su lanzamiento hechos a medida, con ustedes al lado.</span></div></div>
+<div class="paso"><div class="k">Quién queda afuera</div><div><b>En los dos niveles</b><span>Quien arranca de cero, sin una práctica de la que vivir, y quien busca que le manejen las redes.</span></div></div>
+<div class="paso"><div class="k">Las palabras</div><div><b>Las que usan ellas</b><span>«Bienestar» les queda lejos. Escriban las palabras con las que ellas se nombran, como «terapias y miradas integrativas», y úsenlas en el contenido. La edad (entre 30 y 55) la cerramos con la demanda clasificada.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>La demanda que ya tienen</h2>
+<p>La interesada que les pidió que le avisen, las personas que llegaron por el evento de Bodyweight y las dos con las que están hablando. Esa es la primera evidencia para calibrar producto, cliente ideal y contenido.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Por cada persona</th><th>Para qué sirve</th></tr></thead><tbody><tr><td>Edad, qué hace y hace cuánto</td><td>Ajustar el cliente ideal</td></tr><tr><td>De dónde llegó</td><td>Saber qué canal funciona</td></tr><tr><td>Qué les pidió, con sus palabras</td><td>Escribir la promesa</td></tr><tr><td>Su dolor de negocio</td><td>Los ángulos de problema</td></tr><tr><td>Lo que le pasa a ella con ese dolor</td><td>Los ángulos que conectan: miedo, cansancio, dudas</td></tr><tr><td>Nivel 1 o Nivel 2</td><td>Saber a quién le venden qué</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Las dos con las que están hablando</div><div><b>A cuál nivel van</b><span>Si tienen el negocio armado y quieren arrancar ya, es Nivel 2: ofrézcanles el 1:1 ahora, en privado. Si son Nivel 1, entran a la lista de espera con el beneficio de la preventa.</span></div></div>
+<div class="paso"><div class="k">Noe</div><div><b>Su primer caso</b><span>Invítenla al grupal como caso de éxito e invitada en una sesión. Y su comunidad del evento es una base a la que pueden llegar juntas.</span></div></div>
+<div class="paso"><div class="k">La encuesta de Fede</div><div><b>Súmenla</b><span>Lo que salió de la encuesta y el mapa de dolores que armaron van junto con la demanda.</span></div></div>
+</section>
+<section><div class="n">06</div><h2>El camino hasta febrero</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Cuándo</th><th>Qué hacemos</th></tr></thead><tbody><tr><td>Esta semana</td><td>Aterrizan el producto con este esquema y me mandan la demanda clasificada y la encuesta</td></tr><tr><td>La semana que viene</td><td>Una 1:1 conmigo para cerrar producto y cliente ideal. La agendan desde la app</td></tr><tr><td>Después</td><td>La estrategia del lanzamiento con la sesión de oferta, con un workshop gratuito como evento de venta</td></tr><tr><td>Diciembre</td><td>Contenido de dolores y deseos, como vienen haciendo. Antes del 11/12 queda programado lo de las semanas del viaje de Vicky</td></tr><tr><td>Enero</td><td>Problema, solución, registro al workshop, workshop y venta</td></tr><tr><td>Febrero</td><td>Arranca la primera cohorte</td></tr></tbody></table></div>
+<div class="paso"><div class="k">La preventa</div><div><b>En pausa hasta tener el producto</b><span>Con el producto aterrizado la retomamos, con los bonus para quienes entren primero.</span></div></div>
+</section>
+<footer><span>Cáscara Founders</span><span>Las Lúas · Devolución de Facu · 2/12/2026</span></footer>
+</div></body></html>
