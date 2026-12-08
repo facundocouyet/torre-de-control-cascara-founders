@@ -5,6 +5,15 @@ para saber qué estás subiendo, sin abrir los archivos.
 
 ---
 
+## Martes 8 de diciembre
+
+Naiara se prepara para venderle a Molino Guido la dirección de marketing, y hoy tenés la Clarity de Iván.
+
+- **Naiara (1:1 del 7/12).** Propuesta 2027 a Molino Guido como directora de marketing y creativa: USD 2.500 por mes de honorarios, separados de un presupuesto operativo de USD 3.000. Se ve en su nota de ingresos.
+- **Iván y Mecha.** Iván con la Clarity hoy 15:00; Mecha pasa la llamada al miércoles 9/12 12:00.
+
+**Para mirar antes de subir:** la nota de Naiara en ingresos.
+
 ## Lunes 7 de diciembre
 
 Barrido del finde: Max Rayo es Mirax Hobbies, Santiago vendió sus asesorías y Seba mandó su plan de cierre sin ventas todavía.
