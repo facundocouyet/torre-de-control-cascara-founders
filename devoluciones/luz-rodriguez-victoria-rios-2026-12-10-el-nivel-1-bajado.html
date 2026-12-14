@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · El Nivel 1, bajado con su método</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 10/12</div>
+<h1>El Nivel 1, bajado con su método</h1>
+<p class="bajada">Luz, Vicky: tenían razón, esto me tocaba a mí. Tomé el documento que me mandaron el 1/12, con sus seis encuentros, sus cuadernos y la encuesta, y lo pasé a la formación grupal: semana por semana, qué clase, qué ejercicio y qué pasa en vivo. Lo que ya hacen en el 1:1 sigue siendo el corazón; cambia la forma de entregarlo. Revísenlo con lápiz y lo cerramos en la llamada.</p>
+<div class="lista"><div><div class="et">La formación</div><div class="tx">12 semanas en grupo, cuatro módulos, una sesión en vivo por semana y una comunidad.</div></div><div><div class="et">El final</div><div class="tx">Cada persona termina con su página publicada y su lanzamiento en marcha, como querían.</div></div><div><div class="et">El 1:1</div><div class="tx">Queda como Nivel 2: su asesoría de hoy, con la implementación incluida.</div></div></div>
+<section><div class="n">01</div><h2>De su asesoría a la formación</h2>
+<p>Lo que me mandaron ya es un programa: seis encuentros, un cuaderno entre cada uno y una plantilla en Notion que le queda a la clienta. Para el grupal se mantiene el contenido y cambia la entrega.</p>
+<div class="tw"><table class="tabla"><thead><tr><th></th><th>Hoy · asesoría 1:1</th><th>Nivel 1 · formación grupal</th></tr></thead><tbody><tr><td>Duración</td><td>Unos 3 meses, 6 encuentros quincenales</td><td>12 semanas, una sesión en vivo por semana</td></tr><tr><td>Lo que explican</td><td>En cada encuentro, en vivo y a medida</td><td>En clases grabadas cortas, una vez, para todas</td></tr><tr><td>El trabajo de la persona</td><td>Un cuaderno armado para cada clienta</td><td>Un cuaderno por módulo, el mismo para todo el grupo, en la plantilla de Notion</td></tr><tr><td>La devolución</td><td>Oral, individual, en cada encuentro</td><td>En la sesión en vivo: cada semana revisan en directo el trabajo de dos o tres personas, y todas aprenden del caso</td></tr><tr><td>La cercanía</td><td>Ustedes dos con una persona</td><td>La sesión semanal, la comunidad de WhatsApp y una llamada de rescate que ustedes deciden dar a quien ven trabada</td></tr><tr><td>El final</td><td>Claridad, estrategia y calendario</td><td>La página publicada y el lanzamiento en marcha</td></tr><tr><td>Su tiempo</td><td>Las dos en cada sesión, por clienta</td><td>Una hora y media por semana para todo el grupo, más la comunidad</td></tr></tbody></table></div>
+<p>El miedo a perder la cercanía tiene respuesta en la revisión en vivo: es la parte que más valoró su primera asesorada, el trato y la escucha, y en grupo se multiplica, porque cada una se ve en el caso de la otra.</p>
+</section>
+<section><div class="n">02</div><h2>La formación, semana por semana</h2>
+<p>Los cuatro módulos del 2/12, llenos con sus encuentros. Las clases son grabadas, de 5 a 12 minutos; el ejercicio es el cuaderno del módulo; la sesión en vivo es de una hora y media.</p>
+<h3 style="margin-top:26px">Módulo 1 · Mentalidad · semanas 1 y 2</h3>
+<p><b>Qué logra:</b> Destrabar lo que la frena para mostrarse y vender. Es lo que más le agregaron al 1:1 con la práctica, y va primero.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Semana</th><th>Las clases grabadas</th><th>El ejercicio</th><th>En vivo</th></tr></thead><tbody><tr><td>1</td><td>Tu historia: cómo llegaste a lo que haces y qué dolió · Tus momentos de plenitud · El potencial que no estás usando</td><td>La primera parte del cuaderno 1: su historia y sus momentos de antes y después</td><td>Bienvenida, presentación de cada una y las reglas del grupo</td></tr><tr><td>2</td><td>«No soy referente», «llego tarde», «tengo que encajar en un molde»: de dónde salen y qué hacer con ellas · Visible no es estar 24/7</td><td>El mapa de bloqueos y la carta de compromiso con su lanzamiento</td><td>Revisión en vivo de dos o tres mapas de bloqueos</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Entregable</div><div><b>Con qué se va del módulo</b><span>Su carta de compromiso y su mapa de bloqueos.</span></div></div>
+<h3 style="margin-top:26px">Módulo 2 · Su voz · semanas 3 a 6</h3>
+<p><b>Qué logra:</b> Saber de qué hablar y cómo decirlo sonando a ella, sin elegir un solo nicho. Es su método de los encuentros 1 a 4.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Semana</th><th>Las clases grabadas</th><th>El ejercicio</th><th>En vivo</th></tr></thead><tbody><tr><td>3</td><td>El Ikigai de tu marca en cinco territorios · Tu frase semilla · Tus 10 palabras ancla</td><td>El Ikigai y la frase «Yo, X, ayudo a… a… a través de…»</td><td>Revisión en vivo de frases semilla</td></tr><tr><td>4</td><td>Tus temáticas y el hilo que las une · Pilares que te expanden · Tu cajón de ideas</td><td>3 o 4 pilares con nombre propio y la plantilla de Notion configurada</td><td>Revisión de pilares</td></tr><tr><td>5</td><td>Tu persona ideal: qué le duele, qué desea y qué cree que le impide cambiar · La transformación «de… a…» · Las frases que ya te dicen en consulta</td><td>El avatar con sus palabras</td><td>La dinámica de juego y cuerpo de su encuentro 3, en grupo</td></tr><tr><td>6</td><td>Cómo te ves desde afuera y cómo quieres que se sienta · El ejercicio espejo · Formatos que puedes sostener con tu vida</td><td>El árbol de ideas por pilar, cargado en el cajón</td><td>Revisión de los árboles y del ritmo que cada una puede sostener</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Entregable</div><div><b>Con qué se va del módulo</b><span>Su manifiesto de marca (frase semilla, palabras ancla, pilares y avatar) y diez ideas listas en el cajón.</span></div></div>
+<h3 style="margin-top:26px">Módulo 3 · Su propuesta · semanas 7 y 8</h3>
+<p><b>Qué logra:</b> Tener qué vender online, a quién y a qué precio, en una página. Es lo que hoy le falta al 1:1 para terminar en algo concreto.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Semana</th><th>Las clases grabadas</th><th>El ejercicio</th><th>En vivo</th></tr></thead><tbody><tr><td>7</td><td>Tu método o producto en tres frases, sin tecnicismos · Para quién es y para quién no · Tu primera oferta online y su precio</td><td>La propuesta en una hoja</td><td>Revisión en vivo de propuestas</td></tr><tr><td>8</td><td>Tus objetivos en tres listas: personales, de contenido y medibles · Qué lleva una página simple · Tu bio y tus fijadas</td><td>Los objetivos priorizados y la página publicada</td><td>Revisión de páginas y perfiles</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Entregable</div><div><b>Con qué se va del módulo</b><span>Su propuesta en una hoja y su página publicada.</span></div></div>
+<h3 style="margin-top:26px">Módulo 4 · Su lanzamiento · semanas 9 a 12</h3>
+<p><b>Qué logra:</b> Salir a vender lo que armó, con un plan de cuatro semanas. Es su encuentro 6, pero hecho y no solo planificado.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Semana</th><th>Las clases grabadas</th><th>El ejercicio</th><th>En vivo</th></tr></thead><tbody><tr><td>9</td><td>Las fases de un lanzamiento: problema, solución, invitación y venta · Tu reparto de pilares · Cuántas piezas por semana</td><td>El calendario de cuatro semanas</td><td>Armado del calendario en vivo, como hicieron con su primera asesorada</td></tr><tr><td>10</td><td>Las piezas del lanzamiento: el gancho, la historia y la invitación · Grabarte sin la casa perfecta</td><td>Las primeras piezas grabadas y publicadas</td><td>Revisión de piezas</td></tr><tr><td>11</td><td>Cómo abrir conversaciones y responderlas · Qué decir cuando alguien pregunta el precio</td><td>Las primeras conversaciones de venta</td><td>Práctica de conversaciones en parejas</td></tr><tr><td>12</td><td>Qué miraste, qué funcionó y qué sigue</td><td>La revisión de su lanzamiento</td><td>Cierre: cada una cuenta su resultado. Acá se presenta el Nivel 2 a quien quiere seguir acompañada</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Entregable</div><div><b>Con qué se va del módulo</b><span>Su lanzamiento publicado y sus primeras conversaciones de venta.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>Qué incluye y qué queda afuera</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Incluye</th><th>Queda afuera</th></tr></thead><tbody><tr><td>Las clases grabadas de los cuatro módulos, para siempre</td><td>Las sesiones individuales, salvo el bonus y el rescate</td></tr><tr><td>Una sesión en vivo por semana, grabada</td><td>El cuaderno armado a medida de cada persona</td></tr><tr><td>Los cuatro cuadernos y la plantilla de Notion, que le quedan</td><td>La producción de sus piezas</td></tr><tr><td>La comunidad de WhatsApp durante las 12 semanas</td><td>La implementación de su lanzamiento: eso es Nivel 2</td></tr><tr><td>La llamada de rescate, si ustedes ven que alguien se traba</td><td>El péndulo: entra cuando lo hayan aprendido y probado</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Bonus de preventa</div><div><b>Para las primeras tres</b><span>Una sesión individual de arranque. Genera urgencia y les da a ustedes la cercanía que quieren con las primeras.</span></div></div>
+<div class="paso"><div class="k">Cupo</div><div><b>Entre 5 y 8 por cohorte</b><span>Con menos de 5 no arranca; con más de 8 la revisión en vivo no alcanza para todas. Los precios, como los dejó Franco el 25/11: fundadora y regular.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>El Nivel 2</h2>
+<p>Es su asesoría de hoy, mejorada con lo que aprendieron: cuaderno a medida, devolución individual y la estrategia armada en vivo. Lo que le suman es lo que piden para el final: el acompañamiento del lanzamiento, que hoy ofrecen como segunda etapa. No se publica: se ofrece en privado a quien sale del grupal y a quien llega con el negocio armado.</p>
+</section>
+<section><div class="n">05</div><h2>A quién le hablan</h2>
+<div class="paso"><div class="k">La persona</div><div><b>Profesionales de lo integrativo</b><span>Trabajan con el cuerpo, el movimiento, las terapias o procesos creativos; viven de su práctica, saben muchísimo y no consiguen contarlo sonando a ellas. Así entran la profesora de movimiento, la terapeuta y la psicóloga que quiere sus encuentros.</span></div></div>
+<div class="paso"><div class="k">La promesa</div><div><b>En sus palabras</b><span>«En 12 semanas, tu voz, tu propuesta y tu lanzamiento publicado, sin entrar en un molde ni vivir para las redes.» Sale de los tres dolores que más se repiten en su encuesta: no sé de qué hablar, hago tantas cosas que nadie entiende qué ofrezco, y no quiero vivir para las redes.</span></div></div>
+<div class="paso"><div class="k">Las palabras</div><div><b>Para el contenido</b><span>«Terapias y miradas integrativas» como nombre del mundo, y los dolores con las frases literales de la encuesta como ganchos. Ya tienen la serie de 10 dolores: es el contenido de diciembre.</span></div></div>
+</section>
+<section><div class="n">06</div><h2>Sus dudas del 1/12</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>La duda</th><th>Lo que haría</th></tr></thead><tbody><tr><td>La interesada del péndulo</td><td>Nivel 2, en un intercambio por escrito: qué les enseña ella, qué asesoría le dan ustedes, cuántas sesiones y hasta cuándo. Sin eso, el intercambio se estira</td></tr><tr><td>La psicóloga de los encuentros</td><td>Nivel 1: quiere arrancar de a poco y es exactamente la persona de la formación. Que reserve su lugar en la preventa, con el bonus de arranque</td></tr><tr><td>La profesora de movimiento del evento</td><td>Nivel 1. Un último mensaje cuando abra la preventa, con la fecha de arranque</td></tr><tr><td>Su primera asesorada como caso</td><td>Invitada a una sesión en vivo del módulo 2, a contar su proceso. A cambio, la mención en el contenido y una sesión de seguimiento. Antes, el permiso por escrito para usar su testimonio</td></tr></tbody></table></div>
+</section>
+<section><div class="n">07</div><h2>Lo que sigue</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Cuándo</th></tr></thead><tbody><tr><td>Revisan este documento y lo cerramos en la llamada: módulos, nombre y precio</td><td>Esta semana</td></tr><tr><td>La página de una hoja de la formación</td><td>Después de la llamada</td></tr><tr><td>Preventa por conversación a la red cercana, con el bonus para las primeras tres</td><td>Diciembre</td></tr><tr><td>Contenido de la serie de dolores, y lo de las semanas del viaje de Vicky programado</td><td>Diciembre</td></tr><tr><td>La estrategia del lanzamiento con Franco: el encuentro abierto y la inscripción</td><td>Antes de fin de año</td></tr><tr><td>Arranca la primera cohorte</td><td>Febrero</td></tr></tbody></table></div>
+</section>
+<footer><span>Cáscara Founders</span><span>Las Lúas · Devolución de Facu · 10/12/2026</span></footer>
+</div></body></html>

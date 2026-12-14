@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · MECHA: el plan hasta el lanzamiento de febrero</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 9/12</div>
+<h1>MECHA: el plan hasta el lanzamiento de febrero</h1>
+<p class="bajada">Tiago, Samu: esto es lo que les debía desde el 30/11. Leí los seis documentos y la propuesta de Delta. Acá va lo que está muy bien, el equipo que necesitan para salir de la entrega, el alcance, la escalera, cómo pensar el contenido y el calendario por fases hasta el lanzamiento. Los números de precios y el tarifario de edición van aparte, en un documento privado que les mando por Slack.</p>
+<div class="lista"><div><div class="et">Diciembre</div><div class="tx">Equipo, precios y alcance en orden, y contenido para explorar y medir.</div></div><div><div class="et">Enero</div><div class="tx">Cuatro semanas de lanzamiento: dolores, soluciones, anuncio y calentamiento.</div></div><div><div class="et">Febrero</div><div class="tx">El evento de 3 clases del 8 al 10/2, la venta hasta el 17/2 y el arranque el 22/2.</div></div></div>
+<section><div class="n">01</div><h2>Lo que está muy bien</h2>
+<div class="paso"><div class="k">El servicio, escrito</div><div><b>Problema, cliente, tres partes y tres formas de trabajar</b><span>Se entiende en una lectura. «No vendemos un vídeo bonito» es una frase que vende: la usaría tal cual en el perfil y en la llamada.</span></div></div>
+<div class="paso"><div class="k">La guía paso a paso</div><div><b>Once pasos, con responsable y tiempos</b><span>Es el manual que va a usar el project manager. Con esto, sumar a alguien al equipo es una semana de adaptación y no un mes.</span></div></div>
+<div class="paso"><div class="k">El caso DeCita</div><div><b>Reservar antes de vender</b><span>La conclusión que sacaron es la más valiosa del documento: lo que vende el día 1 es la audiencia que se construyó antes. Es el centro de su propio lanzamiento. Pidan ya el permiso a David y Raquel para contarlo con números.</span></div></div>
+<div class="paso"><div class="k">La app</div><div><b>Portal, calendario, lienzos y métricas</b><span>Es un diferencial de venta. Muéstrenla en la llamada de cierre y en el contenido: un cliente ve en dos minutos que con ustedes no se pierde nada.</span></div></div>
+<div class="paso"><div class="k">El autodiagnóstico</div><div><b>«Entregamos más de lo vendido»</b><span>Lo vieron solos y lo escribieron. Las secciones 02 y 03 son para resolverlo.</span></div></div>
+</section>
+<section><div class="n">02</div><h2>El equipo: salir de la entrega</h2>
+<p>Hoy Tiago y Samu están en cada entrega, y así no pueden vender más. El equipo mínimo para el lanzamiento son dos piezas.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Rol</th><th>Qué hace</th><th>Cómo lo suman</th></tr></thead><tbody><tr><td>Project manager</td><td>Arma el plan de cada cliente en la app, cuida fechas y alcance, hace la primera revisión de las piezas y coordina a los editores. Es quien dice «esto no está incluido»</td><td>Freelance, medio tiempo, pagado por cuenta activa. Con la guía del documento 02 como manual. Empieza con Delta</td></tr><tr><td>Cantera de editores</td><td>De 4 a 5 freelance junior que editan por pieza, con el tarifario cerrado. Uno puede hacer 6 piezas al mes y otro 20: suman los dos</td><td>Prueba paga de una pieza de nivel 2 con el formulario de editores. Se asigna desde el calendario y se avisa por Slack</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Esta semana</div><div><b>Lo primero</b><span>Publicar la búsqueda de editores con el formulario y hacer la prueba paga a los primeros 5. En paralelo, escribir el rol del project manager en una hoja, como hicieron con el editor.</span></div></div>
+<div class="paso"><div class="k">Desde ahora</div><div><b>Lo que miden</b><span>Las horas reales de cada uno por cliente, cuatro semanas seguidas. Sin ese número no hay forma de saber cuánto les deja cada contrato.</span></div></div>
+<p>El armado del equipo es además contenido: dos socios que montan su estudio en público, con lo que sale bien y lo que no.</p>
+</section>
+<section><div class="n">03</div><h2>El alcance: lo que entra y lo que no</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Cómo queda</th></tr></thead><tbody><tr><td>En cada propuesta</td><td>Un bloque «lo que no incluye», tan visible como lo que incluye</td></tr><tr><td>Cuando aparece algo fuera</td><td>Se presupuesta aparte antes de hacerlo. La web de DeCita era un proyecto en sí mismo</td></tr><tr><td>Las revisiones</td><td>Dos rondas por pieza. La tercera se cobra</td></tr><tr><td>La producción dentro de un proyecto</td><td>Siempre por jornada, con su precio de producción. El vídeo de lanzamiento de DeCita quedó valuado muy por debajo de su propia jornada</td></tr><tr><td>El silencio del cliente</td><td>No aprueba, como ya escribieron. Y si pasa la fecha, la pieza se corre y lo dice el plan</td></tr><tr><td>Quién lo sostiene</td><td>El project manager, con el contrato en la mano. Ustedes quedan para la estrategia, la idea y la dirección</td></tr></tbody></table></div>
+</section>
+<section><div class="n">04</div><h2>La escalera</h2>
+<p>Vieron bien el problema: la entrada cuesta casi lo mismo que el proyecto completo. La solución es subir los escalones de arriba, porque el uno a uno con ustedes vale bastante más que un grupo de cuatro semanas. Los números van en el documento privado.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Escalón</th><th>Qué es</th><th>Cómo queda</th></tr></thead><tbody><tr><td>0 · Gratis</td><td>La comunidad de WhatsApp y el evento de 3 clases</td><td>Igual. Es la puerta del lanzamiento</td></tr><tr><td>1 · Preproducción</td><td>Grupal, 4 semanas: diagnóstico, cliente ideal, oferta, mensajes, estrategia y calendario de 30 días con brief por pieza</td><td>Máximo 5 por edición, como hablamos. Es lo que se vende en febrero</td></tr><tr><td>2 · Lo hacemos contigo</td><td>Uno a uno, 12 semanas, el cliente ejecuta</td><td>Sube. Tiene que valer bastante más que la entrada</td></tr><tr><td>3 · Lo hacemos por ti</td><td>Gestión mensual con setup, edición incluida</td><td>Sube para clientes nuevos e incluye la edición y el project manager</td></tr><tr><td>Producción</td><td>Jornada y media jornada</td><td>Se mantiene, con tope de piezas por jornada y dos rondas</td></tr></tbody></table></div>
+</section>
+<section><div class="n">05</div><h2>Cómo pensar el contenido</h2>
+<p>Lo que dijo Tiago el 30/11 es exacto: ustedes saben hacer la pieza, lo que falta es saber qué pieza da qué resultado. El orden es este.</p>
+<div class="paso"><div class="k">1</div><div><b>Los dos dolores</b><span>El del negocio: «tengo algo bueno para lanzar y no se entiende ni se vende». Y el personal, debajo: lo que le pasa al founder con eso. Frustración, plata puesta, miedo a quemar el lanzamiento.</span></div></div>
+<div class="paso"><div class="k">2</div><div><b>Los ángulos</b><span>Cada ángulo une los dos dolores con algo que les pasó a ustedes o a un cliente. Lo creativo es el formato, no el ángulo.</span></div></div>
+<div class="paso"><div class="k">3</div><div><b>El calendario</b><span>Hasta el 10/1, contenido para explorar y medir. Desde el 11/1, el lanzamiento: una curva que sube hasta el evento y desde ahí es venta.</span></div></div>
+<div class="paso"><div class="k">4</div><div><b>La métrica</b><span>Conversaciones abiertas por semana, y cuántas son de su cliente ideal. Las vistas son secundarias. Si de 30 conversaciones solo 2 son founders con algo para lanzar, el contenido está atrayendo a la gente equivocada.</span></div></div>
+<div class="paso"><div class="k">5</div><div><b>Calibrar</b><span>Cada viernes miran los números, se quedan con lo que abrió conversaciones y cambian el resto. Las objeciones que aparezcan se vuelven contenido la semana siguiente.</span></div></div>
+<div class="tw"><table class="tabla"><thead><tr><th>Pilar</th><th>De qué habla</th><th>Ejemplo de entrada</th></tr></thead><tbody><tr><td>El caso</td><td>DeCita contado como proceso: de dónde partían, qué decidimos y por qué</td><td>«Vendimos antes de publicar el vídeo de lanzamiento. Así lo hicimos.»</td></tr><tr><td>Cómo pensamos una campaña</td><td>El marketing detrás de lo creativo</td><td>«Un vídeo bonito no vende. Esto es lo que va antes.»</td></tr><tr><td>El estudio por dentro</td><td>El armado del equipo, la app, las decisiones</td><td>«Montamos un estudio entre dos y esto es lo que no te cuentan.»</td></tr><tr><td>Los dolores</td><td>El founder con algo bueno que nadie entiende</td><td>«Si tienes que explicar tu producto tres veces, el problema no es el producto.»</td></tr></tbody></table></div>
+<p>Ritmo: unas 10 piezas por semana entre las tres cuentas, como escribieron en la carta del editor, con historias todos los días. La cuenta de Tiago arranca de cero y eso está bien: el lanzamiento se le vende a gente nueva.</p>
+</section>
+<section><div class="n">06</div><h2>El calendario hasta el lanzamiento</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Cuándo</th><th>Fase</th><th>Qué pasa</th></tr></thead><tbody><tr><td>9 al 20/12</td><td>La casa en orden</td><td>Prueba paga de editores, rol del project manager, precios y alcance nuevos en las propuestas, oferta de entrada cerrada, banco de contenido grabado y permiso de DeCita</td></tr><tr><td>21/12 al 10/1</td><td>Explorar y medir</td><td>Contenido de los cuatro pilares en las tres cuentas, con la métrica de conversaciones cada viernes. Mostrar la Preproducción por privado a quien pregunte</td></tr><tr><td>11 al 17/1</td><td>Lanzamiento · semana 1</td><td>Los dolores: el founder con algo para lanzar que no se entiende ni se vende</td></tr><tr><td>18 al 24/1</td><td>Lanzamiento · semana 2</td><td>Las soluciones: cómo lo resolvieron ustedes y sus clientes. El caso DeCita entra fuerte acá</td></tr><tr><td>25 al 31/1</td><td>Lanzamiento · semana 3</td><td>Anuncio del evento de 3 clases, registros abiertos y comunidad de WhatsApp. El formulario de registro con preguntas, como hicieron con DeCita</td></tr><tr><td>1 al 7/2</td><td>Lanzamiento · semana 4</td><td>Calentamiento: recordatorios, contenido de objeciones y la VSL explicativa. Los registros reciben el material antes del evento</td></tr><tr><td>8 al 10/2</td><td>El evento</td><td>Tres clases en vivo. El día 3 presentan la Preproducción, con cupo de 5</td></tr><tr><td>10 al 17/2</td><td>La venta</td><td>Llamadas con los registrados que levantan la mano, seguimiento por WhatsApp y cierre el miércoles 17/2</td></tr><tr><td>22/2</td><td>Arranque</td><td>Primera semana de la Preproducción</td></tr></tbody></table></div>
+<div class="tw"><table class="tabla"><thead><tr><th>Objetivo del lanzamiento</th><th>Número</th></tr></thead><tbody><tr><td>Registros al evento</td><td>150</td></tr><tr><td>Asistentes al menos a una clase</td><td>60</td></tr><tr><td>Llamadas de venta</td><td>15</td></tr><tr><td>Lugares vendidos</td><td>5</td></tr></tbody></table></div>
+<p>Si alguno de estos números no aparece a tiempo, se ve en el viernes de esa semana y se corrige con contenido, no al final.</p>
+</section>
+<section><div class="n">07</div><h2>Lo que sigue</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Cuándo</th><th>Quién</th></tr></thead><tbody><tr><td>Repasar este plan y los precios en la llamada</td><td>Hoy</td><td>Juntos</td></tr><tr><td>Prueba paga a los primeros editores y rol del project manager escrito</td><td>Hasta el 20/12</td><td>Samu</td></tr><tr><td>Propuestas con precios, alcance y «lo que no incluye»</td><td>Hasta el 20/12</td><td>Samu</td></tr><tr><td>Oferta de entrada cerrada y permiso de DeCita</td><td>Hasta el 20/12</td><td>Tiago y Samu</td></tr><tr><td>Banco de contenido de los cuatro pilares</td><td>Hasta el 20/12</td><td>Tiago</td></tr><tr><td>Revisión de métricas y calendario de enero</td><td>Semana del 4/1</td><td>Juntos</td></tr><tr><td>Revisión antes del anuncio del evento</td><td>Semana del 18/1</td><td>Juntos</td></tr></tbody></table></div>
+</section>
+<footer><span>Cáscara Founders</span><span>MECHA · Devolución de Facu · 9/12/2026</span></footer>
+</div></body></html>

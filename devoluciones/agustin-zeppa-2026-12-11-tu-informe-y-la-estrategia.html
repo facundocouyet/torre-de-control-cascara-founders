@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Devolución · Tu informe, leído, y la estrategia de Facturitas</title><style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style></head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 11/12</div>
+<h1>Tu informe, leído, y la estrategia de Facturitas</h1>
+<p class="bajada">Agus: leí el informe completo y está buenísimo. Es de los documentos más claros que nos mandó un founder: con eso se decide. Acá va lo que leo en tus números, qué trabajo le toca al contenido en cada lugar donde se te va la gente, la primera campaña de enero y tu historia, que ya está arriba.</p>
+<div class="lista"><div><div class="et">El problema</div><div class="tx">La pauta trae clics cada vez más baratos; lo que frena es la confianza y la clave fiscal.</div></div><div><div class="et">El trabajo del contenido</div><div class="tx">Dar confianza antes del CUIT, filtrar o derivar al que no factura y acompañar en la clave.</div></div><div><div class="et">Enero</div><div class="tx">Una campaña de cuatro semanas sobre confianza, por rubro, con tu cara como CEO.</div></div></div>
+<section><div class="n">01</div><h2>Lo que leo en tus números</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Lo que muestra el informe</th><th>Lo que significa</th></tr></thead><tbody><tr><td>Casi 9 de cada 10 que pagan son monotributistas, y la mayoría da un servicio: psicólogas, kinesiólogos, abogados, peluqueras</td><td>Tu cliente es una persona, no una empresa. Le habla mejor una persona que un producto</td></tr><tr><td>El responsable inscripto es 1 de cada 10 usuarios y deja 1 de cada 5 pesos</td><td>Es un segmento que vale el doble y merece su propio mensaje</td></tr><tr><td>El contador es menos del 4% de los usuarios y deja más del 10% del revenue</td><td>Es un canal: cada contador trae a sus clientes</td></tr><tr><td>El CTR subió y el clic se abarató, pero las cuentas creadas cada 100 clics bajaron</td><td>Los anuncios funcionan; la fuga está después del clic</td></tr><tr><td>La frecuencia y el CPM vienen subiendo</td><td>Le mostrás muchas veces lo mismo a la misma gente: faltan creativos nuevos, sin apagar los que ganan</td></tr><tr><td>Google se lleva una parte chica del gasto y trae casi la mitad de los registros terminados con pauta; TikTok, al revés</td><td>Mover presupuesto hacia Google y dejar TikTok para lo orgánico</td></tr></tbody></table></div>
+</section>
+<section><div class="n">02</div><h2>Las tres fugas y el trabajo del contenido en cada una</h2>
+<p>Tu informe ya las nombra. Lo que agrego es qué pieza resuelve cada una, porque las tres se arreglan con confianza y con información antes de que la persona llegue al paso.</p>
+<div class="paso"><div class="k">1</div><div><b>Antes del CUIT: exploración o desconfianza</b><span>De cada dos que mandan el hola por WhatsApp, uno deja su contacto y muy pocos llegan a poner el CUIT. Está mirando y no sabe quién está del otro lado. Lo que la destraba es ver personas: vos y tus socios, clientes reales por rubro y el número de usuarios que ya facturan con ustedes. Esa prueba tiene que estar en el anuncio y en el primer mensaje del bot.</span></div></div>
+<div class="paso"><div class="k">2</div><div><b>El CUIT que no factura: el lead que todavía no es cliente</b><span>Más de la mitad de los que ponen un CUIT no pueden facturar todavía: no tienen el monotributo dado de alta. Ya tienen el flujo de alta armado en WhatsApp, así que ese lead tiene destino. Dos audiencias con dos mensajes: «si ya sos monotributista, facturá desde WhatsApp» y «si todavía no lo sos, te damos de alta». El primero va a la pauta de registro; el segundo, a una campaña propia de alta.</span></div></div>
+<div class="paso"><div class="k">3</div><div><b>La clave fiscal: la fricción del buen lead</b><span>De cada 100 con un CUIT válido terminan 35, y el 59% se traba en la clave. El que la pasa, termina casi siempre. Es la pieza más importante del año: un video tuyo, corto, explicando por qué la piden, qué hacen con ella y qué no pueden hacer. Va dentro del flujo, justo antes del paso de la clave, y como anuncio para quien empezó el registro y no lo terminó.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>Tu marca personal como CEO</h2>
+<p>Lo que hablamos el 1/12 ya tiene su primera pieza: la charla de tu historia está en YouTube, con capítulos. Muy bien. Ahora es la base de la confianza que necesita el embudo.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Dónde</th><th>Qué hace</th><th>Cómo</th></tr></thead><tbody><tr><td>YouTube</td><td>Nutre: tu historia, cómo funciona Facturitas por dentro y cómo cuidan los datos</td><td>Una charla larga por mes; la de la clave fiscal es la próxima</td></tr><tr><td>Instagram y TikTok</td><td>Traen gente nueva</td><td>Cortes de tus charlas, casos de clientes por rubro y microficciones de dolores reales, como el bloqueo de la cuenta de Mercado Pago</td></tr><tr><td>LinkedIn o X</td><td>Autoridad de founder frente a contadores e inversores</td><td>Lo que aprenden construyendo, con números</td></tr><tr><td>Dentro del producto</td><td>Confianza en el momento justo</td><td>El video de la clave fiscal y una línea de «quiénes somos» en el bot</td></tr></tbody></table></div>
+<div class="paso"><div class="k">La edición</div><div><b>Que no la hagas vos</b><span>Para que te dediques al growth, la edición va a un editor. Te pasamos el formulario de búsqueda y el tarifario por pieza que usamos en Cáscara, y perfiles de nuestra comunidad para una prueba paga.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>La primera campaña: enero, «facturá sin miedo»</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Semana</th><th>El tema</th><th>Las piezas</th></tr></thead><tbody><tr><td>1</td><td>Quiénes somos</td><td>Cortes de tu historia, los tres founders y el número de usuarios que ya facturan</td></tr><tr><td>2</td><td>Gente como vos</td><td>Un caso por rubro: salud, servicios personales y venta por internet, con su forma de facturar antes y después</td></tr><tr><td>3</td><td>La clave fiscal, explicada</td><td>El video de la seguridad, preguntas reales respondidas y el paso a paso</td></tr><tr><td>4</td><td>Empezá hoy</td><td>Facturá tu primera factura en minutos, con las dos audiencias: ya monotributista y alta de monotributo</td></tr></tbody></table></div>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué medimos</th><th>Hoy</th><th>Objetivo de enero</th></tr></thead><tbody><tr><td>De cada 100 con CUIT válido, cuántos pasan la clave</td><td>41</td><td>55</td></tr><tr><td>Costo por Registro Dash</td><td>Por encima del objetivo</td><td>Volver al objetivo</td></tr><tr><td>Parte del presupuesto en Google</td><td>Una quinta parte</td><td>Lo que pida el rendimiento</td></tr><tr><td>Leads sin CUIT que factura derivados al alta</td><td>Se pierden</td><td>Medido como campaña propia</td></tr></tbody></table></div>
+<div class="paso"><div class="k">Los contadores</div><div><b>Un canal aparte</b><span>Un programa simple para contadores: beneficios por cliente que traen y contenido pensado para ellos. Lo vemos después de enero, con Franco.</span></div></div>
+</section>
+<section><div class="n">05</div><h2>Lo que sigue</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Cuándo</th></tr></thead><tbody><tr><td>Tu carta de la historia queda aprobada. Pasá los cortes de la charla a Instagram</td><td>Esta semana</td></tr><tr><td>El video de la clave fiscal: guion y grabación</td><td>Antes de fin de año</td></tr><tr><td>Las dos audiencias en Meta y el ajuste del presupuesto hacia Google</td><td>Antes de enero</td></tr><tr><td>El editor, con el formulario y la prueba paga</td><td>Diciembre</td></tr><tr><td>Nuestra llamada para cerrar el calendario de la campaña de enero</td><td>La semana que viene</td></tr></tbody></table></div>
+</section>
+<footer><span>Cáscara Founders</span><span>Agustín Zeppa · Devolución de Facu · 11/12/2026</span></footer>
+</div></body></html>
