@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Devolución · Tu historia y tu escalera, leídas</title>
+<style>
+  :root{--tinta:#171717;--papel:#ECEAE4;--papel2:#FBFAF8;--gris:#6A6A66;--gris2:#8E8B85;--tiza:#DBD7D2;--rojo:#FE1414}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Helvetica Now Display","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+  .hoja{max-width:860px;margin:0 auto;padding:60px 26px 120px}
+  .caja{display:inline-flex;border:1px solid var(--gris2);padding:6px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  h1{font-size:clamp(38px,6.4vw,62px);font-weight:800;letter-spacing:-.035em;line-height:1.02;margin:26px 0 0;max-width:17ch}
+  .bajada{font-size:19px;line-height:1.55;margin:20px 0 0;max-width:64ch}
+  .lista{margin-top:36px;border-top:1px solid var(--tinta);padding-top:19px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px 34px}
+  .lista .et,.et{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2)}
+  .lista .tx{font-size:14.5px;line-height:1.5;margin-top:6px}
+  section{margin-top:58px;border-top:1px solid var(--tiza);padding-top:26px}
+  .n{font-size:10px;letter-spacing:.2em;color:var(--gris2)}
+  h2{font-size:clamp(25px,3.4vw,31px);font-weight:800;letter-spacing:-.028em;line-height:1.16;margin:9px 0 0;max-width:26ch}
+  h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:34px 0 0}
+  p{font-size:17px;line-height:1.6;margin:15px 0 0;max-width:66ch}
+  b{font-weight:700}
+  .paso{display:grid;grid-template-columns:118px minmax(0,1fr);gap:18px;padding:17px 0;border-bottom:1px solid var(--tiza);align-items:baseline}
+  .paso:first-of-type{border-top:1px solid var(--tiza)}
+  .paso .k{font-size:17px;line-height:1.2;font-weight:800;letter-spacing:-.02em;color:var(--gris2)}
+  .paso>div>b{display:block;font-size:17.5px;letter-spacing:-.015em;margin-bottom:5px}
+  .paso span{font-size:15.5px;line-height:1.55;color:var(--gris)}
+  .paso.cta{background:var(--papel2);margin:0 -14px;padding:17px 14px}
+  .paso.cta .k{color:var(--rojo)}
+  .ojo{border:1px solid var(--tinta);padding:20px 22px;margin-top:28px}
+  .ojo p{margin-top:10px;font-size:16.5px}
+  .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px;margin-top:26px}
+  .dos>div{border-top:2px solid var(--tinta);padding-top:13px;min-width:0}
+  .dos b{display:block;font-size:16.5px;letter-spacing:-.015em;margin-bottom:7px}
+  .dos p{font-size:15.5px;margin:0;color:var(--gris)}
+  .copy{background:var(--papel2);border-left:3px solid var(--tinta);padding:14px 18px;margin-top:14px;font-size:15.5px;line-height:1.55;white-space:pre-wrap}
+  .copy .et{display:block;margin-bottom:6px}
+  .tabla{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+  .tw{overflow-x:auto}
+  .tabla th{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris2);font-weight:400;text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--tinta)}
+  .tabla td{padding:13px 12px 13px 0;border-bottom:1px solid var(--tiza);vertical-align:top;line-height:1.5}
+  .tabla td span{color:var(--gris)}
+  .ad{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;margin-top:30px;padding-top:22px;border-top:1px solid var(--tiza);align-items:start}
+  .ad img{width:100%;height:auto;display:block;border:1px solid var(--tiza)}
+  .ad h4{font-size:17px;margin:0;letter-spacing:-.015em}
+  .ad p{font-size:15.5px;margin-top:8px}
+  code{font-family:ui-monospace,Menlo,monospace;font-size:13px;background:var(--papel2);padding:2px 5px;word-break:break-all}
+  footer{margin-top:66px;border-top:1px solid var(--tinta);padding-top:17px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris2)}
+  @media(max-width:600px){.paso{grid-template-columns:1fr;gap:4px}.ad{grid-template-columns:1fr}.ad img{max-width:260px}}
+  @media print{body{background:#fff}.hoja{padding:0}section{break-inside:avoid}}
+</style>
+</head>
+<body><div class="hoja">
+<div class="caja">Cáscara Founders · Devolución · 14/12</div>
+<h1>Tu historia y tu escalera, leídas</h1>
+<p class="bajada">Iván: leí todo lo que mandaste. La carta completa, tu historia, la escalera de valor y los insights de tus llamadas. Es de las cartas más trabajadas que recibimos, y trae justo lo que faltaba en la Clarity: la persona detrás del experto. Acá va lo que está muy bien, lo que ajustamos antes de grabar, la escalera y las preguntas abiertas para tu sesión con Franco.</p>
+<div class="lista"><div><div class="et">Tu historia</div><div class="tx">Lista para grabar, con cinco tramos y un aprendizaje por negocio.</div></div><div><div class="et">Tu marca</div><div class="tx">El paso de Sabio a Héroe, tres temas y un mundo visual para tus editores.</div></div><div><div class="et">Tu escalera</div><div class="tx">El nivel 2 está muy bien. El nivel 1 lo achicamos con Franco.</div></div></div>
+<section><div class="n">01</div><h2>Lo que mandaste</h2>
+<p>La carta la completaste en archivos, por eso en la app figura casi vacía: queda así y vale igual. Algunas secciones que respondiste, como la paleta, la luz, el ritmo visual y las texturas, eran de la versión anterior de la carta. Las usamos igual, porque sirven directo para el brief de tus editores.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Dónde lo usamos</th></tr></thead><tbody><tr><td>Tu historia y tu arco narrativo</td><td>La charla que grabás para YouTube</td></tr><tr><td>Lo que sabés, te importa y estás construyendo; tus valores; tus creencias falsas</td><td>Tu línea editorial y tus primeros guiones</td></tr><tr><td>Arquetipo, diferencial y posición</td><td>Cómo te presentás y desde dónde hablás</td></tr><tr><td>Luz, ritmo, texturas, paleta y tus tres mundos</td><td>El brief visual para tu equipo de edición</td></tr><tr><td>Escalera de valor e insights de llamadas</td><td>Tu sesión con Franco para el nivel 1</td></tr></tbody></table></div>
+</section>
+<section><div class="n">02</div><h2>Tu historia: lista para grabar</h2>
+<p>Tiene un arco muy claro y cada tramo tiene un hecho que lo prueba. Así la ordenaría para la charla:</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Tramo</th><th>Lo que cuenta</th><th>El hecho</th></tr></thead><tbody><tr><td>1 · El chico que no encajaba</td><td>La sensación de ser diferente y no saber qué hacer con tu vida</td><td>A los 15, «Pasión por emprender» de Andy Freire: por primera vez algo te definía</td></tr><tr><td>2 · Querer comerte el mundo</td><td>Las ganas, la disciplina y los primeros negocios</td><td>Performers, Henko y la academia de Axie, con lo que te dejó cada uno</td></tr><tr><td>3 · Arriesgarlo todo</td><td>Apostar por vos y bancarte la incomodidad</td><td>A los 21, todos tus ahorros en una mentoría, y terminar durmiendo en lo de tu hermana</td></tr><tr><td>4 · El éxito y la caída</td><td>Confundir el resultado con tu valor</td><td>Tu mejor mes con NinjaLabs, la separación de tus socios y la cuenta de Instagram cerrada en 2024</td></tr><tr><td>5 · Reconstruirte</td><td>Volver a confiar y construir algo propio</td><td>Atlion, con 30 clientes activos, y la reconstrucción de tu marca, que es este proceso</td></tr></tbody></table></div>
+<div class="paso"><div class="k">El cierre</div><div><b>La lección</b><span>Ser, hacer, tener, y que todavía la estás aplicando. Es honesto y es lo que hace que te crean.</span></div></div>
+<div class="paso"><div class="k">Antes de grabar</div><div><b>Un dato a unificar</b><span>Lo que perdiste con Axie figura como 20.000 en tu historia y como más de 25.000 en el arco. Dejá uno solo.</span></div></div>
+<div class="paso"><div class="k">Lo personal</div><div><b>Lo elegís vos</b><span>Tu historia completa tiene partes muy íntimas. Lo que se cuenta en cámara lo decidís vos: lo charlamos en nuestra llamada.</span></div></div>
+</section>
+<section><div class="n">03</div><h2>Tu marca: de Sabio a Héroe</h2>
+<p>Lo dijiste mejor que nadie: pasar de enseñar cómo se hacen las cosas a mostrar cómo las hacés vos. Es el norte que cerramos en la Clarity. Tu línea editorial ya lo ordena en tres temas:</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Tema</th><th>Qué muestra</th><th>Para qué</th></tr></thead><tbody><tr><td>Negocios digitales y oportunidades</td><td>Lo que sabés: captación, ofertas, IA, creencias falsas de la industria, casos de alumnos</td><td>Atraer y vender tu mentoría</td></tr><tr><td>Construyendo una empresa real</td><td>Atlion en tiempo real: el equipo, los clientes, las fábricas, las decisiones difíciles</td><td>Demostrar que hacés lo que enseñás</td></tr><tr><td>La persona detrás del empresario</td><td>El campo, el piano, tu casa, la ambición y lo que todavía estás resolviendo</td><td>Que se identifiquen con vos</td></tr></tbody></table></div>
+<h3>El brief visual para tus editores</h3>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Cómo</th></tr></thead><tbody><tr><td>Referencia</td><td>El ritmo documental de Daniel Dalen: vorágine en Atlion, pausas contemplativas en casa</td></tr><tr><td>Tus tres mundos</td><td>El campo (raíces), el piano y tu departamento (mundo interior) y Atlion (lo empresarial)</td></tr><tr><td>La luz</td><td>Cálida en casa, fría y definida en la oficina</td></tr><tr><td>Texturas</td><td>Grano cinematográfico, papel, metal y vidrio. Nada holográfico ni de gurú</td></tr><tr><td>Formas</td><td>Rectas y geometrías limpias, en contraste con la espontaneidad de la gente</td></tr><tr><td>Símbolos recurrentes</td><td>Horizonte, piano, cuaderno, río, camino y tu escritorio</td></tr></tbody></table></div>
+<div class="paso"><div class="k">La paleta</div><div><b>Dos paletas</b><span>Los azules son de Atlion. Tu marca personal pide los tonos cálidos que vos mismo propusiste: arena, chocolate y carbón. Revisá los códigos: Dark Chocolate y Warm Sand quedaron con el mismo.</span></div></div>
+<div class="paso"><div class="k">La emoción</div><div><b>Te falta una palabra</b><span>La pregunta de la emoción principal quedó sin responder. Con tus tres mundos, elegí una.</span></div></div>
+</section>
+<section><div class="n">04</div><h2>Tu posición</h2>
+<p>Tu frase es muy buena: «Facturar 10.000 dólares al mes no tiene ningún mérito si tus clientes se van y tu negocio depende completamente de vos». Le habla al dueño de agencia, que es tu nivel 2.</p>
+<p>Como tu marca personal vende el nivel 1, te falta la frase para el freelancer. El enemigo ya lo tenés, y es muy bueno: el «Sobrinity Manager», el que improvisa y se queda con clientes que deberían estar con profesionales. La frase sale de ahí, y la cerramos con Franco.</p>
+</section>
+<section><div class="n">05</div><h2>Tu escalera</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Nivel</th><th>Lo que armaste</th><th>Cómo lo vemos</th></tr></thead><tbody><tr><td>1 · De habilidad a agencia</td><td>3 meses, siete capacidades, 24 entregables, clientes de +USD 1.000 por mes rumbo a los 10.000</td><td>Lo achicamos. Detalle abajo</td></tr><tr><td>2 · De agencia a empresa</td><td>Consultoría 1:1 de 4 a 6 meses, auditoría de agencia en la primera semana, cinco sistemas</td><td>Muy bien armado. Atlion es tu mejor prueba</td></tr><tr><td>3 · Por invitación</td><td>Construir, invertir o crecer juntos</td><td>Coherente con lo que querés para Atlion</td></tr></tbody></table></div>
+<p>En la Clarity quedamos en que el nivel 1 es un programa grupal de comunidad, con una venta más emocional y un precio de entrada que valide rápido y deje los primeros casos. Lo que armaste es casi un nivel 2 en grupo. Y tus propias llamadas lo marcan: la objeción que más se repite es no poder pagar de una vez, y la segunda es el tiempo.</p>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Cómo lo vemos</th></tr></thead><tbody><tr><td>Una sola transformación</td><td>Conseguir tu primer cliente de +USD 1.000 por mes. Los 10.000 quedan como destino del camino, en el nivel 2</td></tr><tr><td>Menos entregables</td><td>Los que llevan al primer cliente: oferta, precio, prospección, guion de venta y propuesta. El resto pasa al nivel 2</td></tr><tr><td>El formato</td><td>Comunidad, grupales y casos de Atlion. La gente que crece ahí te compra el nivel 2</td></tr><tr><td>El precio</td><td>De entrada, para validar, con opción de pago en partes. Sube con cada camada</td></tr><tr><td>El nombre</td><td>Uno con brillo propio, que diga en quién se convierte la persona</td></tr></tbody></table></div>
+</section>
+<section><div class="n">06</div><h2>Las preguntas abiertas</h2>
+<p>Para tu sesión con Franco, y algunas para nuestra llamada. Traelas pensadas.</p>
+<div class="paso"><div class="k">1</div><div><b>La transformación del nivel 1</b><span>¿Es conseguir el primer cliente de +USD 1.000 por mes, o es «de habilidad a agencia»? Una sola.</span></div></div>
+<div class="paso"><div class="k">2</div><div><b>Qué queda adentro</b><span>¿Qué entregables quedan en el nivel 1 y cuáles pasan al nivel 2?</span></div></div>
+<div class="paso"><div class="k">3</div><div><b>El formato</b><span>¿Cuántas personas por camada, cada cuánto se juntan y qué pasa después de los 3 meses?</span></div></div>
+<div class="paso"><div class="k">4</div><div><b>El precio</b><span>¿Cuál es el precio de validación, y cómo respondés a «no puedo pagarlo de una vez»?</span></div></div>
+<div class="paso"><div class="k">5</div><div><b>El nombre</b><span>¿SystemsPro, «Operador a Dueño» u otro? ¿En quién se convierte la persona?</span></div></div>
+<div class="paso"><div class="k">6</div><div><b>La frase del nivel 1</b><span>¿Cuál es tu posición, en una frase, para el freelancer que se enfrenta al Sobrinity Manager?</span></div></div>
+<div class="paso"><div class="k">7</div><div><b>Tu cuenta</b><span>¿Reconstruís la actual o abrís una nueva? Mandá las estadísticas de los últimos 90 días.</span></div></div>
+<div class="paso"><div class="k">8</div><div><b>Atlion en tu contenido</b><span>¿Aparece con nombre en el contenido del nivel 1, o solo como prueba de lo que enseñás?</span></div></div>
+<div class="paso"><div class="k">9</div><div><b>Lo personal</b><span>¿Qué parte de tu historia contás en cámara y cuál queda para vos? Lo charlamos en nuestra llamada.</span></div></div>
+</section>
+<section><div class="n">07</div><h2>Lo que sigue</h2>
+<div class="tw"><table class="tabla"><thead><tr><th>Qué</th><th>Quién</th><th>Cuándo</th></tr></thead><tbody><tr><td>Unificar el dato de Axie, la emoción principal y los códigos de color</td><td>Vos</td><td>Antes de grabar</td></tr><tr><td>Grabar la charla de tu historia, en cinco tramos</td><td>Vos</td><td>Esta semana</td></tr><tr><td>Pasarle a tu equipo de edición el brief visual de la sección 03</td><td>Vos</td><td>Esta semana</td></tr><tr><td>Sesión de escalera y nivel 1, con las preguntas 1 a 8</td><td>Vos y Franco</td><td>La agendás desde la app</td></tr><tr><td>Nuestra llamada: tu historia en cámara y lo que sigue</td><td>Vos y Facu</td><td>Después de grabar</td></tr></tbody></table></div>
+</section>
+<footer><span>Cáscara Founders</span><span>Iván Scavuzzo · Devolución de Facu · 14/12/2026</span></footer>
+</div></body></html>
