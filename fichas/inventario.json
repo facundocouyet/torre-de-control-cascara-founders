@@ -1011,6 +1011,7 @@
           "estado_galeria": "aprobada",
           "tipo": "carta",
           "sops": [
+            "historias-del-dia-a-dia",
             "arquitectura-comunidad"
           ],
           "reorganizacion": "Facu, 21/10: reorganización de las cartas (doc 40 del Project)."

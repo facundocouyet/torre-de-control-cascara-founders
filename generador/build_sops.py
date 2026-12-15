@@ -398,4 +398,10 @@ if __name__ == "__main__":
         open(os.path.join(dest, sid + '.html'), 'w', encoding='utf-8').write(render_sop(s, cartas))
         cuenta[s["fuente"]] = cuenta.get(s["fuente"], 0) + 1
     open(os.path.join(dest, 'index.html'), 'w', encoding='utf-8').write(render_indice(sops, inv, cartas))
+    # las imágenes de los SOPs viven versionadas en fichas/sops/img y se copian al lado de los HTML
+    # (cartas/ no se commitea: lo arma GitHub Actions)
+    img = os.path.join(RAIZ, 'fichas', 'sops', 'img')
+    if os.path.isdir(img):
+        import shutil
+        shutil.copytree(img, os.path.join(dest, 'img'), dirs_exist_ok=True)
     print("sops:", len(sops), "·", " · ".join("%s %d" % kv for kv in sorted(cuenta.items())))
