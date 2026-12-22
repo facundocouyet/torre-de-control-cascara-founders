@@ -1,0 +1,164 @@
+{
+  "modulo": "auditoria-de-clientes",
+  "slug": "belen-curotto",
+  "founder": "Belén Curotto y Rogelio (Plantae)",
+  "por_que_propia": "Escrita para Plantae después de la 1:1 con Facu del 16/12 (Fathom 213713916): Facu quedó en cargarles en la app las preguntas para la auditoría de clientes actuales y pasados y para bajar su filosofía y su historia, en el formato que les quede cómodo. Decisiones: frenar cuentas nuevas y cambios en la web hasta tener esto ordenado; primer mes por etapas; yerba en abril.",
+  "titulo": "Sus clientes y su historia",
+  "bajada": "Lo que les pedí en la llamada: quién les compra y por qué, los casos que los marcaron, y la filosofía y la historia de ustedes dos. Con esto armamos el cliente ideal, la narrativa y los canales hacia el lanzamiento de la yerba.",
+  "cuando": "Antes de la próxima sesión con Facu.",
+  "lista_cuando": "Está la parte de clientes y la de ustedes, completas acá o en el documento que nos mandaron por Slack.",
+  "pasos": [
+    "Completen quién les compra hoy en cada línea, por qué y cómo los conocieron.",
+    "Anoten los casos que más los marcaron, quién dejó de comprar y por qué.",
+    "Cuenten por qué usan sus propios productos y de dónde sale lo que piensan.",
+    "Sumen las marcas y personas que les gustan, y el encuentro que armarían con su estilo de vida.",
+    "Si eligen audios o una charla grabada, peguen el link al final. Si ya lo tenían armado, mándenlo en un documento por Slack."
+  ],
+  "bajada_envio": {
+    "founder": "Belén y Roge",
+    "porque": "En la llamada quedó claro que tienen muchos temas salpicados y que eso los frena a la hora de comunicar. Antes de decidir cuentas, web o contenido, necesitamos saber quién les compra hoy y por qué, y bajar a tierra la filosofía de ustedes dos, que es lo que une a todas las líneas de Plantae.",
+    "objetivo": "Esta carta completa, con sus clientes y con su historia. Con eso Facu y Franco arman la lectura del cliente ideal de cada línea, la narrativa y los canales para el lanzamiento de la yerba en abril.",
+    "mindset": "Si ya armaron esto por su lado, mándennos ese documento por Slack y listo, avanzamos con eso. Esta carta les queda de referencia para ver qué les preguntamos. Si no, háganlo como les quede cómodo: escrito acá, en audios o en una charla grabada entre los dos."
+  },
+  "secciones": [
+    {
+      "nuestro": true,
+      "titulo": "Lo que les pedí en la llamada",
+      "texto": [
+        "«Les voy a dejar en la aplicación cargado todo lo que es para hacer una auditoría de los clientes que les compraron, que me puedan juntar testimonios y casos de éxito.»",
+        "«Quiero entender cuál es ese estilo de vida que ustedes piensan, qué piensan, de dónde lo sacaron.»",
+        "«Lo que quiero es que no tengan fricción para conseguirme esa información.»"
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "Lo que quedó de la llamada",
+      "texto": [
+        "No abrimos cuentas nuevas ni tocamos la web hasta tener esta información ordenada.",
+        "El primer mes va por etapas: primero sus clientes y la filosofía de ustedes, después la estrategia de marketing, los canales y el contenido.",
+        "Se decide con información: quién les compra hoy, por qué vuelve y por qué se va.",
+        "La yerba sale en abril, y el plan de contenido se arma hacia esa fecha."
+      ]
+    },
+    {
+      "nuestro": true,
+      "titulo": "Cómo completarla",
+      "texto": [
+        "Si ya lo armaron por su lado, mándennos ese documento por Slack y listo: avanzamos con eso. Esta carta les queda de referencia para ver qué les preguntamos y sumar lo que falte.",
+        "Si arrancan de cero, tiene dos partes: sus clientes y ustedes. Pueden escribir acá, mandarle audios a una IA para que les ordene las ideas y pegar el resultado, o grabar una charla entre los dos y pegar el link al final.",
+        "Si de algo no tienen el dato, déjenlo en blanco. Los nombres de los clientes no hacen falta."
+      ]
+    },
+    {
+      "titulo": "Parte 1 · Quiénes les compran hoy",
+      "consigna": "Una fila por cliente o por tipo de cliente que reconozcan, de cada línea: tintes, facial y lo que sume la yerba cuando arranque. Piensen en personas reales: quién es, qué compra, por qué los eligió y cómo llegó.",
+      "campo": "tabla",
+      "columnas": [
+        "Línea",
+        "Quién es (edad, dónde vive, a qué se dedica)",
+        "Qué compra y cada cuánto",
+        "Por qué los eligió",
+        "Cómo los conoció"
+      ],
+      "filas": 8
+    },
+    {
+      "titulo": "Los casos que más los marcaron",
+      "consigna": "Los clientes a los que les cambiaron algo: alergias, tratamientos, embarazos, gente cansada de teñirse con químicos. Cuenten qué problema traían, cómo se sentían si no lo resolvían y qué cambió con Plantae. Si hay testimonio escrito o en video, anoten dónde está.",
+      "campo": "tabla",
+      "columnas": [
+        "Caso",
+        "Qué problema traía",
+        "Cómo se sentía sin resolverlo",
+        "Qué cambió con Plantae",
+        "¿Hay testimonio? ¿Dónde?"
+      ],
+      "filas": 6
+    },
+    {
+      "titulo": "Quién vuelve, quién cruza y quién se va",
+      "campo": "lineas",
+      "lineas": [
+        "Quién vuelve a comprar y cada cuánto",
+        "Quién compra pelo y piel juntos, y por qué el resto no cruza",
+        "Quién dejó de comprar y por qué (lo que sepan)",
+        "Lo que más les preguntan o les reclaman",
+        "Números que tengan a mano: ventas por línea, recompra, ticket"
+      ],
+      "consigna": "Lo que vean en sus ventas y en los mensajes, aunque sea aproximado."
+    },
+    {
+      "titulo": "La yerba",
+      "consigna": "Qué tiene esta yerba que no tiene el resto, para quién la piensan y qué pasó en los dos años de búsqueda: los viajes, los productores, la gente que conocieron.",
+      "campo": "texto",
+      "alto": 5,
+      "placeholder": "..."
+    },
+    {
+      "titulo": "Parte 2 · Por qué usan sus propios productos",
+      "consigna": "Ustedes son el primer cliente de Plantae. Cuenten por qué usan cada producto y, si hay alguno que no usan, por qué no.",
+      "campo": "texto",
+      "alto": 4,
+      "placeholder": "..."
+    },
+    {
+      "titulo": "Su filosofía",
+      "campo": "lineas",
+      "lineas": [
+        "Cómo viven: lo que eligen y lo que evitan",
+        "Los viajes: cómo se conocieron y qué les dejó moverse",
+        "El arte y la joyería: qué lugar ocupan en lo que hacen",
+        "De dónde sale lo que piensan: libros, personas, lugares",
+        "Lo que les aburre del discurso de la cosmética natural, y qué quieren decir en su lugar"
+      ],
+      "consigna": "Lo que hoy está en charlas y creencias de ustedes dos, bajado a palabras. De acá salen los temas del contenido."
+    },
+    {
+      "titulo": "Marcas y personas que les gustan",
+      "consigna": "Las marcas, perfiles o personas que miran y por qué. Puede ser de cualquier rubro, como Patagonia, que nombraron en la llamada. Es la sección de «Referentes y consumos» que quedó pendiente en el cuestionario.",
+      "campo": "tabla",
+      "columnas": [
+        "Marca o persona",
+        "Qué hace",
+        "Por qué les gusta"
+      ],
+      "filas": 6
+    },
+    {
+      "titulo": "El encuentro que armarían",
+      "consigna": "Imaginen que organizan un encuentro para que la gente viva por un rato su estilo de vida. ¿Qué pasa ahí adentro? ¿De qué hablan, a quién invitan, qué se toma, qué se hace?",
+      "campo": "texto",
+      "alto": 4,
+      "placeholder": "..."
+    },
+    {
+      "titulo": "Link a los audios o a la charla",
+      "consigna": "Si eligieron grabar en vez de escribir, peguen acá el link a los audios o a la charla entre los dos.",
+      "campo": "texto",
+      "alto": 2,
+      "placeholder": "https://..."
+    },
+    {
+      "nuestro": true,
+      "titulo": "Qué hacemos con esto",
+      "texto": [
+        "Facu y Franco lo leen y arman el cliente ideal de cada línea, la narrativa de Plantae y qué canales conviene usar.",
+        "De ahí sale el plan de contenido hacia el lanzamiento de la yerba en abril, y lo revisamos juntos en la próxima sesión."
+      ]
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Completar la parte de clientes",
+      "semana": 1,
+      "frecuencia": "unica",
+      "descripcion": "Quién les compra, los casos que los marcaron, quién vuelve y quién se va."
+    },
+    {
+      "titulo": "Completar la parte de ustedes",
+      "semana": 1,
+      "frecuencia": "unica",
+      "descripcion": "Escrito acá, en audios o en una charla grabada entre los dos."
+    }
+  ]
+}
